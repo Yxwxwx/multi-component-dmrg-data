@@ -1,0 +1,1834 @@
+ncas_e: 30, ncas_p: 25 , n_elec: 4 , n_proton: 1, spin: 0, eore: 1.1459012787141016
+
+Build MPO | Nsites =    55 | Nterms =     104985 | Algorithm = FastBIP | Cutoff = 1.00e-14
+ Site =     0 /    55 .. Mmpo =     9 DW = 0.00e+00 NNZ =        9 SPT = 0.0000 Tmvc = 0.001 T = 0.023
+ Site =     1 /    55 .. Mmpo =    24 DW = 0.00e+00 NNZ =       21 SPT = 0.9028 Tmvc = 0.002 T = 0.045
+ Site =     2 /    55 .. Mmpo =    53 DW = 0.00e+00 NNZ =       57 SPT = 0.9552 Tmvc = 0.002 T = 0.066
+ Site =     3 /    55 .. Mmpo =    74 DW = 0.00e+00 NNZ =      185 SPT = 0.9528 Tmvc = 0.003 T = 0.085
+ Site =     4 /    55 .. Mmpo =    93 DW = 0.00e+00 NNZ =      233 SPT = 0.9661 Tmvc = 0.003 T = 0.102
+ Site =     5 /    55 .. Mmpo =   116 DW = 0.00e+00 NNZ =      309 SPT = 0.9714 Tmvc = 0.003 T = 0.116
+ Site =     6 /    55 .. Mmpo =   143 DW = 0.00e+00 NNZ =      397 SPT = 0.9761 Tmvc = 0.004 T = 0.128
+ Site =     7 /    55 .. Mmpo =   174 DW = 0.00e+00 NNZ =      473 SPT = 0.9810 Tmvc = 0.004 T = 0.146
+ Site =     8 /    55 .. Mmpo =   209 DW = 0.00e+00 NNZ =      583 SPT = 0.9840 Tmvc = 0.004 T = 0.157
+ Site =     9 /    55 .. Mmpo =   248 DW = 0.00e+00 NNZ =      655 SPT = 0.9874 Tmvc = 0.004 T = 0.169
+ Site =    10 /    55 .. Mmpo =   311 DW = 0.00e+00 NNZ =      849 SPT = 0.9890 Tmvc = 0.004 T = 0.180
+ Site =    11 /    55 .. Mmpo =   358 DW = 0.00e+00 NNZ =      953 SPT = 0.9914 Tmvc = 0.005 T = 0.193
+ Site =    12 /    55 .. Mmpo =   413 DW = 0.00e+00 NNZ =      997 SPT = 0.9933 Tmvc = 0.005 T = 0.202
+ Site =    13 /    55 .. Mmpo =   464 DW = 0.00e+00 NNZ =     1677 SPT = 0.9912 Tmvc = 0.005 T = 0.212
+ Site =    14 /    55 .. Mmpo =   483 DW = 0.00e+00 NNZ =     1617 SPT = 0.9928 Tmvc = 0.005 T = 0.216
+ Site =    15 /    55 .. Mmpo =   474 DW = 0.00e+00 NNZ =     3141 SPT = 0.9863 Tmvc = 0.005 T = 0.222
+ Site =    16 /    55 .. Mmpo =   469 DW = 0.00e+00 NNZ =     1763 SPT = 0.9921 Tmvc = 0.005 T = 0.220
+ Site =    17 /    55 .. Mmpo =   452 DW = 0.00e+00 NNZ =     1295 SPT = 0.9939 Tmvc = 0.006 T = 0.220
+ Site =    18 /    55 .. Mmpo =   435 DW = 0.00e+00 NNZ =     1195 SPT = 0.9939 Tmvc = 0.006 T = 0.223
+ Site =    19 /    55 .. Mmpo =   422 DW = 0.00e+00 NNZ =     1215 SPT = 0.9934 Tmvc = 0.006 T = 0.222
+ Site =    20 /    55 .. Mmpo =   413 DW = 0.00e+00 NNZ =     1111 SPT = 0.9936 Tmvc = 0.006 T = 0.227
+ Site =    21 /    55 .. Mmpo =   408 DW = 0.00e+00 NNZ =     1123 SPT = 0.9933 Tmvc = 0.005 T = 0.230
+ Site =    22 /    55 .. Mmpo =   407 DW = 0.00e+00 NNZ =      873 SPT = 0.9947 Tmvc = 0.006 T = 0.230
+ Site =    23 /    55 .. Mmpo =   410 DW = 0.00e+00 NNZ =      885 SPT = 0.9947 Tmvc = 0.007 T = 0.232
+ Site =    24 /    55 .. Mmpo =   417 DW = 0.00e+00 NNZ =      831 SPT = 0.9951 Tmvc = 0.008 T = 0.231
+ Site =    25 /    55 .. Mmpo =   428 DW = 0.00e+00 NNZ =      847 SPT = 0.9953 Tmvc = 0.009 T = 0.237
+ Site =    26 /    55 .. Mmpo =   443 DW = 0.00e+00 NNZ =      741 SPT = 0.9961 Tmvc = 0.009 T = 0.238
+ Site =    27 /    55 .. Mmpo =   462 DW = 0.00e+00 NNZ =      761 SPT = 0.9963 Tmvc = 0.013 T = 0.241
+ Site =    28 /    55 .. Mmpo =   455 DW = 0.00e+00 NNZ =      563 SPT = 0.9973 Tmvc = 0.014 T = 0.241
+ Site =    29 /    55 .. Mmpo =   452 DW = 0.00e+00 NNZ =      557 SPT = 0.9973 Tmvc = 0.016 T = 0.244
+ Site =    30 /    55 .. Mmpo =   505 DW = 0.00e+00 NNZ =     5273 SPT = 0.9769 Tmvc = 0.013 T = 0.259
+ Site =    31 /    55 .. Mmpo =   512 DW = 0.00e+00 NNZ =     5217 SPT = 0.9798 Tmvc = 0.016 T = 0.258
+ Site =    32 /    55 .. Mmpo =   518 DW = 0.00e+00 NNZ =    21990 SPT = 0.9171 Tmvc = 0.016 T = 0.263
+ Site =    33 /    55 .. Mmpo =   509 DW = 0.00e+00 NNZ =    33006 SPT = 0.8748 Tmvc = 0.013 T = 0.200
+ Site =    34 /    55 .. Mmpo =   480 DW = 0.00e+00 NNZ =     1377 SPT = 0.9944 Tmvc = 0.003 T = 0.058
+ Site =    35 /    55 .. Mmpo =   453 DW = 0.00e+00 NNZ =     1424 SPT = 0.9935 Tmvc = 0.004 T = 0.060
+ Site =    36 /    55 .. Mmpo =   430 DW = 0.00e+00 NNZ =     1535 SPT = 0.9921 Tmvc = 0.004 T = 0.063
+ Site =    37 /    55 .. Mmpo =   413 DW = 0.00e+00 NNZ =     1499 SPT = 0.9916 Tmvc = 0.003 T = 0.062
+ Site =    38 /    55 .. Mmpo =   398 DW = 0.00e+00 NNZ =     1793 SPT = 0.9891 Tmvc = 0.003 T = 0.062
+ Site =    39 /    55 .. Mmpo =   387 DW = 0.00e+00 NNZ =     2112 SPT = 0.9863 Tmvc = 0.003 T = 0.059
+ Site =    40 /    55 .. Mmpo =   380 DW = 0.00e+00 NNZ =     1524 SPT = 0.9896 Tmvc = 0.002 T = 0.055
+ Site =    41 /    55 .. Mmpo =   371 DW = 0.00e+00 NNZ =     3084 SPT = 0.9781 Tmvc = 0.002 T = 0.053
+ Site =    42 /    55 .. Mmpo =   352 DW = 0.00e+00 NNZ =     3502 SPT = 0.9732 Tmvc = 0.002 T = 0.043
+ Site =    43 /    55 .. Mmpo =   305 DW = 0.00e+00 NNZ =     1720 SPT = 0.9840 Tmvc = 0.001 T = 0.030
+ Site =    44 /    55 .. Mmpo =   262 DW = 0.00e+00 NNZ =     1306 SPT = 0.9837 Tmvc = 0.001 T = 0.024
+ Site =    45 /    55 .. Mmpo =   223 DW = 0.00e+00 NNZ =     1229 SPT = 0.9790 Tmvc = 0.001 T = 0.020
+ Site =    46 /    55 .. Mmpo =   188 DW = 0.00e+00 NNZ =     1005 SPT = 0.9760 Tmvc = 0.001 T = 0.015
+ Site =    47 /    55 .. Mmpo =   157 DW = 0.00e+00 NNZ =      765 SPT = 0.9741 Tmvc = 0.000 T = 0.012
+ Site =    48 /    55 .. Mmpo =   130 DW = 0.00e+00 NNZ =      683 SPT = 0.9665 Tmvc = 0.000 T = 0.009
+ Site =    49 /    55 .. Mmpo =   107 DW = 0.00e+00 NNZ =      532 SPT = 0.9618 Tmvc = 0.000 T = 0.006
+ Site =    50 /    55 .. Mmpo =    88 DW = 0.00e+00 NNZ =      438 SPT = 0.9535 Tmvc = 0.000 T = 0.004
+ Site =    51 /    55 .. Mmpo =    59 DW = 0.00e+00 NNZ =      318 SPT = 0.9388 Tmvc = 0.000 T = 0.002
+ Site =    52 /    55 .. Mmpo =    26 DW = 0.00e+00 NNZ =       90 SPT = 0.9413 Tmvc = 0.000 T = 0.001
+ Site =    53 /    55 .. Mmpo =     9 DW = 0.00e+00 NNZ =       32 SPT = 0.8632 Tmvc = 0.000 T = 0.000
+ Site =    54 /    55 .. Mmpo =     1 DW = 0.00e+00 NNZ =        9 SPT = 0.0000 Tmvc = 0.000 T = 0.000
+Ttotal =      7.117 Tmvc-total = 0.266 MPO bond dimension =   518 MaxDW = 0.00e+00
+NNZ =       117379 SIZE =      6738260 SPT = 0.9826
+
+Rank =     0 Ttotal =      7.121 MPO method = FastBipartite bond dimension =     518 NNZ =       117379 SIZE =      6738260 SPT = 0.9826
+MPO construction time: 16.24 seconds
+Environment initialization | Nsites =    55 | Center =     0
+ INIT-R <-- Site =   52 ..  Bmem =    80 B Rmem =    80 B T = 0.00
+ INIT-R <-- Site =   51 ..  Bmem =   672 B Rmem =   672 B T = 0.00
+ INIT-R <-- Site =   50 ..  Bmem = 5.67 KB Rmem = 5.67 KB T = 0.00
+ INIT-R <-- Site =   49 ..  Bmem = 34.9 KB Rmem = 34.9 KB T = 0.00
+ INIT-R <-- Site =   48 ..  Bmem =  156 KB Rmem =  156 KB T = 0.00
+ INIT-R <-- Site =   47 ..  Bmem =  707 KB Rmem =  707 KB T = 0.00
+ INIT-R <-- Site =   46 ..  Bmem = 3.15 MB Rmem = 3.15 MB T = 0.01
+ INIT-R <-- Site =   45 ..  Bmem = 14.4 MB Rmem = 14.0 MB T = 0.02
+ INIT-R <-- Site =   44 ..  Bmem = 63.6 MB Rmem = 16.1 MB T = 0.03
+ INIT-R <-- Site =   43 ..  Bmem = 72.8 MB Rmem = 18.2 MB T = 0.03
+ INIT-R <-- Site =   42 ..  Bmem = 81.8 MB Rmem = 20.6 MB T = 0.03
+ INIT-R <-- Site =   41 ..  Bmem = 92.1 MB Rmem = 23.1 MB T = 0.04
+ INIT-R <-- Site =   40 ..  Bmem = 95.4 MB Rmem = 23.7 MB T = 0.05
+ INIT-R <-- Site =   39 ..  Bmem = 96.8 MB Rmem = 24.1 MB T = 0.04
+ INIT-R <-- Site =   38 ..  Bmem = 97.4 MB Rmem = 24.7 MB T = 0.04
+ INIT-R <-- Site =   37 ..  Bmem =  101 MB Rmem = 24.9 MB T = 0.04
+ INIT-R <-- Site =   36 ..  Bmem =  102 MB Rmem = 25.8 MB T = 0.04
+ INIT-R <-- Site =   35 ..  Bmem =  106 MB Rmem = 26.3 MB T = 0.04
+ INIT-R <-- Site =   34 ..  Bmem =  110 MB Rmem = 28.0 MB T = 0.04
+ INIT-R <-- Site =   33 ..  Bmem =  117 MB Rmem = 29.4 MB T = 0.04
+ INIT-R <-- Site =   32 ..  Bmem =  123 MB Rmem = 30.6 MB T = 0.04
+ INIT-R <-- Site =   31 ..  Bmem =  123 MB Rmem = 30.4 MB T = 0.24
+ INIT-R <-- Site =   30 ..  Bmem =  118 MB Rmem = 29.7 MB T = 0.16
+ INIT-R <-- Site =   29 ..  Bmem =  115 MB Rmem = 28.8 MB T = 0.05
+ INIT-R <-- Site =   28 ..  Bmem =  102 MB Rmem = 25.3 MB T = 0.05
+ INIT-R <-- Site =   27 ..  Bmem = 49.1 MB Rmem = 12.8 MB T = 0.02
+ INIT-R <-- Site =   26 ..  Bmem = 38.4 MB Rmem = 9.91 MB T = 0.02
+ INIT-R <-- Site =   25 ..  Bmem = 31.8 MB Rmem = 8.19 MB T = 0.02
+ INIT-R <-- Site =   24 ..  Bmem = 27.7 MB Rmem = 7.06 MB T = 0.02
+ INIT-R <-- Site =   23 ..  Bmem = 24.7 MB Rmem = 6.43 MB T = 0.02
+ INIT-R <-- Site =   22 ..  Bmem = 23.2 MB Rmem = 5.72 MB T = 0.02
+ INIT-R <-- Site =   21 ..  Bmem = 21.0 MB Rmem = 5.39 MB T = 0.02
+ INIT-R <-- Site =   20 ..  Bmem = 20.2 MB Rmem = 5.19 MB T = 0.02
+ INIT-R <-- Site =   19 ..  Bmem = 19.8 MB Rmem = 4.84 MB T = 0.02
+ INIT-R <-- Site =   18 ..  Bmem = 18.8 MB Rmem = 4.57 MB T = 0.02
+ INIT-R <-- Site =   17 ..  Bmem = 18.0 MB Rmem = 4.87 MB T = 0.03
+ INIT-R <-- Site =   16 ..  Bmem = 19.4 MB Rmem = 4.76 MB T = 0.03
+ INIT-R <-- Site =   15 ..  Bmem = 19.1 MB Rmem = 4.16 MB T = 0.03
+ INIT-R <-- Site =   14 ..  Bmem = 16.4 MB Rmem = 4.02 MB T = 0.04
+ INIT-R <-- Site =   13 ..  Bmem = 16.1 MB Rmem = 3.40 MB T = 0.05
+ INIT-R <-- Site =   12 ..  Bmem = 12.8 MB Rmem = 3.87 MB T = 0.03
+ INIT-R <-- Site =   11 ..  Bmem = 13.6 MB Rmem = 2.44 MB T = 0.04
+ INIT-R <-- Site =   10 ..  Bmem = 8.35 MB Rmem = 2.32 MB T = 0.03
+ INIT-R <-- Site =    9 ..  Bmem = 7.94 MB Rmem = 2.20 MB T = 0.03
+ INIT-R <-- Site =    8 ..  Bmem = 6.90 MB Rmem = 1.89 MB T = 0.02
+ INIT-R <-- Site =    7 ..  Bmem = 6.29 MB Rmem = 1.73 MB T = 0.02
+ INIT-R <-- Site =    6 ..  Bmem = 5.68 MB Rmem =  713 KB T = 0.02
+ INIT-R <-- Site =    5 ..  Bmem = 2.26 MB Rmem =  609 KB T = 0.01
+ INIT-R <-- Site =    4 ..  Bmem = 1.91 MB Rmem =  514 KB T = 0.01
+ INIT-R <-- Site =    3 ..  Bmem = 1.59 MB Rmem =  428 KB T = 0.01
+ INIT-R <-- Site =    2 ..  Bmem = 1.33 MB Rmem =  355 KB T = 0.01
+ INIT-R <-- Site =    1 ..  Bmem =  887 KB Rmem =  232 KB T = 0.01
+ INIT-R <-- Site =    0 ..  Bmem =  374 KB Rmem = 97.7 KB T = 0.01
+Time init sweep =        1.660 | MaxBmem =  123 MB | MaxRmem = 30.6 MB
+ | Tread = 0.000 | Twrite = 0.349 | Tfpread = 0.000 | Tfpwrite = 0.344 | data = 556 MB | cpsd = 434 MB | Tasync = 0.000
+
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-09
+ --> Site =    0-   1 .. Mmps =    2 Ndav =   4 Error = 0.00e+00 FLOPS = 4.35e+05 Tdav = 0.00
+          .. E[  0] =     -4.71529343      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -3.82157865      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    1-   2 .. Mmps =    4 Ndav =   8 Error = 0.00e+00 FLOPS = 1.29e+07 Tdav = 0.00
+          .. E[  0] =     -5.25554729      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -3.90241994      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    2-   3 .. Mmps =    8 Ndav =  12 Error = 0.00e+00 FLOPS = 6.52e+07 Tdav = 0.00
+          .. E[  0] =     -5.71544091      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.80679352      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    3-   4 .. Mmps =   16 Ndav =  13 Error = 0.00e+00 FLOPS = 2.42e+08 Tdav = 0.00
+          .. E[  0] =     -5.71623905      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.82805060      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    4-   5 .. Mmps =   31 Ndav =  18 Error = 0.00e+00 FLOPS = 6.90e+08 Tdav = 0.00
+          .. E[  0] =     -5.71742448      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.83305321      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    5-   6 .. Mmps =   42 Ndav =  26 Error = 1.19e-20 FLOPS = 1.71e+09 Tdav = 0.00
+          .. E[  0] =     -5.72011956      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.83862654      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    6-   7 .. Mmps =   47 Ndav =  20 Error = 1.81e-20 FLOPS = 3.25e+09 Tdav = 0.00
+          .. E[  0] =     -5.72389743      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.84506053      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    7-   8 .. Mmps =   41 Ndav =  16 Error = 3.27e-20 FLOPS = 4.22e+09 Tdav = 0.00
+          .. E[  0] =     -5.72540475      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.84606717      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =    8-   9 .. Mmps =   45 Ndav =  12 Error = 1.85e-20 FLOPS = 4.18e+09 Tdav = 0.00
+          .. E[  0] =     -5.72593619      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.85081280      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =    9-  10 .. Mmps =   42 Ndav =  10 Error = 1.28e-21 FLOPS = 4.92e+09 Tdav = 0.00
+          .. E[  0] =     -5.72614331      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.85123704      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   10-  11 .. Mmps =   46 Ndav =  11 Error = 1.09e-20 FLOPS = 4.81e+09 Tdav = 0.00
+          .. E[  0] =     -5.72714687      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.85325171      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   11-  12 .. Mmps =   41 Ndav =  11 Error = 2.10e-20 FLOPS = 5.08e+09 Tdav = 0.00
+          .. E[  0] =     -5.72825263      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.85693915      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   12-  13 .. Mmps =   45 Ndav =  10 Error = 2.17e-20 FLOPS = 4.78e+09 Tdav = 0.00
+          .. E[  0] =     -5.72997640      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.85840133      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   13-  14 .. Mmps =   42 Ndav =  10 Error = 2.58e-20 FLOPS = 5.02e+09 Tdav = 0.00
+          .. E[  0] =     -5.73166188      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.86569318      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   14-  15 .. Mmps =   43 Ndav =   9 Error = 1.65e-20 FLOPS = 4.69e+09 Tdav = 0.00
+          .. E[  0] =     -5.73528428      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.86721819      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ --> Site =   15-  16 .. Mmps =   41 Ndav =  10 Error = 1.71e-20 FLOPS = 5.14e+09 Tdav = 0.00
+          .. E[  0] =     -5.73657341      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.86759472      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   16-  17 .. Mmps =   41 Ndav =   9 Error = 1.80e-20 FLOPS = 4.94e+09 Tdav = 0.00
+          .. E[  0] =     -5.73893399      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.86832560      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   17-  18 .. Mmps =   41 Ndav =   9 Error = 6.86e-21 FLOPS = 4.79e+09 Tdav = 0.00
+          .. E[  0] =     -5.73905818      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.86846125      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   18-  19 .. Mmps =   42 Ndav =  10 Error = 6.31e-21 FLOPS = 4.43e+09 Tdav = 0.00
+          .. E[  0] =     -5.73990417      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.86902044      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   19-  20 .. Mmps =   42 Ndav =   9 Error = 5.20e-21 FLOPS = 4.42e+09 Tdav = 0.00
+          .. E[  0] =     -5.74020376      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87004620      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   20-  21 .. Mmps =   43 Ndav =  10 Error = 1.19e-20 FLOPS = 4.62e+09 Tdav = 0.00
+          .. E[  0] =     -5.74277601      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87083699      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   21-  22 .. Mmps =   42 Ndav =   8 Error = 3.47e-21 FLOPS = 4.52e+09 Tdav = 0.00
+          .. E[  0] =     -5.74305178      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87088891      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   22-  23 .. Mmps =   41 Ndav =   9 Error = 1.62e-20 FLOPS = 4.74e+09 Tdav = 0.00
+          .. E[  0] =     -5.74388138      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87111686      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   23-  24 .. Mmps =   43 Ndav =   8 Error = 2.60e-21 FLOPS = 4.59e+09 Tdav = 0.00
+          .. E[  0] =     -5.74412692      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87132834      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   24-  25 .. Mmps =   41 Ndav =   8 Error = 7.55e-21 FLOPS = 4.68e+09 Tdav = 0.00
+          .. E[  0] =     -5.74486650      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87157001      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   25-  26 .. Mmps =   41 Ndav =   8 Error = 2.65e-22 FLOPS = 4.73e+09 Tdav = 0.00
+          .. E[  0] =     -5.74505774      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87168766      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   26-  27 .. Mmps =   33 Ndav =   8 Error = 1.17e-20 FLOPS = 4.92e+09 Tdav = 0.00
+          .. E[  0] =     -5.74543406      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87186449      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   27-  28 .. Mmps =   22 Ndav =   7 Error = 1.20e-21 FLOPS = 3.62e+09 Tdav = 0.00
+          .. E[  0] =     -5.74549211      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87189044      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   28-  29 .. Mmps =    9 Ndav =   2 Error = 1.02e-20 FLOPS = 9.40e+08 Tdav = 0.00
+          .. E[  0] =     -5.74549211      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -4.87189044      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   29-  30 .. Mmps =    5 Ndav =   8 Error = 4.49e-21 FLOPS = 1.03e+09 Tdav = 0.00
+          .. E[  0] =     -5.79811783      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.72919486      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ --> Site =   30-  31 .. Mmps =   10 Ndav =   8 Error = 0.00e+00 FLOPS = 4.35e+08 Tdav = 0.00
+          .. E[  0] =     -5.79811840      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76034166      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ --> Site =   31-  32 .. Mmps =   10 Ndav =   6 Error = 1.83e-23 FLOPS = 7.01e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812365      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76034565      < U1F=4 U1F=1 > (1.000000) T = 0.15
+ --> Site =   32-  33 .. Mmps =   10 Ndav =  10 Error = 1.52e-21 FLOPS = 8.54e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812369      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76240274      < U1F=4 U1F=1 > (1.000000) T = 0.24
+ --> Site =   33-  34 .. Mmps =   10 Ndav =   8 Error = 1.25e-23 FLOPS = 8.05e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812402      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76242168      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ --> Site =   34-  35 .. Mmps =   10 Ndav =   6 Error = 3.98e-22 FLOPS = 6.72e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812458      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76242251      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   35-  36 .. Mmps =   12 Ndav =   7 Error = 2.97e-25 FLOPS = 6.94e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812466      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76243273      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   36-  37 .. Mmps =   12 Ndav =  11 Error = 6.68e-23 FLOPS = 9.31e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812692      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76255104      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   37-  38 .. Mmps =   11 Ndav =  11 Error = 2.11e-23 FLOPS = 8.60e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812694      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76724906      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   38-  39 .. Mmps =   10 Ndav =   8 Error = 2.94e-23 FLOPS = 6.88e+08 Tdav = 0.00
+          .. E[  0] =     -5.79812715      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76728063      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   39-  40 .. Mmps =   11 Ndav =   9 Error = 3.97e-22 FLOPS = 6.42e+08 Tdav = 0.00
+          .. E[  0] =     -5.79813660      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76731369      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   40-  41 .. Mmps =   13 Ndav =  12 Error = 0.00e+00 FLOPS = 6.68e+08 Tdav = 0.00
+          .. E[  0] =     -5.79817675      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.76742640      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   41-  42 .. Mmps =   11 Ndav =  15 Error = 2.18e-21 FLOPS = 7.50e+08 Tdav = 0.00
+          .. E[  0] =     -5.79817676      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.77850902      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ --> Site =   42-  43 .. Mmps =   11 Ndav =  10 Error = 9.96e-22 FLOPS = 7.10e+08 Tdav = 0.00
+          .. E[  0] =     -5.79819114      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78098737      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   43-  44 .. Mmps =   13 Ndav =  12 Error = 1.96e-23 FLOPS = 8.23e+08 Tdav = 0.00
+          .. E[  0] =     -5.79821601      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78124189      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   44-  45 .. Mmps =   14 Ndav =  13 Error = 9.08e-22 FLOPS = 1.21e+09 Tdav = 0.00
+          .. E[  0] =     -5.79830380      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78354221      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   45-  46 .. Mmps =   14 Ndav =  13 Error = 3.04e-22 FLOPS = 1.67e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   46-  47 .. Mmps =   13 Ndav =   2 Error = 6.49e-22 FLOPS = 6.02e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   47-  48 .. Mmps =   13 Ndav =   2 Error = 3.18e-21 FLOPS = 5.17e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   48-  49 .. Mmps =   14 Ndav =   2 Error = 4.17e-25 FLOPS = 4.06e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   49-  50 .. Mmps =   13 Ndav =   2 Error = 3.41e-23 FLOPS = 3.49e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   50-  51 .. Mmps =   13 Ndav =   2 Error = 4.42e-22 FLOPS = 2.63e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   51-  52 .. Mmps =   12 Ndav =   2 Error = 3.51e-21 FLOPS = 1.62e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   52-  53 .. Mmps =   12 Ndav =   2 Error = 1.19e-24 FLOPS = 6.74e+07 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   53-  54 .. Mmps =    9 Ndav =   2 Error = 1.05e-22 FLOPS = 2.28e+07 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =      1.423 | E[  2] =      -5.7983125557     -5.7850004975 | DW = 3.26689e-20
+Time sweep =        1.423 | 175 MFLOP/SWP
+ | Dmem = 30.6 MB (0%) | Imem = 685 KB (75%) | Hmem = 123 MB | Wmem = 2.12 KB | Pmem = 10.8 KB
+ | Tread = 0.206 | Twrite = 0.019 | Tfpread = 0.204 | Tfpwrite = 0.017 | Tmporead = 0.000
+ | data = 24.5 MB | cpsd = 19.9 MB | Tasync = 0.000
+ | Trot = 0.021 | Tctr = 0.003 | Tint = 0.004 | Tmid = 0.000 | Tdctr = 0.018 | Tdiag = 0.014 | Tinfo = 0.028
+ | Teff = 1.142 | Tprt = 0.043 | Teig = 0.056 | Tblk = 1.290 | Tmve = 0.130 | Tdm = 0.001 | Tsplt = 0.003 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-05
+ <-- Site =   53-  54 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 1.53e+07 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   52-  53 .. Mmps =    3 Ndav =   2 Error = 0.00e+00 FLOPS = 5.99e+07 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   51-  52 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 1.60e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   50-  51 .. Mmps =    5 Ndav =   2 Error = 0.00e+00 FLOPS = 2.89e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   49-  50 .. Mmps =    6 Ndav =   2 Error = 0.00e+00 FLOPS = 3.57e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   48-  49 .. Mmps =    7 Ndav =   2 Error = 0.00e+00 FLOPS = 4.22e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   47-  48 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 5.78e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   46-  47 .. Mmps =    9 Ndav =   2 Error = 0.00e+00 FLOPS = 7.14e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   45-  46 .. Mmps =   10 Ndav =   2 Error = 0.00e+00 FLOPS = 8.10e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   44-  45 .. Mmps =   11 Ndav =   2 Error = 0.00e+00 FLOPS = 9.59e+08 Tdav = 0.00
+          .. E[  0] =     -5.79831256      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78500050      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   43-  44 .. Mmps =   12 Ndav =   3 Error = 0.00e+00 FLOPS = 1.43e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831402      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78512589      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   42-  43 .. Mmps =   13 Ndav =   3 Error = 0.00e+00 FLOPS = 1.69e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831582      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78520813      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   41-  42 .. Mmps =   14 Ndav =   4 Error = 0.00e+00 FLOPS = 2.51e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831640      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78531617      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   40-  41 .. Mmps =   15 Ndav =   3 Error = 0.00e+00 FLOPS = 2.46e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831688      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78535359      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   39-  40 .. Mmps =   16 Ndav =   4 Error = 0.00e+00 FLOPS = 3.23e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831769      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78538259      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   38-  39 .. Mmps =   17 Ndav =   3 Error = 0.00e+00 FLOPS = 3.33e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831771      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78604825      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   37-  38 .. Mmps =   18 Ndav =   4 Error = 0.00e+00 FLOPS = 4.61e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831836      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78632360      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   36-  37 .. Mmps =   17 Ndav =   2 Error = 6.50e-22 FLOPS = 3.54e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831836      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78632360      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   35-  36 .. Mmps =   17 Ndav =   3 Error = 0.00e+00 FLOPS = 4.39e+09 Tdav = 0.00
+          .. E[  0] =     -5.79831846      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78633322      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   34-  35 .. Mmps =   18 Ndav =   4 Error = 0.00e+00 FLOPS = 5.07e+09 Tdav = 0.00
+          .. E[  0] =     -5.79833016      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78635985      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   33-  34 .. Mmps =   17 Ndav =   3 Error = 0.00e+00 FLOPS = 4.91e+09 Tdav = 0.00
+          .. E[  0] =     -5.79834011      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78636017      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   32-  33 .. Mmps =   18 Ndav =   2 Error = 0.00e+00 FLOPS = 3.34e+09 Tdav = 0.00
+          .. E[  0] =     -5.79834011      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78636017      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =   31-  32 .. Mmps =   18 Ndav =   2 Error = 0.00e+00 FLOPS = 4.09e+09 Tdav = 0.00
+          .. E[  0] =     -5.79834011      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78636017      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   30-  31 .. Mmps =   17 Ndav =   2 Error = 0.00e+00 FLOPS = 3.77e+09 Tdav = 0.00
+          .. E[  0] =     -5.79834011      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78636017      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   29-  30 .. Mmps =   10 Ndav =   2 Error = 2.28e-23 FLOPS = 7.85e+09 Tdav = 0.00
+          .. E[  0] =     -5.79834011      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78636017      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   28-  29 .. Mmps =   20 Ndav =   4 Error = 0.00e+00 FLOPS = 1.56e+10 Tdav = 0.00
+          .. E[  0] =     -5.79834820      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78636819      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   27-  28 .. Mmps =   40 Ndav =   4 Error = 0.00e+00 FLOPS = 2.70e+10 Tdav = 0.00
+          .. E[  0] =     -5.79835278      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78637216      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   26-  27 .. Mmps =   80 Ndav =   4 Error = 0.00e+00 FLOPS = 4.41e+10 Tdav = 0.00
+          .. E[  0] =     -5.79836544      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78638638      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   25-  26 .. Mmps =  160 Ndav =   3 Error = 0.00e+00 FLOPS = 4.80e+10 Tdav = 0.00
+          .. E[  0] =     -5.79836546      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78638792      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   24-  25 .. Mmps =  250 Ndav =   4 Error = 1.17e-19 FLOPS = 5.43e+10 Tdav = 0.01
+          .. E[  0] =     -5.79853839      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78656010      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ <-- Site =   23-  24 .. Mmps =  250 Ndav =   4 Error = 7.18e-18 FLOPS = 5.33e+10 Tdav = 0.02
+          .. E[  0] =     -5.79856442      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78658701      < U1F=4 U1F=1 > (1.000000) T = 0.10
+ <-- Site =   22-  23 .. Mmps =  250 Ndav =   6 Error = 6.74e-16 FLOPS = 5.38e+10 Tdav = 0.04
+          .. E[  0] =     -5.79902752      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78705161      < U1F=4 U1F=1 > (1.000000) T = 0.12
+ <-- Site =   21-  22 .. Mmps =  250 Ndav =   6 Error = 3.00e-15 FLOPS = 5.52e+10 Tdav = 0.03
+          .. E[  0] =     -5.79944854      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78747548      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ <-- Site =   20-  21 .. Mmps =  250 Ndav =   6 Error = 4.20e-15 FLOPS = 5.53e+10 Tdav = 0.03
+          .. E[  0] =     -5.80016700      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78819630      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ <-- Site =   19-  20 .. Mmps =  250 Ndav =   6 Error = 1.52e-14 FLOPS = 5.87e+10 Tdav = 0.03
+          .. E[  0] =     -5.80066168      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78869770      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ <-- Site =   18-  19 .. Mmps =  250 Ndav =   7 Error = 3.13e-14 FLOPS = 5.63e+10 Tdav = 0.04
+          .. E[  0] =     -5.80146742      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78950756      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ <-- Site =   17-  18 .. Mmps =  250 Ndav =   6 Error = 3.26e-15 FLOPS = 5.77e+10 Tdav = 0.03
+          .. E[  0] =     -5.80189025      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.78994127      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ <-- Site =   16-  17 .. Mmps =  250 Ndav =   6 Error = 3.33e-14 FLOPS = 5.69e+10 Tdav = 0.04
+          .. E[  0] =     -5.80272429      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.79078337      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ <-- Site =   15-  16 .. Mmps =  250 Ndav =   6 Error = 7.17e-14 FLOPS = 5.69e+10 Tdav = 0.04
+          .. E[  0] =     -5.80346386      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.79153157      < U1F=4 U1F=1 > (1.000000) T = 0.12
+ <-- Site =   14-  15 .. Mmps =  250 Ndav =   8 Error = 1.85e-14 FLOPS = 5.66e+10 Tdav = 0.05
+          .. E[  0] =     -5.80781232      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.79590080      < U1F=4 U1F=1 > (1.000000) T = 0.13
+ <-- Site =   13-  14 .. Mmps =  250 Ndav =   6 Error = 1.21e-13 FLOPS = 5.58e+10 Tdav = 0.03
+          .. E[  0] =     -5.80984152      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.79794536      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ <-- Site =   12-  13 .. Mmps =  250 Ndav =   6 Error = 3.75e-14 FLOPS = 5.41e+10 Tdav = 0.03
+          .. E[  0] =     -5.81216985      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.80031055      < U1F=4 U1F=1 > (1.000000) T = 0.10
+ <-- Site =   11-  12 .. Mmps =  250 Ndav =   6 Error = 2.60e-14 FLOPS = 5.78e+10 Tdav = 0.03
+          .. E[  0] =     -5.81369267      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.80186151      < U1F=4 U1F=1 > (1.000000) T = 0.09
+ <-- Site =   10-  11 .. Mmps =  250 Ndav =   8 Error = 9.95e-14 FLOPS = 5.46e+10 Tdav = 0.03
+          .. E[  0] =     -5.81953265      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.80796918      < U1F=4 U1F=1 > (1.000000) T = 0.09
+ <-- Site =    9-  10 .. Mmps =  250 Ndav =   8 Error = 3.70e-14 FLOPS = 5.46e+10 Tdav = 0.03
+          .. E[  0] =     -5.82211445      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.81057462      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ <-- Site =    8-   9 .. Mmps =  250 Ndav =   8 Error = 6.25e-14 FLOPS = 5.11e+10 Tdav = 0.02
+          .. E[  0] =     -5.82523909      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.81357661      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ <-- Site =    7-   8 .. Mmps =  250 Ndav =  10 Error = 3.65e-13 FLOPS = 4.91e+10 Tdav = 0.02
+          .. E[  0] =     -5.83290461      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.82079733      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ <-- Site =    6-   7 .. Mmps =  250 Ndav =   8 Error = 5.65e-13 FLOPS = 4.82e+10 Tdav = 0.01
+          .. E[  0] =     -5.83906609      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.82694667      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ <-- Site =    5-   6 .. Mmps =  250 Ndav =  10 Error = 2.23e-17 FLOPS = 3.92e+10 Tdav = 0.01
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ <-- Site =    4-   5 .. Mmps =  170 Ndav =   2 Error = 4.31e-20 FLOPS = 2.35e+10 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =    3-   4 .. Mmps =   98 Ndav =   2 Error = 4.19e-20 FLOPS = 1.57e+10 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =    2-   3 .. Mmps =   53 Ndav =   2 Error = 4.31e-20 FLOPS = 6.67e+09 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    1-   2 .. Mmps =   26 Ndav =   2 Error = 1.05e-20 FLOPS = 8.64e+08 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    0-   1 .. Mmps =   10 Ndav =   2 Error = 3.55e-22 FLOPS = 6.75e+07 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =      3.529 | E[  2] =      -5.8461409364     -5.8338649677 | DE = -4.89e-02 | DW = 5.64862e-13
+Time sweep =        2.107 | 30.5 GFLOP/SWP
+ | Dmem = 48.3 MB (0%) | Imem = 8.93 KB (90%) | Hmem = 174 MB | Wmem = 111 KB | Pmem = 249 KB
+ | Tread = 0.012 | Twrite = 0.452 | Tfpread = 0.011 | Tfpwrite = 0.450 | Tmporead = 0.000
+ | data = 733 MB | cpsd = 566 MB | Tasync = 0.000
+ | Trot = 0.332 | Tctr = 0.002 | Tint = 0.004 | Tmid = 0.000 | Tdctr = 0.007 | Tdiag = 0.019 | Tinfo = 0.028
+ | Teff = 0.352 | Tprt = 0.236 | Teig = 0.610 | Tblk = 1.277 | Tmve = 0.825 | Tdm = 0.006 | Tsplt = 0.026 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-05
+ --> Site =    0-   1 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 5.28e+07 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    1-   2 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 9.51e+08 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    2-   3 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 6.16e+09 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    3-   4 .. Mmps =   16 Ndav =   2 Error = 0.00e+00 FLOPS = 1.36e+10 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    4-   5 .. Mmps =   31 Ndav =   2 Error = 0.00e+00 FLOPS = 2.34e+10 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    5-   6 .. Mmps =   57 Ndav =   2 Error = 0.00e+00 FLOPS = 3.36e+10 Tdav = 0.00
+          .. E[  0] =     -5.84614094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83386497      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    6-   7 .. Mmps =   99 Ndav =   4 Error = 0.00e+00 FLOPS = 5.35e+10 Tdav = 0.01
+          .. E[  0] =     -5.84614720      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83387109      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =    7-   8 .. Mmps =  163 Ndav =   4 Error = 0.00e+00 FLOPS = 7.08e+10 Tdav = 0.01
+          .. E[  0] =     -5.84616346      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83389046      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =    8-   9 .. Mmps =  250 Ndav =   4 Error = 1.11e-17 FLOPS = 8.41e+10 Tdav = 0.02
+          .. E[  0] =     -5.84617857      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83390509      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ --> Site =    9-  10 .. Mmps =  250 Ndav =   4 Error = 2.29e-11 FLOPS = 9.15e+10 Tdav = 0.03
+          .. E[  0] =     -5.84618937      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83391486      < U1F=4 U1F=1 > (1.000000) T = 0.10
+ --> Site =   10-  11 .. Mmps =  250 Ndav =   4 Error = 9.56e-10 FLOPS = 1.02e+11 Tdav = 0.05
+          .. E[  0] =     -5.84623585      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83397079      < U1F=4 U1F=1 > (1.000000) T = 0.14
+ --> Site =   11-  12 .. Mmps =  250 Ndav =   6 Error = 3.11e-09 FLOPS = 1.08e+11 Tdav = 0.09
+          .. E[  0] =     -5.84634821      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83408724      < U1F=4 U1F=1 > (1.000000) T = 0.19
+ --> Site =   12-  13 .. Mmps =  250 Ndav =   5 Error = 1.09e-08 FLOPS = 1.15e+11 Tdav = 0.09
+          .. E[  0] =     -5.84653700      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83427968      < U1F=4 U1F=1 > (1.000000) T = 0.21
+ --> Site =   13-  14 .. Mmps =  250 Ndav =   6 Error = 1.98e-08 FLOPS = 1.23e+11 Tdav = 0.12
+          .. E[  0] =     -5.84681369      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83454604      < U1F=4 U1F=1 > (1.000000) T = 0.27
+ --> Site =   14-  15 .. Mmps =  250 Ndav =   5 Error = 9.39e-09 FLOPS = 1.28e+11 Tdav = 0.11
+          .. E[  0] =     -5.84693530      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83464244      < U1F=4 U1F=1 > (1.000000) T = 0.27
+ --> Site =   15-  16 .. Mmps =  250 Ndav =   4 Error = 3.59e-09 FLOPS = 1.18e+11 Tdav = 0.10
+          .. E[  0] =     -5.84697362      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83468480      < U1F=4 U1F=1 > (1.000000) T = 0.25
+ --> Site =   16-  17 .. Mmps =  250 Ndav =   6 Error = 9.64e-09 FLOPS = 1.25e+11 Tdav = 0.14
+          .. E[  0] =     -5.84703648      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83475933      < U1F=4 U1F=1 > (1.000000) T = 0.31
+ --> Site =   17-  18 .. Mmps =  250 Ndav =   5 Error = 7.98e-09 FLOPS = 1.20e+11 Tdav = 0.12
+          .. E[  0] =     -5.84710060      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83480922      < U1F=4 U1F=1 > (1.000000) T = 0.26
+ --> Site =   18-  19 .. Mmps =  250 Ndav =   6 Error = 8.07e-09 FLOPS = 1.23e+11 Tdav = 0.14
+          .. E[  0] =     -5.84716804      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83489995      < U1F=4 U1F=1 > (1.000000) T = 0.30
+ --> Site =   19-  20 .. Mmps =  250 Ndav =   7 Error = 8.32e-09 FLOPS = 1.24e+11 Tdav = 0.17
+          .. E[  0] =     -5.84722940      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83500097      < U1F=4 U1F=1 > (1.000000) T = 0.33
+ --> Site =   20-  21 .. Mmps =  250 Ndav =   4 Error = 4.62e-09 FLOPS = 1.23e+11 Tdav = 0.09
+          .. E[  0] =     -5.84725577      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83504001      < U1F=4 U1F=1 > (1.000000) T = 0.25
+ --> Site =   21-  22 .. Mmps =  250 Ndav =   4 Error = 2.12e-09 FLOPS = 1.20e+11 Tdav = 0.09
+          .. E[  0] =     -5.84727977      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83506797      < U1F=4 U1F=1 > (1.000000) T = 0.25
+ --> Site =   22-  23 .. Mmps =  250 Ndav =   4 Error = 5.52e-10 FLOPS = 1.13e+11 Tdav = 0.09
+          .. E[  0] =     -5.84729233      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83508130      < U1F=4 U1F=1 > (1.000000) T = 0.24
+ --> Site =   23-  24 .. Mmps =  250 Ndav =   4 Error = 1.46e-10 FLOPS = 1.03e+11 Tdav = 0.08
+          .. E[  0] =     -5.84729948      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83509060      < U1F=4 U1F=1 > (1.000000) T = 0.24
+ --> Site =   24-  25 .. Mmps =  250 Ndav =   2 Error = 1.61e-10 FLOPS = 9.03e+10 Tdav = 0.03
+          .. E[  0] =     -5.84729948      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83509060      < U1F=4 U1F=1 > (1.000000) T = 0.17
+ --> Site =   25-  26 .. Mmps =  250 Ndav =   2 Error = 4.80e-11 FLOPS = 7.81e+10 Tdav = 0.02
+          .. E[  0] =     -5.84729948      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83509060      < U1F=4 U1F=1 > (1.000000) T = 0.15
+ --> Site =   26-  27 .. Mmps =  250 Ndav =   2 Error = 2.62e-12 FLOPS = 6.55e+10 Tdav = 0.02
+          .. E[  0] =     -5.84729948      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83509060      < U1F=4 U1F=1 > (1.000000) T = 0.16
+ --> Site =   27-  28 .. Mmps =  193 Ndav =   2 Error = 6.11e-20 FLOPS = 4.60e+10 Tdav = 0.02
+          .. E[  0] =     -5.84729948      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83509060      < U1F=4 U1F=1 > (1.000000) T = 0.14
+ --> Site =   28-  29 .. Mmps =   72 Ndav =   2 Error = 2.91e-20 FLOPS = 3.46e+10 Tdav = 0.01
+          .. E[  0] =     -5.84729948      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83509060      < U1F=4 U1F=1 > (1.000000) T = 0.10
+ --> Site =   29-  30 .. Mmps =   34 Ndav =  11 Error = 2.36e-21 FLOPS = 6.70e+10 Tdav = 0.01
+          .. E[  0] =     -5.84886973      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83693369      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ --> Site =   30-  31 .. Mmps =   55 Ndav =   7 Error = 7.79e-22 FLOPS = 4.45e+10 Tdav = 0.00
+          .. E[  0] =     -5.84953800      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83742408      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   31-  32 .. Mmps =   55 Ndav =   9 Error = 3.87e-21 FLOPS = 3.99e+10 Tdav = 0.00
+          .. E[  0] =     -5.84959160      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83858524      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   32-  33 .. Mmps =   54 Ndav =   2 Error = 1.02e-20 FLOPS = 2.16e+10 Tdav = 0.00
+          .. E[  0] =     -5.84959160      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83858524      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ --> Site =   33-  34 .. Mmps =   58 Ndav =   9 Error = 5.50e-22 FLOPS = 3.91e+10 Tdav = 0.00
+          .. E[  0] =     -5.84965766      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83984000      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ --> Site =   34-  35 .. Mmps =   57 Ndav =   2 Error = 7.25e-21 FLOPS = 2.14e+10 Tdav = 0.00
+          .. E[  0] =     -5.84965766      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83984000      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   35-  36 .. Mmps =   56 Ndav =   4 Error = 6.79e-21 FLOPS = 3.02e+10 Tdav = 0.00
+          .. E[  0] =     -5.84969840      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.83999511      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   36-  37 .. Mmps =   60 Ndav =   7 Error = 7.76e-21 FLOPS = 3.70e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   37-  38 .. Mmps =   59 Ndav =   2 Error = 4.05e-21 FLOPS = 1.97e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   38-  39 .. Mmps =   56 Ndav =   2 Error = 7.02e-21 FLOPS = 2.10e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   39-  40 .. Mmps =   56 Ndav =   2 Error = 1.14e-20 FLOPS = 1.99e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   40-  41 .. Mmps =   60 Ndav =   2 Error = 1.82e-21 FLOPS = 1.77e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   41-  42 .. Mmps =   52 Ndav =   2 Error = 3.26e-22 FLOPS = 1.52e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   42-  43 .. Mmps =   51 Ndav =   2 Error = 2.22e-21 FLOPS = 1.45e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   43-  44 .. Mmps =   51 Ndav =   2 Error = 8.18e-21 FLOPS = 1.23e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   44-  45 .. Mmps =   46 Ndav =   2 Error = 5.52e-21 FLOPS = 1.06e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   45-  46 .. Mmps =   41 Ndav =   2 Error = 3.70e-22 FLOPS = 8.86e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   46-  47 .. Mmps =   39 Ndav =   2 Error = 9.86e-21 FLOPS = 6.85e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   47-  48 .. Mmps =   34 Ndav =   2 Error = 1.03e-20 FLOPS = 4.76e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   48-  49 .. Mmps =   31 Ndav =   2 Error = 9.22e-21 FLOPS = 3.22e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   49-  50 .. Mmps =   29 Ndav =   2 Error = 9.37e-21 FLOPS = 2.19e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   50-  51 .. Mmps =   24 Ndav =   2 Error = 3.11e-21 FLOPS = 1.44e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   51-  52 .. Mmps =   17 Ndav =   2 Error = 8.42e-21 FLOPS = 6.40e+08 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   52-  53 .. Mmps =   14 Ndav =   2 Error = 4.11e-22 FLOPS = 1.53e+08 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   53-  54 .. Mmps =    8 Ndav =   2 Error = 5.52e-21 FLOPS = 3.50e+07 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =      8.380 | E[  2] =      -5.8497912659     -5.8404793772 | DE = -6.61e-03 | DW = 1.98268e-08
+Time sweep =        4.851 | 181 GFLOP/SWP
+ | Dmem = 61.0 MB (1%) | Imem = 8.93 KB (90%) | Hmem = 357 MB | Wmem = 563 KB | Pmem = 1.31 MB
+ | Tread = 0.702 | Twrite = 0.609 | Tfpread = 0.699 | Tfpwrite = 0.606 | Tmporead = 0.000
+ | data = 983 MB | cpsd = 778 MB | Tasync = 0.000
+ | Trot = 0.479 | Tctr = 0.005 | Tint = 0.004 | Tmid = 0.000 | Tdctr = 0.452 | Tdiag = 0.039 | Tinfo = 0.032
+ | Teff = 1.337 | Tprt = 0.459 | Teig = 1.721 | Tblk = 3.646 | Tmve = 1.200 | Tdm = 0.020 | Tsplt = 0.044 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-05
+ <-- Site =   53-  54 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 2.71e+07 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   52-  53 .. Mmps =    3 Ndav =   2 Error = 0.00e+00 FLOPS = 1.39e+08 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   51-  52 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 7.06e+08 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   50-  51 .. Mmps =    5 Ndav =   2 Error = 0.00e+00 FLOPS = 1.47e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   49-  50 .. Mmps =    6 Ndav =   2 Error = 0.00e+00 FLOPS = 2.29e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   48-  49 .. Mmps =    7 Ndav =   2 Error = 0.00e+00 FLOPS = 3.44e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   47-  48 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 4.99e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   46-  47 .. Mmps =    9 Ndav =   2 Error = 0.00e+00 FLOPS = 7.35e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   45-  46 .. Mmps =   10 Ndav =   2 Error = 0.00e+00 FLOPS = 9.19e+09 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   44-  45 .. Mmps =   11 Ndav =   2 Error = 0.00e+00 FLOPS = 1.18e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   43-  44 .. Mmps =   12 Ndav =   2 Error = 0.00e+00 FLOPS = 1.34e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   42-  43 .. Mmps =   13 Ndav =   2 Error = 0.00e+00 FLOPS = 1.47e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   41-  42 .. Mmps =   14 Ndav =   2 Error = 0.00e+00 FLOPS = 1.60e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   40-  41 .. Mmps =   15 Ndav =   2 Error = 0.00e+00 FLOPS = 1.87e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   39-  40 .. Mmps =   16 Ndav =   2 Error = 0.00e+00 FLOPS = 2.00e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   38-  39 .. Mmps =   17 Ndav =   2 Error = 0.00e+00 FLOPS = 2.21e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   37-  38 .. Mmps =   18 Ndav =   2 Error = 0.00e+00 FLOPS = 2.22e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   36-  37 .. Mmps =   19 Ndav =   2 Error = 0.00e+00 FLOPS = 2.43e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   35-  36 .. Mmps =   20 Ndav =   2 Error = 0.00e+00 FLOPS = 2.51e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979127      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047938      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   34-  35 .. Mmps =   21 Ndav =   3 Error = 0.00e+00 FLOPS = 3.09e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979155      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84048797      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   33-  34 .. Mmps =   22 Ndav =   2 Error = 0.00e+00 FLOPS = 2.88e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979155      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84048797      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ <-- Site =   32-  33 .. Mmps =   23 Ndav =   4 Error = 0.00e+00 FLOPS = 4.09e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979157      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049519      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ <-- Site =   31-  32 .. Mmps =   24 Ndav =   2 Error = 0.00e+00 FLOPS = 2.99e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979157      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049519      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =   30-  31 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 3.93e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979157      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049519      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   29-  30 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 6.26e+10 Tdav = 0.00
+          .. E[  0] =     -5.84979157      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049519      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   28-  29 .. Mmps =   50 Ndav =   3 Error = 0.00e+00 FLOPS = 7.49e+10 Tdav = 0.02
+          .. E[  0] =     -5.84979693      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049531      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ <-- Site =   27-  28 .. Mmps =  100 Ndav =   3 Error = 0.00e+00 FLOPS = 9.43e+10 Tdav = 0.04
+          .. E[  0] =     -5.84979693      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049906      < U1F=4 U1F=1 > (1.000000) T = 0.09
+ <-- Site =   26-  27 .. Mmps =  200 Ndav =   3 Error = 0.00e+00 FLOPS = 1.18e+11 Tdav = 0.05
+          .. E[  0] =     -5.84979964      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049907      < U1F=4 U1F=1 > (1.000000) T = 0.12
+ <-- Site =   25-  26 .. Mmps =  250 Ndav =   2 Error = 9.63e-12 FLOPS = 1.28e+11 Tdav = 0.05
+          .. E[  0] =     -5.84979964      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049907      < U1F=4 U1F=1 > (1.000000) T = 0.16
+ <-- Site =   24-  25 .. Mmps =  250 Ndav =   2 Error = 3.40e-10 FLOPS = 1.19e+11 Tdav = 0.07
+          .. E[  0] =     -5.84979964      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049907      < U1F=4 U1F=1 > (1.000000) T = 0.22
+ <-- Site =   23-  24 .. Mmps =  250 Ndav =   2 Error = 1.72e-09 FLOPS = 1.26e+11 Tdav = 0.07
+          .. E[  0] =     -5.84979964      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049907      < U1F=4 U1F=1 > (1.000000) T = 0.22
+ <-- Site =   22-  23 .. Mmps =  250 Ndav =   2 Error = 9.91e-09 FLOPS = 1.39e+11 Tdav = 0.06
+          .. E[  0] =     -5.84979964      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049906      < U1F=4 U1F=1 > (1.000000) T = 0.20
+ <-- Site =   21-  22 .. Mmps =  250 Ndav =   2 Error = 4.05e-08 FLOPS = 1.32e+11 Tdav = 0.06
+          .. E[  0] =     -5.84979959      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049901      < U1F=4 U1F=1 > (1.000000) T = 0.21
+ <-- Site =   20-  21 .. Mmps =  250 Ndav =   2 Error = 2.29e-07 FLOPS = 1.37e+11 Tdav = 0.06
+          .. E[  0] =     -5.84979930      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049874      < U1F=4 U1F=1 > (1.000000) T = 0.21
+ <-- Site =   19-  20 .. Mmps =  250 Ndav =   2 Error = 3.75e-07 FLOPS = 1.29e+11 Tdav = 0.06
+          .. E[  0] =     -5.84979755      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049724      < U1F=4 U1F=1 > (1.000000) T = 0.21
+ <-- Site =   18-  19 .. Mmps =  250 Ndav =   4 Error = 3.65e-07 FLOPS = 1.32e+11 Tdav = 0.12
+          .. E[  0] =     -5.84979722      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049735      < U1F=4 U1F=1 > (1.000000) T = 0.27
+ <-- Site =   17-  18 .. Mmps =  250 Ndav =   2 Error = 2.65e-07 FLOPS = 1.32e+11 Tdav = 0.06
+          .. E[  0] =     -5.84979454      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049486      < U1F=4 U1F=1 > (1.000000) T = 0.21
+ <-- Site =   16-  17 .. Mmps =  250 Ndav =   3 Error = 5.41e-07 FLOPS = 1.35e+11 Tdav = 0.10
+          .. E[  0] =     -5.84979450      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049306      < U1F=4 U1F=1 > (1.000000) T = 0.25
+ <-- Site =   15-  16 .. Mmps =  250 Ndav =   2 Error = 2.90e-07 FLOPS = 1.32e+11 Tdav = 0.06
+          .. E[  0] =     -5.84979094      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84048955      < U1F=4 U1F=1 > (1.000000) T = 0.22
+ <-- Site =   14-  15 .. Mmps =  250 Ndav =   3 Error = 1.05e-06 FLOPS = 1.35e+11 Tdav = 0.10
+          .. E[  0] =     -5.84978916      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049004      < U1F=4 U1F=1 > (1.000000) T = 0.26
+ <-- Site =   13-  14 .. Mmps =  250 Ndav =   3 Error = 1.33e-06 FLOPS = 1.30e+11 Tdav = 0.09
+          .. E[  0] =     -5.84978524      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84048278      < U1F=4 U1F=1 > (1.000000) T = 0.23
+ <-- Site =   12-  13 .. Mmps =  250 Ndav =   3 Error = 3.29e-07 FLOPS = 1.30e+11 Tdav = 0.07
+          .. E[  0] =     -5.84977639      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047597      < U1F=4 U1F=1 > (1.000000) T = 0.20
+ <-- Site =   11-  12 .. Mmps =  250 Ndav =   3 Error = 4.44e-08 FLOPS = 1.23e+11 Tdav = 0.06
+          .. E[  0] =     -5.84977852      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047448      < U1F=4 U1F=1 > (1.000000) T = 0.17
+ <-- Site =   10-  11 .. Mmps =  250 Ndav =   2 Error = 7.95e-09 FLOPS = 1.15e+11 Tdav = 0.03
+          .. E[  0] =     -5.84977835      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.13
+ <-- Site =    9-  10 .. Mmps =  250 Ndav =   2 Error = 6.31e-10 FLOPS = 1.02e+11 Tdav = 0.02
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.10
+ <-- Site =    8-   9 .. Mmps =  250 Ndav =   2 Error = 8.08e-10 FLOPS = 9.30e+10 Tdav = 0.01
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ <-- Site =    7-   8 .. Mmps =  250 Ndav =   2 Error = 2.05e-10 FLOPS = 7.65e+10 Tdav = 0.01
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ <-- Site =    6-   7 .. Mmps =  250 Ndav =   2 Error = 1.14e-11 FLOPS = 5.68e+10 Tdav = 0.01
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ <-- Site =    5-   6 .. Mmps =  250 Ndav =   2 Error = 2.69e-15 FLOPS = 3.73e+10 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =    4-   5 .. Mmps =  181 Ndav =   2 Error = 5.82e-20 FLOPS = 2.24e+10 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =    3-   4 .. Mmps =  108 Ndav =   2 Error = 2.67e-20 FLOPS = 1.46e+10 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =    2-   3 .. Mmps =   54 Ndav =   2 Error = 5.32e-20 FLOPS = 7.15e+09 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    1-   2 .. Mmps =   26 Ndav =   2 Error = 8.23e-21 FLOPS = 1.03e+09 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    0-   1 .. Mmps =   11 Ndav =   2 Error = 7.78e-22 FLOPS = 6.91e+07 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =     12.607 | E[  2] =      -5.8497996404     -5.8404990663 | DE = -1.97e-05 | DW = 1.33488e-06
+Time sweep =        4.226 | 151 GFLOP/SWP
+ | Dmem = 61.3 MB (1%) | Imem = 8.93 KB (90%) | Hmem = 394 MB | Wmem = 748 KB | Pmem = 1.55 MB
+ | Tread = 0.368 | Twrite = 0.569 | Tfpread = 0.367 | Tfpwrite = 0.566 | Tmporead = 0.000
+ | data = 937 MB | cpsd = 705 MB | Tasync = 0.000
+ | Trot = 0.450 | Tctr = 0.002 | Tint = 0.004 | Tmid = 0.000 | Tdctr = 0.008 | Tdiag = 0.042 | Tinfo = 0.028
+ | Teff = 1.023 | Tprt = 0.596 | Teig = 1.302 | Tblk = 3.073 | Tmve = 1.147 | Tdm = 0.026 | Tsplt = 0.053 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+ --> Site =    0-   1 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 5.36e+07 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    1-   2 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 9.88e+08 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    2-   3 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 7.60e+09 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047435      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    3-   4 .. Mmps =   16 Ndav =   3 Error = 0.00e+00 FLOPS = 1.76e+10 Tdav = 0.00
+          .. E[  0] =     -5.84977834      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047491      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    4-   5 .. Mmps =   31 Ndav =   3 Error = 0.00e+00 FLOPS = 2.81e+10 Tdav = 0.00
+          .. E[  0] =     -5.84977916      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047491      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    5-   6 .. Mmps =   57 Ndav =   3 Error = 0.00e+00 FLOPS = 3.98e+10 Tdav = 0.00
+          .. E[  0] =     -5.84977917      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047545      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =    6-   7 .. Mmps =   99 Ndav =   3 Error = 0.00e+00 FLOPS = 6.07e+10 Tdav = 0.01
+          .. E[  0] =     -5.84977971      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047546      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =    7-   8 .. Mmps =  163 Ndav =   3 Error = 0.00e+00 FLOPS = 7.85e+10 Tdav = 0.01
+          .. E[  0] =     -5.84977972      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047593      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =    8-   9 .. Mmps =  256 Ndav =   3 Error = 0.00e+00 FLOPS = 9.50e+10 Tdav = 0.02
+          .. E[  0] =     -5.84978007      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047594      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ --> Site =    9-  10 .. Mmps =  354 Ndav =   3 Error = 3.87e-20 FLOPS = 1.04e+11 Tdav = 0.03
+          .. E[  0] =     -5.84978007      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047621      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ --> Site =   10-  11 .. Mmps =  439 Ndav =   2 Error = 1.16e-20 FLOPS = 1.12e+11 Tdav = 0.04
+          .. E[  0] =     -5.84978007      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047621      < U1F=4 U1F=1 > (1.000000) T = 0.19
+ --> Site =   11-  12 .. Mmps =  500 Ndav =   4 Error = 3.32e-16 FLOPS = 1.16e+11 Tdav = 0.13
+          .. E[  0] =     -5.84978041      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047648      < U1F=4 U1F=1 > (1.000000) T = 0.44
+ --> Site =   12-  13 .. Mmps =  500 Ndav =   4 Error = 2.50e-12 FLOPS = 1.35e+11 Tdav = 0.18
+          .. E[  0] =     -5.84978240      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84047798      < U1F=4 U1F=1 > (1.000000) T = 0.61
+ --> Site =   13-  14 .. Mmps =  500 Ndav =   5 Error = 3.65e-11 FLOPS = 1.31e+11 Tdav = 0.30
+          .. E[  0] =     -5.84979128      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84048786      < U1F=4 U1F=1 > (1.000000) T = 0.84
+ --> Site =   14-  15 .. Mmps =  500 Ndav =   5 Error = 4.56e-11 FLOPS = 1.33e+11 Tdav = 0.35
+          .. E[  0] =     -5.84979878      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049540      < U1F=4 U1F=1 > (1.000000) T = 0.93
+ --> Site =   15-  16 .. Mmps =  500 Ndav =   4 Error = 2.34e-11 FLOPS = 1.32e+11 Tdav = 0.29
+          .. E[  0] =     -5.84980081      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84049757      < U1F=4 U1F=1 > (1.000000) T = 0.89
+ --> Site =   16-  17 .. Mmps =  500 Ndav =   4 Error = 6.12e-11 FLOPS = 1.34e+11 Tdav = 0.31
+          .. E[  0] =     -5.84980458      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84050177      < U1F=4 U1F=1 > (1.000000) T = 0.89
+ --> Site =   17-  18 .. Mmps =  500 Ndav =   4 Error = 5.12e-11 FLOPS = 1.41e+11 Tdav = 0.29
+          .. E[  0] =     -5.84980705      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84050414      < U1F=4 U1F=1 > (1.000000) T = 0.84
+ --> Site =   18-  19 .. Mmps =  500 Ndav =   4 Error = 1.09e-10 FLOPS = 1.41e+11 Tdav = 0.29
+          .. E[  0] =     -5.84981018      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84050705      < U1F=4 U1F=1 > (1.000000) T = 0.84
+ --> Site =   19-  20 .. Mmps =  500 Ndav =   4 Error = 9.06e-11 FLOPS = 1.36e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981447      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051080      < U1F=4 U1F=1 > (1.000000) T = 0.87
+ --> Site =   20-  21 .. Mmps =  500 Ndav =   4 Error = 8.91e-11 FLOPS = 1.39e+11 Tdav = 0.32
+          .. E[  0] =     -5.84981698      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051319      < U1F=4 U1F=1 > (1.000000) T = 0.87
+ --> Site =   21-  22 .. Mmps =  500 Ndav =   4 Error = 3.17e-11 FLOPS = 1.39e+11 Tdav = 0.32
+          .. E[  0] =     -5.84981783      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051387      < U1F=4 U1F=1 > (1.000000) T = 0.90
+ --> Site =   22-  23 .. Mmps =  500 Ndav =   4 Error = 1.21e-11 FLOPS = 1.45e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981811      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051433      < U1F=4 U1F=1 > (1.000000) T = 0.88
+ --> Site =   23-  24 .. Mmps =  500 Ndav =   4 Error = 2.77e-12 FLOPS = 1.48e+11 Tdav = 0.33
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051468      < U1F=4 U1F=1 > (1.000000) T = 0.92
+ --> Site =   24-  25 .. Mmps =  500 Ndav =   3 Error = 2.11e-12 FLOPS = 1.38e+11 Tdav = 0.27
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.90
+ --> Site =   25-  26 .. Mmps =  500 Ndav =   2 Error = 6.92e-13 FLOPS = 1.29e+11 Tdav = 0.16
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.80
+ --> Site =   26-  27 .. Mmps =  500 Ndav =   2 Error = 3.67e-14 FLOPS = 1.15e+11 Tdav = 0.13
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.74
+ --> Site =   27-  28 .. Mmps =  469 Ndav =   2 Error = 6.67e-20 FLOPS = 9.39e+10 Tdav = 0.10
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.70
+ --> Site =   28-  29 .. Mmps =  177 Ndav =   2 Error = 4.55e-20 FLOPS = 8.02e+10 Tdav = 0.07
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.62
+ --> Site =   29-  30 .. Mmps =   51 Ndav =   2 Error = 9.81e-21 FLOPS = 6.91e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.17
+ --> Site =   30-  31 .. Mmps =   78 Ndav =   2 Error = 2.88e-23 FLOPS = 4.58e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   31-  32 .. Mmps =   77 Ndav =   2 Error = 2.19e-23 FLOPS = 3.83e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ --> Site =   32-  33 .. Mmps =   77 Ndav =   2 Error = 1.36e-21 FLOPS = 3.60e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ --> Site =   33-  34 .. Mmps =   78 Ndav =   2 Error = 2.51e-22 FLOPS = 3.18e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ --> Site =   34-  35 .. Mmps =   76 Ndav =   2 Error = 3.53e-21 FLOPS = 3.18e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   35-  36 .. Mmps =   74 Ndav =   2 Error = 9.04e-21 FLOPS = 3.09e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   36-  37 .. Mmps =   75 Ndav =   2 Error = 1.06e-20 FLOPS = 2.88e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   37-  38 .. Mmps =   74 Ndav =   2 Error = 1.66e-21 FLOPS = 2.61e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   38-  39 .. Mmps =   71 Ndav =   2 Error = 1.96e-21 FLOPS = 2.58e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   39-  40 .. Mmps =   68 Ndav =   2 Error = 1.07e-20 FLOPS = 2.37e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   40-  41 .. Mmps =   63 Ndav =   2 Error = 1.97e-20 FLOPS = 2.13e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   41-  42 .. Mmps =   58 Ndav =   2 Error = 6.10e-22 FLOPS = 1.77e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   42-  43 .. Mmps =   54 Ndav =   2 Error = 3.17e-22 FLOPS = 1.57e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   43-  44 .. Mmps =   50 Ndav =   2 Error = 1.19e-21 FLOPS = 1.40e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   44-  45 .. Mmps =   46 Ndav =   2 Error = 1.38e-21 FLOPS = 1.15e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   45-  46 .. Mmps =   43 Ndav =   2 Error = 1.97e-23 FLOPS = 9.13e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   46-  47 .. Mmps =   38 Ndav =   2 Error = 3.21e-21 FLOPS = 6.00e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   47-  48 .. Mmps =   33 Ndav =   2 Error = 2.34e-22 FLOPS = 4.50e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   48-  49 .. Mmps =   31 Ndav =   2 Error = 8.51e-21 FLOPS = 3.17e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   49-  50 .. Mmps =   26 Ndav =   2 Error = 8.21e-21 FLOPS = 2.25e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   50-  51 .. Mmps =   21 Ndav =   2 Error = 2.27e-21 FLOPS = 1.32e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   51-  52 .. Mmps =   18 Ndav =   2 Error = 1.96e-21 FLOPS = 5.85e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   52-  53 .. Mmps =   14 Ndav =   2 Error = 5.55e-21 FLOPS = 1.60e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   53-  54 .. Mmps =   10 Ndav =   2 Error = 7.58e-22 FLOPS = 3.33e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =     28.139 | E[  2] =      -5.8498183032     -5.8405148752 | DE = -1.58e-05 | DW = 1.08953e-10
+Time sweep =       15.532 | 569 GFLOP/SWP
+ | Dmem = 259 MB (0%) | Imem = 8.93 KB (90%) | Hmem = 0.98 GB | Wmem = 1.27 MB | Pmem = 2.92 MB
+ | Tread = 1.992 | Twrite = 2.351 | Tfpread = 1.990 | Tfpwrite = 2.349 | Tmporead = 0.000
+ | data = 3.76 GB | cpsd = 2.95 GB | Tasync = 0.000
+ | Trot = 2.644 | Tctr = 0.011 | Tint = 0.004 | Tmid = 0.000 | Tdctr = 1.529 | Tdiag = 0.065 | Tinfo = 0.037
+ | Teff = 3.616 | Tprt = 1.760 | Teig = 4.605 | Tblk = 10.367 | Tmve = 5.159 | Tdm = 0.077 | Tsplt = 0.179 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+ <-- Site =   53-  54 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 2.57e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   52-  53 .. Mmps =    3 Ndav =   2 Error = 0.00e+00 FLOPS = 1.68e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   51-  52 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 5.92e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   50-  51 .. Mmps =    5 Ndav =   2 Error = 0.00e+00 FLOPS = 1.38e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   49-  50 .. Mmps =    6 Ndav =   2 Error = 0.00e+00 FLOPS = 2.35e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   48-  49 .. Mmps =    7 Ndav =   2 Error = 0.00e+00 FLOPS = 3.37e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   47-  48 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 5.12e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   46-  47 .. Mmps =    9 Ndav =   2 Error = 0.00e+00 FLOPS = 7.39e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   45-  46 .. Mmps =   10 Ndav =   2 Error = 0.00e+00 FLOPS = 8.88e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   44-  45 .. Mmps =   11 Ndav =   2 Error = 0.00e+00 FLOPS = 1.19e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   43-  44 .. Mmps =   12 Ndav =   2 Error = 0.00e+00 FLOPS = 1.37e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   42-  43 .. Mmps =   13 Ndav =   2 Error = 0.00e+00 FLOPS = 1.73e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   41-  42 .. Mmps =   14 Ndav =   2 Error = 0.00e+00 FLOPS = 1.95e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   40-  41 .. Mmps =   15 Ndav =   2 Error = 0.00e+00 FLOPS = 2.31e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   39-  40 .. Mmps =   16 Ndav =   2 Error = 0.00e+00 FLOPS = 2.53e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   38-  39 .. Mmps =   17 Ndav =   2 Error = 0.00e+00 FLOPS = 2.55e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   37-  38 .. Mmps =   18 Ndav =   2 Error = 0.00e+00 FLOPS = 2.51e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   36-  37 .. Mmps =   19 Ndav =   2 Error = 0.00e+00 FLOPS = 2.90e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   35-  36 .. Mmps =   20 Ndav =   2 Error = 0.00e+00 FLOPS = 3.03e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   34-  35 .. Mmps =   21 Ndav =   2 Error = 0.00e+00 FLOPS = 3.03e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   33-  34 .. Mmps =   22 Ndav =   2 Error = 0.00e+00 FLOPS = 3.30e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ <-- Site =   32-  33 .. Mmps =   23 Ndav =   2 Error = 0.00e+00 FLOPS = 3.40e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ <-- Site =   31-  32 .. Mmps =   24 Ndav =   2 Error = 0.00e+00 FLOPS = 3.60e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ <-- Site =   30-  31 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 4.61e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   29-  30 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 6.93e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ <-- Site =   28-  29 .. Mmps =   50 Ndav =   2 Error = 0.00e+00 FLOPS = 7.60e+10 Tdav = 0.07
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.24
+ <-- Site =   27-  28 .. Mmps =  100 Ndav =   2 Error = 0.00e+00 FLOPS = 9.25e+10 Tdav = 0.10
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.30
+ <-- Site =   26-  27 .. Mmps =  200 Ndav =   2 Error = 0.00e+00 FLOPS = 1.15e+11 Tdav = 0.13
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.35
+ <-- Site =   25-  26 .. Mmps =  400 Ndav =   2 Error = 0.00e+00 FLOPS = 1.28e+11 Tdav = 0.17
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.44
+ <-- Site =   24-  25 .. Mmps =  500 Ndav =   2 Error = 4.43e-15 FLOPS = 1.34e+11 Tdav = 0.24
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.69
+ <-- Site =   23-  24 .. Mmps =  500 Ndav =   2 Error = 6.27e-13 FLOPS = 1.43e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 0.96
+ <-- Site =   22-  23 .. Mmps =  500 Ndav =   2 Error = 1.04e-11 FLOPS = 1.44e+11 Tdav = 0.33
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 1.02
+ <-- Site =   21-  22 .. Mmps =  500 Ndav =   2 Error = 3.72e-11 FLOPS = 1.47e+11 Tdav = 0.35
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 1.08
+ <-- Site =   20-  21 .. Mmps =  500 Ndav =   2 Error = 2.02e-10 FLOPS = 1.46e+11 Tdav = 0.39
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051488      < U1F=4 U1F=1 > (1.000000) T = 1.13
+ <-- Site =   19-  20 .. Mmps =  500 Ndav =   2 Error = 7.65e-10 FLOPS = 1.58e+11 Tdav = 0.35
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051487      < U1F=4 U1F=1 > (1.000000) T = 1.07
+ <-- Site =   18-  19 .. Mmps =  500 Ndav =   2 Error = 8.49e-10 FLOPS = 1.48e+11 Tdav = 0.35
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051487      < U1F=4 U1F=1 > (1.000000) T = 1.08
+ <-- Site =   17-  18 .. Mmps =  500 Ndav =   2 Error = 7.06e-10 FLOPS = 1.40e+11 Tdav = 0.36
+          .. E[  0] =     -5.84981830      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.09
+ <-- Site =   16-  17 .. Mmps =  500 Ndav =   2 Error = 6.22e-10 FLOPS = 1.41e+11 Tdav = 0.36
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.09
+ <-- Site =   15-  16 .. Mmps =  500 Ndav =   2 Error = 2.71e-10 FLOPS = 1.43e+11 Tdav = 0.33
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.05
+ <-- Site =   14-  15 .. Mmps =  500 Ndav =   2 Error = 7.15e-10 FLOPS = 1.43e+11 Tdav = 0.32
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.05
+ <-- Site =   13-  14 .. Mmps =  500 Ndav =   2 Error = 3.07e-10 FLOPS = 1.40e+11 Tdav = 0.28
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.96
+ <-- Site =   12-  13 .. Mmps =  500 Ndav =   2 Error = 4.39e-11 FLOPS = 1.31e+11 Tdav = 0.24
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.82
+ <-- Site =   11-  12 .. Mmps =  500 Ndav =   2 Error = 7.90e-12 FLOPS = 1.31e+11 Tdav = 0.16
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.61
+ <-- Site =   10-  11 .. Mmps =  500 Ndav =   2 Error = 4.77e-12 FLOPS = 1.29e+11 Tdav = 0.10
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.45
+ <-- Site =    9-  10 .. Mmps =  500 Ndav =   2 Error = 8.46e-14 FLOPS = 1.22e+11 Tdav = 0.06
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.33
+ <-- Site =    8-   9 .. Mmps =  500 Ndav =   2 Error = 1.43e-14 FLOPS = 1.13e+11 Tdav = 0.04
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.23
+ <-- Site =    7-   8 .. Mmps =  500 Ndav =   2 Error = 7.55e-18 FLOPS = 8.90e+10 Tdav = 0.02
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.17
+ <-- Site =    6-   7 .. Mmps =  414 Ndav =   2 Error = 8.25e-20 FLOPS = 6.62e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.13
+ <-- Site =    5-   6 .. Mmps =  296 Ndav =   2 Error = 5.08e-20 FLOPS = 4.80e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ <-- Site =    4-   5 .. Mmps =  185 Ndav =   2 Error = 6.90e-20 FLOPS = 2.92e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =    3-   4 .. Mmps =  101 Ndav =   2 Error = 3.81e-20 FLOPS = 1.73e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =    2-   3 .. Mmps =   56 Ndav =   2 Error = 4.47e-20 FLOPS = 7.08e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    1-   2 .. Mmps =   24 Ndav =   2 Error = 1.03e-20 FLOPS = 9.86e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    0-   1 .. Mmps =   12 Ndav =   2 Error = 2.33e-22 FLOPS = 6.17e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =     44.962 | E[  2] =      -5.8498183032     -5.8405148752 | DE = 1.39e-12 | DW = 8.49459e-10
+Time sweep =       16.823 | 656 GFLOP/SWP
+ | Dmem = 261 MB (1%) | Imem = 8.93 KB (90%) | Hmem = 1.47 GB | Wmem = 2.37 MB | Pmem = 5.75 MB
+ | Tread = 1.518 | Twrite = 2.058 | Tfpread = 1.517 | Tfpwrite = 2.055 | Tmporead = 0.000
+ | data = 3.41 GB | cpsd = 2.53 GB | Tasync = 0.000
+ | Trot = 2.437 | Tctr = 0.002 | Tint = 0.004 | Tmid = 0.000 | Tdctr = 0.008 | Tdiag = 0.080 | Tinfo = 0.035
+ | Teff = 3.720 | Tprt = 2.537 | Teig = 5.115 | Tblk = 11.949 | Tmve = 4.868 | Tdm = 0.135 | Tsplt = 0.214 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+ --> Site =    0-   1 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 4.98e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    1-   2 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 1.11e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    2-   3 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 7.26e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    3-   4 .. Mmps =   16 Ndav =   2 Error = 0.00e+00 FLOPS = 1.70e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    4-   5 .. Mmps =   31 Ndav =   2 Error = 0.00e+00 FLOPS = 3.12e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    5-   6 .. Mmps =   57 Ndav =   2 Error = 0.00e+00 FLOPS = 4.86e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =    6-   7 .. Mmps =   99 Ndav =   2 Error = 0.00e+00 FLOPS = 6.65e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ --> Site =    7-   8 .. Mmps =  163 Ndav =   2 Error = 0.00e+00 FLOPS = 9.12e+10 Tdav = 0.02
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.08
+ --> Site =    8-   9 .. Mmps =  256 Ndav =   2 Error = 0.00e+00 FLOPS = 1.18e+11 Tdav = 0.03
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ --> Site =    9-  10 .. Mmps =  369 Ndav =   2 Error = 3.91e-20 FLOPS = 1.29e+11 Tdav = 0.06
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.19
+ --> Site =   10-  11 .. Mmps =  491 Ndav =   2 Error = 5.56e-20 FLOPS = 1.44e+11 Tdav = 0.09
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.33
+ --> Site =   11-  12 .. Mmps =  500 Ndav =   2 Error = 3.55e-15 FLOPS = 1.21e+11 Tdav = 0.18
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.62
+ --> Site =   12-  13 .. Mmps =  500 Ndav =   2 Error = 4.18e-12 FLOPS = 1.39e+11 Tdav = 0.23
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.77
+ --> Site =   13-  14 .. Mmps =  500 Ndav =   2 Error = 2.93e-11 FLOPS = 1.44e+11 Tdav = 0.27
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.89
+ --> Site =   14-  15 .. Mmps =  500 Ndav =   2 Error = 5.48e-11 FLOPS = 1.49e+11 Tdav = 0.29
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.99
+ --> Site =   15-  16 .. Mmps =  500 Ndav =   2 Error = 5.20e-11 FLOPS = 1.48e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 1.03
+ --> Site =   16-  17 .. Mmps =  500 Ndav =   2 Error = 1.26e-10 FLOPS = 1.46e+11 Tdav = 0.34
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 1.03
+ --> Site =   17-  18 .. Mmps =  500 Ndav =   2 Error = 1.32e-10 FLOPS = 1.49e+11 Tdav = 0.34
+          .. E[  0] =     -5.84981829      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 1.02
+ --> Site =   18-  19 .. Mmps =  500 Ndav =   3 Error = 3.43e-10 FLOPS = 1.62e+11 Tdav = 0.49
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.17
+ --> Site =   19-  20 .. Mmps =  500 Ndav =   2 Error = 2.79e-10 FLOPS = 1.59e+11 Tdav = 0.36
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.06
+ --> Site =   20-  21 .. Mmps =  500 Ndav =   2 Error = 2.88e-10 FLOPS = 1.54e+11 Tdav = 0.39
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.12
+ --> Site =   21-  22 .. Mmps =  500 Ndav =   2 Error = 1.35e-10 FLOPS = 1.53e+11 Tdav = 0.36
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.08
+ --> Site =   22-  23 .. Mmps =  500 Ndav =   2 Error = 5.60e-11 FLOPS = 1.54e+11 Tdav = 0.34
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.08
+ --> Site =   23-  24 .. Mmps =  500 Ndav =   2 Error = 9.45e-12 FLOPS = 1.49e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.07
+ --> Site =   24-  25 .. Mmps =  500 Ndav =   2 Error = 5.40e-12 FLOPS = 1.37e+11 Tdav = 0.24
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.92
+ --> Site =   25-  26 .. Mmps =  500 Ndav =   2 Error = 7.76e-13 FLOPS = 1.34e+11 Tdav = 0.16
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.79
+ --> Site =   26-  27 .. Mmps =  500 Ndav =   2 Error = 3.89e-14 FLOPS = 1.21e+11 Tdav = 0.12
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.71
+ --> Site =   27-  28 .. Mmps =  467 Ndav =   2 Error = 7.98e-20 FLOPS = 1.00e+11 Tdav = 0.09
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.67
+ --> Site =   28-  29 .. Mmps =  178 Ndav =   2 Error = 3.87e-20 FLOPS = 8.26e+10 Tdav = 0.06
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.61
+ --> Site =   29-  30 .. Mmps =   50 Ndav =   2 Error = 2.28e-21 FLOPS = 7.37e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.16
+ --> Site =   30-  31 .. Mmps =   77 Ndav =   2 Error = 7.25e-23 FLOPS = 4.97e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   31-  32 .. Mmps =   76 Ndav =   2 Error = 1.00e-22 FLOPS = 3.90e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ --> Site =   32-  33 .. Mmps =   76 Ndav =   2 Error = 3.37e-21 FLOPS = 3.79e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ --> Site =   33-  34 .. Mmps =   75 Ndav =   2 Error = 2.71e-22 FLOPS = 3.55e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ --> Site =   34-  35 .. Mmps =   75 Ndav =   2 Error = 7.42e-21 FLOPS = 3.24e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   35-  36 .. Mmps =   74 Ndav =   2 Error = 3.94e-22 FLOPS = 3.17e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   36-  37 .. Mmps =   75 Ndav =   2 Error = 1.21e-22 FLOPS = 2.96e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   37-  38 .. Mmps =   73 Ndav =   2 Error = 6.61e-22 FLOPS = 2.75e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   38-  39 .. Mmps =   70 Ndav =   2 Error = 9.38e-21 FLOPS = 2.75e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   39-  40 .. Mmps =   69 Ndav =   2 Error = 7.14e-21 FLOPS = 2.52e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   40-  41 .. Mmps =   64 Ndav =   2 Error = 1.51e-20 FLOPS = 2.21e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   41-  42 .. Mmps =   58 Ndav =   2 Error = 4.38e-22 FLOPS = 1.98e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   42-  43 .. Mmps =   54 Ndav =   2 Error = 3.50e-22 FLOPS = 1.76e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   43-  44 .. Mmps =   49 Ndav =   2 Error = 4.80e-21 FLOPS = 1.42e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   44-  45 .. Mmps =   46 Ndav =   2 Error = 2.12e-21 FLOPS = 1.16e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   45-  46 .. Mmps =   43 Ndav =   2 Error = 3.81e-23 FLOPS = 9.42e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   46-  47 .. Mmps =   37 Ndav =   2 Error = 1.79e-21 FLOPS = 7.89e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   47-  48 .. Mmps =   33 Ndav =   2 Error = 3.52e-22 FLOPS = 5.35e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   48-  49 .. Mmps =   32 Ndav =   2 Error = 4.33e-21 FLOPS = 3.50e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   49-  50 .. Mmps =   27 Ndav =   2 Error = 6.07e-21 FLOPS = 2.32e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   50-  51 .. Mmps =   22 Ndav =   2 Error = 9.92e-21 FLOPS = 1.40e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   51-  52 .. Mmps =   20 Ndav =   2 Error = 1.40e-22 FLOPS = 6.00e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   52-  53 .. Mmps =   14 Ndav =   2 Error = 2.16e-22 FLOPS = 2.15e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   53-  54 .. Mmps =   10 Ndav =   2 Error = 1.16e-21 FLOPS = 3.43e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =     62.977 | E[  2] =      -5.8498184506     -5.8405148645 | DE = 1.08e-08 | DW = 3.43490e-10
+Time sweep =       18.015 | 694 GFLOP/SWP
+ | Dmem = 258 MB (1%) | Imem = 8.93 KB (90%) | Hmem = 1.48 GB | Wmem = 2.47 MB | Pmem = 5.86 MB
+ | Tread = 2.754 | Twrite = 2.300 | Tfpread = 2.752 | Tfpwrite = 2.297 | Tmporead = 0.000
+ | data = 3.80 GB | cpsd = 2.98 GB | Tasync = 0.000
+ | Trot = 2.563 | Tctr = 0.010 | Tint = 0.008 | Tmid = 0.000 | Tdctr = 1.494 | Tdiag = 0.075 | Tinfo = 0.034
+ | Teff = 4.711 | Tprt = 2.395 | Teig = 5.156 | Tblk = 12.813 | Tmve = 5.195 | Tdm = 0.116 | Tsplt = 0.203 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-06
+ <-- Site =   53-  54 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 2.82e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   52-  53 .. Mmps =    3 Ndav =   2 Error = 0.00e+00 FLOPS = 2.12e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   51-  52 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 6.17e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   50-  51 .. Mmps =    5 Ndav =   2 Error = 0.00e+00 FLOPS = 1.47e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   49-  50 .. Mmps =    6 Ndav =   2 Error = 0.00e+00 FLOPS = 2.52e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   48-  49 .. Mmps =    7 Ndav =   2 Error = 0.00e+00 FLOPS = 3.72e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   47-  48 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 4.98e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   46-  47 .. Mmps =    9 Ndav =   2 Error = 0.00e+00 FLOPS = 7.95e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   45-  46 .. Mmps =   10 Ndav =   2 Error = 0.00e+00 FLOPS = 9.31e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   44-  45 .. Mmps =   11 Ndav =   2 Error = 0.00e+00 FLOPS = 1.23e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   43-  44 .. Mmps =   12 Ndav =   2 Error = 0.00e+00 FLOPS = 1.54e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   42-  43 .. Mmps =   13 Ndav =   2 Error = 0.00e+00 FLOPS = 1.82e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   41-  42 .. Mmps =   14 Ndav =   2 Error = 0.00e+00 FLOPS = 2.11e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   40-  41 .. Mmps =   15 Ndav =   2 Error = 0.00e+00 FLOPS = 2.31e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   39-  40 .. Mmps =   16 Ndav =   2 Error = 0.00e+00 FLOPS = 2.73e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   38-  39 .. Mmps =   17 Ndav =   2 Error = 0.00e+00 FLOPS = 2.81e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   37-  38 .. Mmps =   18 Ndav =   2 Error = 0.00e+00 FLOPS = 2.50e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   36-  37 .. Mmps =   19 Ndav =   2 Error = 0.00e+00 FLOPS = 3.02e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   35-  36 .. Mmps =   20 Ndav =   2 Error = 0.00e+00 FLOPS = 3.06e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   34-  35 .. Mmps =   21 Ndav =   2 Error = 0.00e+00 FLOPS = 3.27e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   33-  34 .. Mmps =   22 Ndav =   2 Error = 0.00e+00 FLOPS = 3.53e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ <-- Site =   32-  33 .. Mmps =   23 Ndav =   2 Error = 0.00e+00 FLOPS = 3.83e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ <-- Site =   31-  32 .. Mmps =   24 Ndav =   2 Error = 0.00e+00 FLOPS = 3.91e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =   30-  31 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 4.96e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   29-  30 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 7.46e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ <-- Site =   28-  29 .. Mmps =   50 Ndav =   2 Error = 0.00e+00 FLOPS = 8.26e+10 Tdav = 0.06
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.22
+ <-- Site =   27-  28 .. Mmps =  100 Ndav =   2 Error = 0.00e+00 FLOPS = 1.04e+11 Tdav = 0.09
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.27
+ <-- Site =   26-  27 .. Mmps =  200 Ndav =   2 Error = 0.00e+00 FLOPS = 1.28e+11 Tdav = 0.12
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.31
+ <-- Site =   25-  26 .. Mmps =  400 Ndav =   2 Error = 0.00e+00 FLOPS = 1.33e+11 Tdav = 0.16
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.42
+ <-- Site =   24-  25 .. Mmps =  500 Ndav =   2 Error = 4.20e-15 FLOPS = 1.39e+11 Tdav = 0.24
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.64
+ <-- Site =   23-  24 .. Mmps =  500 Ndav =   2 Error = 3.98e-13 FLOPS = 1.47e+11 Tdav = 0.32
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.93
+ <-- Site =   22-  23 .. Mmps =  500 Ndav =   2 Error = 4.57e-12 FLOPS = 1.50e+11 Tdav = 0.33
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.01
+ <-- Site =   21-  22 .. Mmps =  500 Ndav =   2 Error = 1.77e-11 FLOPS = 1.44e+11 Tdav = 0.38
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.10
+ <-- Site =   20-  21 .. Mmps =  500 Ndav =   2 Error = 5.48e-11 FLOPS = 1.55e+11 Tdav = 0.37
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.05
+ <-- Site =   19-  20 .. Mmps =  500 Ndav =   2 Error = 1.69e-10 FLOPS = 1.53e+11 Tdav = 0.36
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.05
+ <-- Site =   18-  19 .. Mmps =  500 Ndav =   2 Error = 4.96e-10 FLOPS = 1.49e+11 Tdav = 0.35
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.04
+ <-- Site =   17-  18 .. Mmps =  500 Ndav =   2 Error = 3.46e-10 FLOPS = 1.49e+11 Tdav = 0.34
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.02
+ <-- Site =   16-  17 .. Mmps =  500 Ndav =   2 Error = 3.26e-10 FLOPS = 1.46e+11 Tdav = 0.33
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.02
+ <-- Site =   15-  16 .. Mmps =  500 Ndav =   2 Error = 1.27e-10 FLOPS = 1.45e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.01
+ <-- Site =   14-  15 .. Mmps =  500 Ndav =   2 Error = 3.29e-10 FLOPS = 1.41e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 1.00
+ <-- Site =   13-  14 .. Mmps =  500 Ndav =   2 Error = 2.09e-10 FLOPS = 1.36e+11 Tdav = 0.29
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.94
+ <-- Site =   12-  13 .. Mmps =  500 Ndav =   2 Error = 3.68e-11 FLOPS = 1.38e+11 Tdav = 0.23
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.79
+ <-- Site =   11-  12 .. Mmps =  500 Ndav =   2 Error = 6.83e-12 FLOPS = 1.47e+11 Tdav = 0.15
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.63
+ <-- Site =   10-  11 .. Mmps =  500 Ndav =   2 Error = 4.16e-12 FLOPS = 1.41e+11 Tdav = 0.10
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.46
+ <-- Site =    9-  10 .. Mmps =  500 Ndav =   2 Error = 7.65e-14 FLOPS = 1.26e+11 Tdav = 0.06
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.32
+ <-- Site =    8-   9 .. Mmps =  500 Ndav =   2 Error = 1.40e-14 FLOPS = 1.11e+11 Tdav = 0.04
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.24
+ <-- Site =    7-   8 .. Mmps =  500 Ndav =   2 Error = 7.16e-18 FLOPS = 8.50e+10 Tdav = 0.02
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.17
+ <-- Site =    6-   7 .. Mmps =  413 Ndav =   2 Error = 8.27e-20 FLOPS = 6.45e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.13
+ <-- Site =    5-   6 .. Mmps =  294 Ndav =   2 Error = 7.11e-20 FLOPS = 4.29e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.08
+ <-- Site =    4-   5 .. Mmps =  186 Ndav =   2 Error = 4.64e-20 FLOPS = 2.50e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =    3-   4 .. Mmps =   98 Ndav =   2 Error = 5.46e-20 FLOPS = 1.55e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =    2-   3 .. Mmps =   53 Ndav =   2 Error = 4.90e-20 FLOPS = 6.29e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    1-   2 .. Mmps =   24 Ndav =   2 Error = 1.30e-20 FLOPS = 9.43e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    0-   1 .. Mmps =   10 Ndav =   2 Error = 4.39e-22 FLOPS = 5.92e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051485      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =     79.225 | E[  2] =      -5.8498184506     -5.8405148645 | DE = -8.88e-16 | DW = 4.96173e-10
+Time sweep =       16.249 | 660 GFLOP/SWP
+ | Dmem = 258 MB (1%) | Imem = 8.93 KB (90%) | Hmem = 1.48 GB | Wmem = 2.36 MB | Pmem = 5.77 MB
+ | Tread = 1.455 | Twrite = 2.058 | Tfpread = 1.454 | Tfpwrite = 2.055 | Tmporead = 0.000
+ | data = 3.39 GB | cpsd = 2.51 GB | Tasync = 0.000
+ | Trot = 2.420 | Tctr = 0.002 | Tint = 0.004 | Tmid = 0.000 | Tdctr = 0.007 | Tdiag = 0.077 | Tinfo = 0.032
+ | Teff = 3.404 | Tprt = 2.456 | Teig = 5.004 | Tblk = 11.383 | Tmve = 4.861 | Tdm = 0.130 | Tsplt = 0.207 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+ --> Site =    0-   1 .. Mmps =    2 Ndav =   5 Error = 0.00e+00 FLOPS = 6.33e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    1-   2 .. Mmps =    4 Ndav =   5 Error = 0.00e+00 FLOPS = 1.54e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051486      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    2-   3 .. Mmps =    8 Ndav =   5 Error = 0.00e+00 FLOPS = 9.18e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051487      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =    3-   4 .. Mmps =   16 Ndav =   6 Error = 0.00e+00 FLOPS = 2.28e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981844      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051489      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =    4-   5 .. Mmps =   31 Ndav =   8 Error = 0.00e+00 FLOPS = 3.13e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981845      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051491      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =    5-   6 .. Mmps =   57 Ndav =   9 Error = 0.00e+00 FLOPS = 4.79e+10 Tdav = 0.03
+          .. E[  0] =     -5.84981846      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051494      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ --> Site =    6-   7 .. Mmps =   99 Ndav =   9 Error = 0.00e+00 FLOPS = 6.84e+10 Tdav = 0.06
+          .. E[  0] =     -5.84981847      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051497      < U1F=4 U1F=1 > (1.000000) T = 0.11
+ --> Site =    7-   8 .. Mmps =  140 Ndav =   8 Error = 5.36e-22 FLOPS = 8.94e+10 Tdav = 0.08
+          .. E[  0] =     -5.84981848      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051499      < U1F=4 U1F=1 > (1.000000) T = 0.14
+ --> Site =    8-   9 .. Mmps =  177 Ndav =   7 Error = 4.79e-21 FLOPS = 1.15e+11 Tdav = 0.12
+          .. E[  0] =     -5.84981850      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051501      < U1F=4 U1F=1 > (1.000000) T = 0.19
+ --> Site =    9-  10 .. Mmps =  223 Ndav =  10 Error = 6.44e-21 FLOPS = 1.28e+11 Tdav = 0.26
+          .. E[  0] =     -5.84981853      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051502      < U1F=4 U1F=1 > (1.000000) T = 0.36
+ --> Site =   10-  11 .. Mmps =  278 Ndav =   9 Error = 7.61e-21 FLOPS = 1.38e+11 Tdav = 0.39
+          .. E[  0] =     -5.84981856      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051504      < U1F=4 U1F=1 > (1.000000) T = 0.53
+ --> Site =   11-  12 .. Mmps =  347 Ndav =   9 Error = 2.11e-20 FLOPS = 1.45e+11 Tdav = 0.59
+          .. E[  0] =     -5.84981857      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051507      < U1F=4 U1F=1 > (1.000000) T = 0.78
+ --> Site =   12-  13 .. Mmps =  427 Ndav =   6 Error = 1.58e-20 FLOPS = 1.54e+11 Tdav = 0.56
+          .. E[  0] =     -5.84981858      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051508      < U1F=4 U1F=1 > (1.000000) T = 0.85
+ --> Site =   13-  14 .. Mmps =  520 Ndav =  14 Error = 1.25e-20 FLOPS = 1.49e+11 Tdav = 2.01
+          .. E[  0] =     -5.84981859      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051516      < U1F=4 U1F=1 > (1.000000) T = 2.43
+ --> Site =   14-  15 .. Mmps =  613 Ndav =   8 Error = 2.72e-20 FLOPS = 1.56e+11 Tdav = 1.57
+          .. E[  0] =     -5.84981861      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051518      < U1F=4 U1F=1 > (1.000000) T = 2.30
+ --> Site =   15-  16 .. Mmps =  610 Ndav =   6 Error = 2.32e-20 FLOPS = 1.63e+11 Tdav = 1.43
+          .. E[  0] =     -5.84981862      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051520      < U1F=4 U1F=1 > (1.000000) T = 2.55
+ --> Site =   16-  17 .. Mmps =  609 Ndav =   6 Error = 1.62e-20 FLOPS = 1.57e+11 Tdav = 1.50
+          .. E[  0] =     -5.84981863      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051521      < U1F=4 U1F=1 > (1.000000) T = 2.61
+ --> Site =   17-  18 .. Mmps =  613 Ndav =   7 Error = 1.63e-20 FLOPS = 1.59e+11 Tdav = 1.74
+          .. E[  0] =     -5.84981864      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051524      < U1F=4 U1F=1 > (1.000000) T = 2.82
+ --> Site =   18-  19 .. Mmps =  619 Ndav =   6 Error = 2.13e-20 FLOPS = 1.64e+11 Tdav = 1.48
+          .. E[  0] =     -5.84981865      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051526      < U1F=4 U1F=1 > (1.000000) T = 2.56
+ --> Site =   19-  20 .. Mmps =  634 Ndav =   9 Error = 1.86e-20 FLOPS = 1.60e+11 Tdav = 2.37
+          .. E[  0] =     -5.84981867      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051531      < U1F=4 U1F=1 > (1.000000) T = 3.44
+ --> Site =   20-  21 .. Mmps =  647 Ndav =   8 Error = 3.50e-20 FLOPS = 1.64e+11 Tdav = 2.16
+          .. E[  0] =     -5.84981869      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051533      < U1F=4 U1F=1 > (1.000000) T = 3.30
+ --> Site =   21-  22 .. Mmps =  657 Ndav =   7 Error = 1.58e-20 FLOPS = 1.59e+11 Tdav = 2.04
+          .. E[  0] =     -5.84981870      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051535      < U1F=4 U1F=1 > (1.000000) T = 3.21
+ --> Site =   22-  23 .. Mmps =  657 Ndav =   6 Error = 2.76e-20 FLOPS = 1.63e+11 Tdav = 1.74
+          .. E[  0] =     -5.84981873      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051537      < U1F=4 U1F=1 > (1.000000) T = 2.99
+ --> Site =   23-  24 .. Mmps =  653 Ndav =   6 Error = 2.03e-20 FLOPS = 1.62e+11 Tdav = 1.73
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051538      < U1F=4 U1F=1 > (1.000000) T = 2.96
+ --> Site =   24-  25 .. Mmps =  629 Ndav =   5 Error = 2.06e-20 FLOPS = 1.60e+11 Tdav = 1.15
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 2.35
+ --> Site =   25-  26 .. Mmps =  579 Ndav =   2 Error = 2.20e-20 FLOPS = 1.40e+11 Tdav = 0.35
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.38
+ --> Site =   26-  27 .. Mmps =  379 Ndav =   2 Error = 2.74e-20 FLOPS = 1.34e+11 Tdav = 0.20
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.09
+ --> Site =   27-  28 .. Mmps =  202 Ndav =   2 Error = 2.02e-20 FLOPS = 9.33e+10 Tdav = 0.07
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.47
+ --> Site =   28-  29 .. Mmps =  101 Ndav =   2 Error = 5.77e-21 FLOPS = 7.12e+10 Tdav = 0.02
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.14
+ --> Site =   29-  30 .. Mmps =   50 Ndav =   2 Error = 1.36e-20 FLOPS = 6.33e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ --> Site =   30-  31 .. Mmps =   51 Ndav =   2 Error = 1.93e-21 FLOPS = 4.13e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ --> Site =   31-  32 .. Mmps =   49 Ndav =   2 Error = 4.77e-22 FLOPS = 3.98e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ --> Site =   32-  33 .. Mmps =   48 Ndav =   2 Error = 1.93e-22 FLOPS = 4.05e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ --> Site =   33-  34 .. Mmps =   46 Ndav =   2 Error = 2.60e-22 FLOPS = 3.10e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ --> Site =   34-  35 .. Mmps =   44 Ndav =   2 Error = 1.03e-20 FLOPS = 3.26e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ --> Site =   35-  36 .. Mmps =   42 Ndav =   2 Error = 5.85e-21 FLOPS = 2.99e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   36-  37 .. Mmps =   41 Ndav =   2 Error = 7.83e-21 FLOPS = 2.69e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   37-  38 .. Mmps =   39 Ndav =   2 Error = 5.89e-21 FLOPS = 2.55e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   38-  39 .. Mmps =   39 Ndav =   2 Error = 3.99e-21 FLOPS = 2.25e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   39-  40 .. Mmps =   34 Ndav =   2 Error = 9.11e-21 FLOPS = 2.06e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   40-  41 .. Mmps =   33 Ndav =   2 Error = 8.68e-21 FLOPS = 1.57e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   41-  42 .. Mmps =   30 Ndav =   2 Error = 3.36e-23 FLOPS = 1.35e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   42-  43 .. Mmps =   28 Ndav =   2 Error = 3.19e-22 FLOPS = 1.03e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   43-  44 .. Mmps =   26 Ndav =   2 Error = 8.43e-21 FLOPS = 8.96e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ --> Site =   44-  45 .. Mmps =   24 Ndav =   2 Error = 1.76e-21 FLOPS = 6.11e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   45-  46 .. Mmps =   22 Ndav =   2 Error = 1.57e-23 FLOPS = 4.87e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   46-  47 .. Mmps =   21 Ndav =   2 Error = 4.11e-22 FLOPS = 3.43e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   47-  48 .. Mmps =   19 Ndav =   2 Error = 2.78e-24 FLOPS = 2.57e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   48-  49 .. Mmps =   16 Ndav =   2 Error = 9.60e-21 FLOPS = 1.69e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   49-  50 .. Mmps =   14 Ndav =   2 Error = 6.82e-22 FLOPS = 9.54e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   50-  51 .. Mmps =   12 Ndav =   2 Error = 7.99e-21 FLOPS = 5.11e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   51-  52 .. Mmps =   11 Ndav =   2 Error = 1.24e-23 FLOPS = 2.48e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   52-  53 .. Mmps =    8 Ndav =   2 Error = 2.73e-21 FLOPS = 7.49e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ --> Site =   53-  54 .. Mmps =    6 Ndav =   2 Error = 5.43e-26 FLOPS = 1.07e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =    119.206 | E[  2] =      -5.8498187413     -5.8405153886 | DE = -5.24e-07 | DW = 3.50492e-20
+Time sweep =       39.981 | 3.38 TFLOP/SWP
+ | Dmem = 457 MB (1%) | Imem = 8.93 KB (90%) | Hmem = 2.23 GB | Wmem = 3.14 MB | Pmem = 0 B
+ | Tread = 3.541 | Twrite = 3.574 | Tfpread = 3.538 | Tfpwrite = 3.571 | Tmporead = 0.000
+ | data = 5.60 GB | cpsd = 4.27 GB | Tasync = 0.000
+ | Trot = 5.162 | Tctr = 0.014 | Tint = 0.006 | Tmid = 0.000 | Tdctr = 2.205 | Tdiag = 0.101 | Tinfo = 0.041
+ | Teff = 6.471 | Tprt = 0.000 | Teig = 23.705 | Tblk = 30.857 | Tmve = 9.119 | Tdm = 0.053 | Tsplt = 0.330 | Tsvd = 0.000 | Torth = 0.000
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+ <-- Site =   53-  54 .. Mmps =    2 Ndav =   2 Error = 0.00e+00 FLOPS = 7.26e+06 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   52-  53 .. Mmps =    3 Ndav =   2 Error = 0.00e+00 FLOPS = 7.68e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   51-  52 .. Mmps =    4 Ndav =   2 Error = 0.00e+00 FLOPS = 2.23e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   50-  51 .. Mmps =    5 Ndav =   2 Error = 0.00e+00 FLOPS = 5.45e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   49-  50 .. Mmps =    6 Ndav =   2 Error = 0.00e+00 FLOPS = 9.58e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   48-  49 .. Mmps =    7 Ndav =   2 Error = 0.00e+00 FLOPS = 1.67e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   47-  48 .. Mmps =    8 Ndav =   2 Error = 0.00e+00 FLOPS = 2.34e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   46-  47 .. Mmps =    9 Ndav =   2 Error = 0.00e+00 FLOPS = 3.52e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   45-  46 .. Mmps =   10 Ndav =   2 Error = 0.00e+00 FLOPS = 4.73e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   44-  45 .. Mmps =   11 Ndav =   2 Error = 0.00e+00 FLOPS = 6.09e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   43-  44 .. Mmps =   12 Ndav =   2 Error = 0.00e+00 FLOPS = 8.80e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =   42-  43 .. Mmps =   13 Ndav =   2 Error = 0.00e+00 FLOPS = 1.12e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   41-  42 .. Mmps =   14 Ndav =   2 Error = 0.00e+00 FLOPS = 1.38e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   40-  41 .. Mmps =   15 Ndav =   2 Error = 0.00e+00 FLOPS = 1.69e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   39-  40 .. Mmps =   16 Ndav =   2 Error = 0.00e+00 FLOPS = 2.09e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   38-  39 .. Mmps =   17 Ndav =   2 Error = 0.00e+00 FLOPS = 2.63e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   37-  38 .. Mmps =   18 Ndav =   2 Error = 0.00e+00 FLOPS = 2.67e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   36-  37 .. Mmps =   19 Ndav =   2 Error = 0.00e+00 FLOPS = 2.59e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   35-  36 .. Mmps =   20 Ndav =   2 Error = 0.00e+00 FLOPS = 3.15e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   34-  35 .. Mmps =   21 Ndav =   2 Error = 0.00e+00 FLOPS = 3.26e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =   33-  34 .. Mmps =   22 Ndav =   2 Error = 0.00e+00 FLOPS = 3.60e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.04
+ <-- Site =   32-  33 .. Mmps =   23 Ndav =   2 Error = 0.00e+00 FLOPS = 3.61e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.05
+ <-- Site =   31-  32 .. Mmps =   24 Ndav =   2 Error = 0.00e+00 FLOPS = 3.89e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =   30-  31 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 4.36e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   29-  30 .. Mmps =   25 Ndav =   2 Error = 0.00e+00 FLOPS = 6.60e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.02
+ <-- Site =   28-  29 .. Mmps =   50 Ndav =   2 Error = 0.00e+00 FLOPS = 7.09e+10 Tdav = 0.02
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.06
+ <-- Site =   27-  28 .. Mmps =  100 Ndav =   2 Error = 0.00e+00 FLOPS = 9.50e+10 Tdav = 0.07
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.17
+ <-- Site =   26-  27 .. Mmps =  200 Ndav =   2 Error = 0.00e+00 FLOPS = 1.36e+11 Tdav = 0.20
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.50
+ <-- Site =   25-  26 .. Mmps =  329 Ndav =   2 Error = 1.79e-24 FLOPS = 1.57e+11 Tdav = 0.31
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.70
+ <-- Site =   24-  25 .. Mmps =  452 Ndav =   2 Error = 5.27e-24 FLOPS = 1.51e+11 Tdav = 0.48
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.97
+ <-- Site =   23-  24 .. Mmps =  600 Ndav =   2 Error = 2.59e-23 FLOPS = 1.56e+11 Tdav = 0.64
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.35
+ <-- Site =   22-  23 .. Mmps =  752 Ndav =   2 Error = 8.68e-21 FLOPS = 1.56e+11 Tdav = 0.85
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.94
+ <-- Site =   21-  22 .. Mmps =  733 Ndav =   2 Error = 2.30e-22 FLOPS = 1.54e+11 Tdav = 1.08
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 2.75
+ <-- Site =   20-  21 .. Mmps =  714 Ndav =   2 Error = 3.79e-22 FLOPS = 1.55e+11 Tdav = 1.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 2.51
+ <-- Site =   19-  20 .. Mmps =  697 Ndav =   2 Error = 1.46e-21 FLOPS = 1.56e+11 Tdav = 0.93
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 2.32
+ <-- Site =   18-  19 .. Mmps =  682 Ndav =   2 Error = 1.82e-20 FLOPS = 1.55e+11 Tdav = 0.91
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 2.09
+ <-- Site =   17-  18 .. Mmps =  671 Ndav =   2 Error = 1.31e-20 FLOPS = 1.60e+11 Tdav = 0.87
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 2.00
+ <-- Site =   16-  17 .. Mmps =  658 Ndav =   2 Error = 1.87e-20 FLOPS = 1.61e+11 Tdav = 0.88
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.95
+ <-- Site =   15-  16 .. Mmps =  652 Ndav =   2 Error = 1.77e-20 FLOPS = 1.56e+11 Tdav = 0.90
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 2.02
+ <-- Site =   14-  15 .. Mmps =  644 Ndav =   2 Error = 2.34e-20 FLOPS = 1.50e+11 Tdav = 0.77
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.71
+ <-- Site =   13-  14 .. Mmps =  641 Ndav =   2 Error = 3.00e-20 FLOPS = 1.72e+11 Tdav = 0.49
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.28
+ <-- Site =   12-  13 .. Mmps =  642 Ndav =   2 Error = 4.62e-20 FLOPS = 1.56e+11 Tdav = 0.37
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 1.08
+ <-- Site =   11-  12 .. Mmps =  632 Ndav =   2 Error = 3.44e-20 FLOPS = 1.57e+11 Tdav = 0.25
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.85
+ <-- Site =   10-  11 .. Mmps =  505 Ndav =   2 Error = 3.62e-20 FLOPS = 1.55e+11 Tdav = 0.16
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.69
+ <-- Site =    9-  10 .. Mmps =  393 Ndav =   2 Error = 7.25e-20 FLOPS = 1.36e+11 Tdav = 0.07
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.38
+ <-- Site =    8-   9 .. Mmps =  299 Ndav =   2 Error = 4.71e-20 FLOPS = 1.12e+11 Tdav = 0.03
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.17
+ <-- Site =    7-   8 .. Mmps =  227 Ndav =   2 Error = 5.64e-20 FLOPS = 8.98e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.07
+ <-- Site =    6-   7 .. Mmps =  167 Ndav =   2 Error = 5.83e-20 FLOPS = 6.28e+10 Tdav = 0.01
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.03
+ <-- Site =    5-   6 .. Mmps =  122 Ndav =   2 Error = 4.71e-20 FLOPS = 4.40e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =    4-   5 .. Mmps =   80 Ndav =   2 Error = 4.99e-20 FLOPS = 2.64e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.01
+ <-- Site =    3-   4 .. Mmps =   48 Ndav =   2 Error = 2.86e-20 FLOPS = 1.05e+10 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    2-   3 .. Mmps =   29 Ndav =   2 Error = 2.26e-20 FLOPS = 2.68e+09 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    1-   2 .. Mmps =   15 Ndav =   2 Error = 7.43e-21 FLOPS = 4.60e+08 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+ <-- Site =    0-   1 .. Mmps =    8 Ndav =   2 Error = 1.05e-33 FLOPS = 2.69e+07 Tdav = 0.00
+          .. E[  0] =     -5.84981874      < U1F=4 U1F=1 > (1.000000)
+          .. E[  1] =     -5.84051539      < U1F=4 U1F=1 > (1.000000) T = 0.00
+Time elapsed =    147.065 | E[  2] =      -5.8498187413     -5.8405153886 | DE = -3.38e-14 | DW = 7.24869e-20
+Time sweep =       27.859 | 1.60 TFLOP/SWP
+ | Dmem = 707 MB (0%) | Imem = 8.93 KB (90%) | Hmem = 3.36 GB | Wmem = 4.49 MB | Pmem = 0 B
+ | Tread = 2.188 | Twrite = 3.618 | Tfpread = 2.187 | Tfpwrite = 3.615 | Tmporead = 0.000
+ | data = 6.23 GB | cpsd = 4.26 GB | Tasync = 0.000
+ | Trot = 5.897 | Tctr = 0.002 | Tint = 0.005 | Tmid = 0.000 | Tdctr = 0.008 | Tdiag = 0.108 | Tinfo = 0.036
+ | Teff = 5.659 | Tprt = 0.000 | Teig = 11.338 | Tblk = 17.829 | Tmve = 10.025 | Tdm = 0.072 | Tsplt = 0.442 | Tsvd = 0.000 | Torth = 0.000
+
+DMRG energy = 
+ [-5.849818741308484, -5.840515388556105]
+DMRG sweeps time: 149.24 seconds

@@ -1,0 +1,1214 @@
+#INFO: **** input file is /home/Yxwxwx/symm_data/ab/neo/HCN/neo_rhf.py ****
+from pyscf import gto, scf, ao2mo
+import numpy as np
+import scipy
+import h5py
+from pyscf.data.nist import MP_ME as Mp
+
+# for elec part int_nuc
+elec = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    X-H    0.000000       0.000000    0.000000
+    """,
+    basis={
+        "N": "cc-pVDZ",
+        "C": "cc-pVDZ",
+        "X-H": "cc-pVQZ",
+    },
+    charge=+1,
+    unit="bohr",
+    cart=True,
+    verbose=0,
+)
+
+# for proton part int_nuc
+protonic = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    X-H    0.000000       0.000000    0.000000
+    """,
+    basis={
+        "X-H": [  # PB4-F1
+            # 4s
+            [0, (5.973, 1.0)],
+            [0, (10.645, 1.0)],
+            [0, (17.943, 1.0)],
+            [0, (28.950, 1.0)],
+            # 3p
+            [1, (7.604, 1.0)],
+            [1, (14.701, 1.0)],
+            [1, (23.308, 1.0)],
+            # 2d
+            [2, (9.011, 1.0)],
+            [2, (19.787, 1.0)],
+            # 1f
+            [3, (10.914, 1.0)],
+        ],
+    },
+    charge=+1,
+    unit="bohr",
+    cart=True,
+    spin=0,
+    verbose=0,
+)
+
+# for initial guess
+mol = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    H      0.000000       0.000000    0.000000
+    """,
+    basis={
+        "N": "cc-pVDZ",
+        "C": "cc-pVDZ",
+        "H": "cc-pVQZ",
+    },
+    charge=0,
+    unit="bohr",
+    cart=True,
+    verbose=4,
+)
+
+neo = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    H      0.000000       0.000000    0.000000
+    X-H    0.000000       0.000000    0.000000
+    """,
+    basis={
+        "N": "cc-pVDZ",
+        "C": "cc-pVDZ",
+        "H": "cc-pVQZ",
+        "X-H": [  # PB4-F1
+            # 4s
+            [0, (5.973, 1.0)],
+            [0, (10.645, 1.0)],
+            [0, (17.943, 1.0)],
+            [0, (28.950, 1.0)],
+            # 3p
+            [1, (7.604, 1.0)],
+            [1, (14.701, 1.0)],
+            [1, (23.308, 1.0)],
+            # 2d
+            [2, (9.011, 1.0)],
+            [2, (19.787, 1.0)],
+            # 1f
+            [3, (10.914, 1.0)],
+        ],
+    },
+    charge=0,
+    unit="bohr",
+    cart=True,
+    verbose=4,
+)
+
+
+mf = scf.RHF(mol).run()
+
+nao_e = elec.nao_nr()
+nao_p = protonic.nao_nr()
+
+nuc_e = elec.intor("int1e_nuc")
+nuc_p = protonic.intor("int1e_nuc")
+
+
+ovlp_all = neo.intor("int1e_ovlp")
+ovlp_e = ovlp_all[:nao_e, :nao_e]
+ovlp_p = ovlp_all[nao_e:, nao_e:]
+
+Ae = scipy.linalg.fractional_matrix_power(ovlp_e, -0.5)
+Ap = scipy.linalg.fractional_matrix_power(ovlp_p, -0.5)
+
+
+kin_all = neo.intor("int1e_kin")
+kin_e = kin_all[:nao_e, :nao_e]
+kin_p = kin_all[nao_e:, nao_e:] / Mp
+
+he = kin_e + nuc_e
+hp = kin_p - nuc_p
+
+
+I_all = neo.intor("int2e", aosym="s1")
+I_ee = I_all[:nao_e, :nao_e, :nao_e, :nao_e]
+I_pp = I_all[nao_e:, nao_e:, nao_e:, nao_e:]
+I_ep = I_all[:nao_e, :nao_e, nao_e:, nao_e:]
+
+
+docc = mol.nelectron // 2
+print("electron docc:", docc)
+Np = 1
+
+
+def e_coeffs(fock):
+    _, C = scipy.linalg.eigh(fock, ovlp_e)
+    return C
+
+
+def p_coeffs(fock):
+    _, C = scipy.linalg.eigh(fock, ovlp_p)
+    return C
+
+
+def make_De(coeffs):
+    C_occ = coeffs[:, :docc]
+    return np.einsum("pi,qi->pq", C_occ, C_occ)
+
+
+def make_Dp(coeffs):
+    C_occ = coeffs[:, :Np]
+    return np.einsum("pi,qi->pq", C_occ, C_occ)
+
+
+def make_Fe(dm_e, dm_p):
+    return (
+        he
+        + 2.0 * np.einsum("ijkl,lk->ij", I_ee, dm_e, optimize=True)
+        - np.einsum("ilkj,lk->ij", I_ee, dm_e, optimize=True)
+    ) - np.einsum("ijkl, lk->ij", I_ep, dm_p, optimize=True)
+
+
+def make_Fp(dm_e, dm_p):
+    return (
+        hp
+        + np.einsum("ijkl,lk->ij", I_pp, dm_p, optimize=True)
+        - np.einsum("ilkj,lk->ij", I_pp, dm_p, optimize=True)
+    ) - 2.0 * np.einsum("ijkl, ji->kl", I_ep, dm_e, optimize=True)
+
+
+def energy(fock_e, dm_e, fock_p, dm_p):
+    return (
+        np.einsum("ij,ij->", he + fock_e, dm_e, optimize=True)
+        + 0.5 * np.einsum("ij,ij->", hp + fock_p, dm_p, optimize=True)
+        + elec.energy_nuc()
+    )
+
+
+def compute_neo_diis_res(
+    F_tuple: tuple[np.ndarray, np.ndarray],
+    D_tuple: tuple[np.ndarray, np.ndarray],
+    S_tuple: tuple[np.ndarray, np.ndarray],
+    A_tuple: tuple[np.ndarray, np.ndarray],
+) -> tuple[np.ndarray, np.ndarray]:
+    """e = A(FDS - SDF)A"""
+    Fe, Fp = F_tuple
+    De, Dp = D_tuple
+    Se, Sp = S_tuple
+    Ae, Ap = A_tuple
+
+    res_e = Ae @ (Fe @ De @ Se - Se @ De @ Fe) @ Ae
+    res_p = Ap @ (Fp @ Dp @ Sp - Sp @ Dp @ Fp) @ Ap
+
+    return res_e, res_p
+
+
+def apply_neo_diis(
+    F_list: list[tuple[np.ndarray, np.ndarray]],
+    DIIS_list: list[tuple[np.ndarray, np.ndarray]],
+) -> tuple[np.ndarray, np.ndarray]:
+    B_dim = len(F_list) + 1
+    B = np.zeros((B_dim, B_dim))
+
+    for i in range(len(F_list)):
+        for j in range(i, len(F_list)):
+            val_e = np.einsum(
+                "ij,ij->", DIIS_list[i][0], DIIS_list[j][0], optimize=True
+            )
+            val_p = np.einsum(
+                "ij,ij->", DIIS_list[i][1], DIIS_list[j][1], optimize=True
+            )
+            B[i, j] = B[j, i] = val_e + val_p
+
+    B[-1, :-1] = -1
+    B[:-1, -1] = -1
+    B[-1, -1] = 0
+
+    rhs = np.zeros(B_dim)
+    rhs[-1] = -1
+
+    try:
+        coeffs = np.linalg.solve(B, rhs)
+    except np.linalg.LinAlgError:
+        coeffs = np.zeros(B_dim)
+        coeffs[-2] = 1.0
+
+    Fe_new = np.einsum("i,ikl->kl", coeffs[:-1], [f[0] for f in F_list])
+    Fp_new = np.einsum("i,ikl->kl", coeffs[:-1], [f[1] for f in F_list])
+
+    return Fe_new, Fp_new
+
+
+def get_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None):
+
+    assert ncore_p == 0, "Are you sure you don't need proton?"
+
+    if ncas_e is None:
+        ncas_e = Ce.shape[1] - ncore_e
+    if ncas_p is None:
+        ncas_p = Cp.shape[1] - ncore_p
+
+    ecore = elec.energy_nuc()
+    mo_e_core = Ce[:, :ncore_e]
+    mo_e_cas = Ce[:, ncore_e : ncore_e + ncas_e]
+    mo_p_core = Cp[:, :ncore_p]
+    mo_p_cas = Cp[:, ncore_p : ncore_p + ncas_p]
+
+    hveff_e_ao = 0
+
+    if ncore_e != 0:
+        core_e_dm = make_De(mo_e_core)
+        hveff_e_ao = 2.0 * np.einsum(
+            "ijkl,lk->ij", I_ee, core_e_dm, optimize=True
+        ) - np.einsum("ilkj,lk->ij", I_ee, core_e_dm, optimize=True)
+        ecore += np.einsum("ij,ij->", 2.0 * he + hveff_e_ao, core_e_dm, optimize=True)
+
+    h1e = np.einsum(
+        "ip, ij, jq -> pq", mo_e_cas, he + hveff_e_ao, mo_e_cas, optimize=True
+    )
+    h1p = np.einsum("ip, ij, jq -> pq", mo_p_cas, hp, mo_p_cas, optimize=True)
+
+    g2ee = ao2mo.full(I_ee, mo_e_cas)
+    g2pp = ao2mo.full(I_pp, mo_p_cas)
+    tmp = np.einsum("ijpq,qQ->ijpQ", I_ep, mo_p_cas, optimize=True)
+    tmp = np.einsum("ijpQ,pP->ijPQ", tmp, mo_p_cas, optimize=True)
+    tmp = np.einsum("ijPQ,jJ->iJPQ", tmp, mo_e_cas, optimize=True)
+    g2ep = np.einsum("iJPQ,iI->IJPQ", tmp, mo_e_cas, optimize=True)
+
+    n_elec = mol.nelectron - 2 * ncore_e
+    n_proton = Np - ncore_p
+    spin = mol.spin
+
+    return (
+        ncas_e,
+        ncas_p,
+        n_elec,
+        n_proton,
+        spin,
+        ecore,
+        h1e,
+        h1p,
+        g2ee,
+        g2pp,
+        g2ep,
+    )
+
+
+def get_spin_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None):
+    (
+        ncas_e,
+        ncas_p,
+        n_elec,
+        n_proton,
+        spin,
+        ecore,
+        h1e,
+        h1p,
+        g2ee,
+        g2pp,
+        g2ep,
+    ) = get_mo_integrals(
+        Ce, Cp, ncore_e=ncore_e, ncas_e=ncas_e, ncore_p=ncore_p, ncas_p=ncas_p
+    )
+    gh1e = np.zeros((ncas_e * 2, ncas_e * 2))
+    gg2ee = np.zeros((ncas_e * 2, ncas_e * 2, ncas_e * 2, ncas_e * 2))
+    gg2ep = np.zeros((ncas_e * 2, ncas_e * 2, ncas_p, ncas_p))
+
+    for i in range(ncas_e * 2):
+        for j in range(i % 2, ncas_e * 2, 2):
+            gh1e[i, j] = h1e[i // 2, j // 2]
+
+    for i in range(ncas_e * 2):
+        for j in range(i % 2, ncas_e * 2, 2):
+            for k in range(ncas_e * 2):
+                for l in range(k % 2, ncas_e * 2, 2):
+                    gg2ee[i, j, k, l] = g2ee[i // 2, j // 2, k // 2, l // 2]
+
+    for i in range(ncas_e * 2):
+        for j in range(i % 2, ncas_e * 2, 2):
+            for k in range(ncas_p):
+                for l in range(ncas_p):
+                    gg2ep[i, j, k, l] = g2ep[i // 2, j // 2, k, l]
+
+    assert np.linalg.norm(gh1e - gh1e.T.conj()) < 1e-10
+
+    return (
+        ncas_e * 2,
+        ncas_p,
+        n_elec,
+        n_proton,
+        spin,
+        ecore,
+        gh1e,
+        h1p,
+        gg2ee,
+        g2pp,
+        gg2ep,
+    )
+
+
+De = mf.make_rdm1() * 0.5
+
+Fp_init = make_Fp(De, np.zeros_like(hp))
+Dp = make_Dp(p_coeffs(Fp_init))
+Ce = np.zeros_like(De)
+Cp = np.zeros_like(Dp)
+E_old = mf.energy_tot()
+max_iter = 100
+
+# DIIS
+DIIS = True
+F_list = []
+DIIS_list = []
+diis_space = 12
+diis_start = 2
+
+for iter_num in range(max_iter):
+    Fe = make_Fe(De, Dp)
+    Fp = make_Fp(De, Dp)
+    E_new = energy(Fe, De, Fp, Dp)
+
+    res_e, res_p = compute_neo_diis_res((Fe, Fp), (De, Dp), (ovlp_e, ovlp_p), (Ae, Ap))
+    F_list.append((Fe, Fp))
+    DIIS_list.append((res_e, res_p))
+
+    if len(F_list) > diis_space:
+        F_list.pop(0)
+        DIIS_list.pop(0)
+
+    if DIIS and iter_num >= diis_start:
+        Fe_extrap, Fp_extrap = apply_neo_diis(F_list, DIIS_list)
+    else:
+        Fe_extrap, Fp_extrap = Fe, Fp
+    Ce = e_coeffs(Fe_extrap)
+    Cp = p_coeffs(Fp_extrap)
+    De_new = make_De(Ce)
+    Dp_new = make_Dp(Cp)
+
+    dE = np.abs(E_new - E_old)
+    dD = (np.linalg.norm(De_new - De) + np.linalg.norm(Dp_new - Dp)) / 2.0
+
+    print(
+        f"Iter {iter_num:3d}: E = {E_new:.12f}, dE = {dE:.3e}, dD = {dD:.3e}, {'CDIIS' if DIIS and iter_num >= diis_start else ''}"
+    )
+
+    if dE < 1e-8 and dD < 1e-6:
+        print("NEO-SCF converged!")
+        break
+
+    De = De_new
+    Dp = Dp_new
+    E_old = E_new
+
+
+def test_mo_integrals():
+    E = ecore
+    E += 2.0 * np.einsum("ii->", h1e[:docc, :docc], optimize=True)
+    E += np.einsum("iijj->", 2.0 * g2ee[:docc, :docc, :docc, :docc], optimize=True)
+    E -= np.einsum("ijji->", g2ee[:docc, :docc, :docc, :docc], optimize=True)
+    E += np.einsum("pp->", h1p[:Np, :Np], optimize=True)
+    E += 0.5 * np.einsum("ppqq->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 0.5 * np.einsum("pqqp->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 2.0 * np.einsum("iipp->", g2ep[:docc, :docc, :Np, :Np], optimize=True)
+    assert np.abs(E - E_new) < 1e-10, (
+        f"MO integrals test failed! E={E}, expected {E_new}"
+    )
+
+
+def test_spin_mo_integrals():
+    socc = 2 * docc
+    E = ecore
+    E += 1.0 * np.einsum("ii->", h1e[:socc, :socc], optimize=True)
+    E += 0.5 * np.einsum("iijj->", g2ee[:socc, :socc, :socc, :socc], optimize=True)
+    E -= 0.5 * np.einsum("ijji->", g2ee[:socc, :socc, :socc, :socc], optimize=True)
+    E += np.einsum("pp->", h1p[:Np, :Np], optimize=True)
+    E += 0.5 * np.einsum("ppqq->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 0.5 * np.einsum("pqqp->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 1.0 * np.einsum("iipp->", g2ep[:socc, :socc, :Np, :Np], optimize=True)
+    assert np.abs(E - E_new) < 1e-10, (
+        f"MO integrals test failed! E={E}, expected {E_new}"
+    )
+
+
+(
+    ncas_e,
+    ncas_p,
+    n_elec,
+    n_proton,
+    spin,
+    ecore,
+    h1e,
+    h1p,
+    g2ee,
+    g2pp,
+    g2ep,
+) = get_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None)
+print(
+    "ncas_e:",
+    ncas_e,
+    "ncas_p:",
+    ncas_p,
+    "n_elec:",
+    n_elec,
+    "n_proton:",
+    n_proton,
+    "spin:",
+    spin,
+    "ecore:",
+    ecore,
+)
+
+
+with h5py.File("neo_sz.h5", "w") as f:
+    f.create_dataset("ncas_e", data=ncas_e)
+    f.create_dataset("ncas_p", data=ncas_p)
+    f.create_dataset("n_elec", data=n_elec)
+    f.create_dataset("n_proton", data=n_proton)
+    f.create_dataset("spin", data=spin)
+    f.create_dataset("ecore", data=ecore)
+    f.create_dataset("h1e", data=h1e)
+    f.create_dataset("h1p", data=h1p)
+    f.create_dataset("g2ee", data=g2ee)
+    f.create_dataset("g2pp", data=g2pp)
+    f.create_dataset("g2ep", data=g2ep)
+
+test_mo_integrals()
+
+(
+    ncas_e,
+    ncas_p,
+    n_elec,
+    n_proton,
+    spin,
+    ecore,
+    h1e,
+    h1p,
+    g2ee,
+    g2pp,
+    g2ep,
+) = get_spin_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None)
+print(
+    "ncas_e:",
+    ncas_e,
+    "ncas_p:",
+    ncas_p,
+    "n_elec:",
+    n_elec,
+    "n_proton:",
+    n_proton,
+    "spin:",
+    spin,
+    "ecore:",
+    ecore,
+)
+
+
+with h5py.File("neo_u1.h5", "w") as f:
+    f.create_dataset("ncas_e", data=ncas_e)
+    f.create_dataset("ncas_p", data=ncas_p)
+    f.create_dataset("n_elec", data=n_elec)
+    f.create_dataset("n_proton", data=n_proton)
+    f.create_dataset("spin", data=spin)
+    f.create_dataset("ecore", data=ecore)
+    f.create_dataset("h1e", data=h1e)
+    f.create_dataset("h1p", data=h1p)
+    f.create_dataset("g2ee", data=g2ee)
+    f.create_dataset("g2pp", data=g2pp)
+    f.create_dataset("g2ep", data=g2ep)
+
+
+test_spin_mo_integrals()
+#INFO: ******************** input file end ********************
+
+
+System: uname_result(system='Linux', node='mu01', release='6.8.0-52-generic', version='#53~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Jan 15 19:18:46 UTC 2', machine='x86_64')  Threads 1
+Python 3.11.13 (main, Jun  5 2025, 13:12:00) [GCC 11.2.0]
+numpy 1.26.4  scipy 1.16.0  h5py 3.14.0
+Date: Fri Jun 12 14:43:59 2026
+PySCF version 2.9.0
+PySCF path  /home/Yxwxwx/.conda/envs/pyscf_311/lib/python3.11/site-packages/pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 3
+[INPUT] num. electrons = 14
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = bohr
+[INPUT] Cartesian GTO integrals (6d 10f)
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 N      2.204000011355   0.000000000000   0.000000000000 AA    4.164956400000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  2 C      1.037799961860   0.000000000000   0.000000000000 AA    1.961157700000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  3 H      0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+
+nuclear repulsion = 23.7981092523958
+number of shells = 20
+number of NR pGTOs = 91
+number of NR cGTOs = 65
+basis = {'N': 'cc-pVDZ', 'C': 'cc-pVDZ', 'H': 'cc-pVQZ'}
+ecp = {}
+CPU time:         0.79
+#INFO: **** input file is /home/Yxwxwx/symm_data/ab/neo/HCN/neo_rhf.py ****
+from pyscf import gto, scf, ao2mo
+import numpy as np
+import scipy
+import h5py
+from pyscf.data.nist import MP_ME as Mp
+
+# for elec part int_nuc
+elec = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    X-H    0.000000       0.000000    0.000000
+    """,
+    basis={
+        "N": "cc-pVDZ",
+        "C": "cc-pVDZ",
+        "X-H": "cc-pVQZ",
+    },
+    charge=+1,
+    unit="bohr",
+    cart=True,
+    verbose=0,
+)
+
+# for proton part int_nuc
+protonic = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    X-H    0.000000       0.000000    0.000000
+    """,
+    basis={
+        "X-H": [  # PB4-F1
+            # 4s
+            [0, (5.973, 1.0)],
+            [0, (10.645, 1.0)],
+            [0, (17.943, 1.0)],
+            [0, (28.950, 1.0)],
+            # 3p
+            [1, (7.604, 1.0)],
+            [1, (14.701, 1.0)],
+            [1, (23.308, 1.0)],
+            # 2d
+            [2, (9.011, 1.0)],
+            [2, (19.787, 1.0)],
+            # 1f
+            [3, (10.914, 1.0)],
+        ],
+    },
+    charge=+1,
+    unit="bohr",
+    cart=True,
+    spin=0,
+    verbose=0,
+)
+
+# for initial guess
+mol = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    H      0.000000       0.000000    0.000000
+    """,
+    basis={
+        "N": "cc-pVDZ",
+        "C": "cc-pVDZ",
+        "H": "cc-pVQZ",
+    },
+    charge=0,
+    unit="bohr",
+    cart=True,
+    verbose=4,
+)
+
+neo = gto.M(
+    atom="""
+    N      4.1649564      0.000000    0.000000
+    C      1.9611577      0.000000    0.000000
+    H      0.000000       0.000000    0.000000
+    X-H    0.000000       0.000000    0.000000
+    """,
+    basis={
+        "N": "cc-pVDZ",
+        "C": "cc-pVDZ",
+        "H": "cc-pVQZ",
+        "X-H": [  # PB4-F1
+            # 4s
+            [0, (5.973, 1.0)],
+            [0, (10.645, 1.0)],
+            [0, (17.943, 1.0)],
+            [0, (28.950, 1.0)],
+            # 3p
+            [1, (7.604, 1.0)],
+            [1, (14.701, 1.0)],
+            [1, (23.308, 1.0)],
+            # 2d
+            [2, (9.011, 1.0)],
+            [2, (19.787, 1.0)],
+            # 1f
+            [3, (10.914, 1.0)],
+        ],
+    },
+    charge=0,
+    unit="bohr",
+    cart=True,
+    verbose=4,
+)
+
+
+mf = scf.RHF(mol).run()
+
+nao_e = elec.nao_nr()
+nao_p = protonic.nao_nr()
+
+nuc_e = elec.intor("int1e_nuc")
+nuc_p = protonic.intor("int1e_nuc")
+
+
+ovlp_all = neo.intor("int1e_ovlp")
+ovlp_e = ovlp_all[:nao_e, :nao_e]
+ovlp_p = ovlp_all[nao_e:, nao_e:]
+
+Ae = scipy.linalg.fractional_matrix_power(ovlp_e, -0.5)
+Ap = scipy.linalg.fractional_matrix_power(ovlp_p, -0.5)
+
+
+kin_all = neo.intor("int1e_kin")
+kin_e = kin_all[:nao_e, :nao_e]
+kin_p = kin_all[nao_e:, nao_e:] / Mp
+
+he = kin_e + nuc_e
+hp = kin_p - nuc_p
+
+
+I_all = neo.intor("int2e", aosym="s1")
+I_ee = I_all[:nao_e, :nao_e, :nao_e, :nao_e]
+I_pp = I_all[nao_e:, nao_e:, nao_e:, nao_e:]
+I_ep = I_all[:nao_e, :nao_e, nao_e:, nao_e:]
+
+
+docc = mol.nelectron // 2
+print("electron docc:", docc)
+Np = 1
+
+
+def e_coeffs(fock):
+    _, C = scipy.linalg.eigh(fock, ovlp_e)
+    return C
+
+
+def p_coeffs(fock):
+    _, C = scipy.linalg.eigh(fock, ovlp_p)
+    return C
+
+
+def make_De(coeffs):
+    C_occ = coeffs[:, :docc]
+    return np.einsum("pi,qi->pq", C_occ, C_occ)
+
+
+def make_Dp(coeffs):
+    C_occ = coeffs[:, :Np]
+    return np.einsum("pi,qi->pq", C_occ, C_occ)
+
+
+def make_Fe(dm_e, dm_p):
+    return (
+        he
+        + 2.0 * np.einsum("ijkl,lk->ij", I_ee, dm_e, optimize=True)
+        - np.einsum("ilkj,lk->ij", I_ee, dm_e, optimize=True)
+    ) - np.einsum("ijkl, lk->ij", I_ep, dm_p, optimize=True)
+
+
+def make_Fp(dm_e, dm_p):
+    return (
+        hp
+        + np.einsum("ijkl,lk->ij", I_pp, dm_p, optimize=True)
+        - np.einsum("ilkj,lk->ij", I_pp, dm_p, optimize=True)
+    ) - 2.0 * np.einsum("ijkl, ji->kl", I_ep, dm_e, optimize=True)
+
+
+def energy(fock_e, dm_e, fock_p, dm_p):
+    return (
+        np.einsum("ij,ij->", he + fock_e, dm_e, optimize=True)
+        + 0.5 * np.einsum("ij,ij->", hp + fock_p, dm_p, optimize=True)
+        + elec.energy_nuc()
+    )
+
+
+def compute_neo_diis_res(
+    F_tuple: tuple[np.ndarray, np.ndarray],
+    D_tuple: tuple[np.ndarray, np.ndarray],
+    S_tuple: tuple[np.ndarray, np.ndarray],
+    A_tuple: tuple[np.ndarray, np.ndarray],
+) -> tuple[np.ndarray, np.ndarray]:
+    """e = A(FDS - SDF)A"""
+    Fe, Fp = F_tuple
+    De, Dp = D_tuple
+    Se, Sp = S_tuple
+    Ae, Ap = A_tuple
+
+    res_e = Ae @ (Fe @ De @ Se - Se @ De @ Fe) @ Ae
+    res_p = Ap @ (Fp @ Dp @ Sp - Sp @ Dp @ Fp) @ Ap
+
+    return res_e, res_p
+
+
+def apply_neo_diis(
+    F_list: list[tuple[np.ndarray, np.ndarray]],
+    DIIS_list: list[tuple[np.ndarray, np.ndarray]],
+) -> tuple[np.ndarray, np.ndarray]:
+    B_dim = len(F_list) + 1
+    B = np.zeros((B_dim, B_dim))
+
+    for i in range(len(F_list)):
+        for j in range(i, len(F_list)):
+            val_e = np.einsum(
+                "ij,ij->", DIIS_list[i][0], DIIS_list[j][0], optimize=True
+            )
+            val_p = np.einsum(
+                "ij,ij->", DIIS_list[i][1], DIIS_list[j][1], optimize=True
+            )
+            B[i, j] = B[j, i] = val_e + val_p
+
+    B[-1, :-1] = -1
+    B[:-1, -1] = -1
+    B[-1, -1] = 0
+
+    rhs = np.zeros(B_dim)
+    rhs[-1] = -1
+
+    try:
+        coeffs = np.linalg.solve(B, rhs)
+    except np.linalg.LinAlgError:
+        coeffs = np.zeros(B_dim)
+        coeffs[-2] = 1.0
+
+    Fe_new = np.einsum("i,ikl->kl", coeffs[:-1], [f[0] for f in F_list])
+    Fp_new = np.einsum("i,ikl->kl", coeffs[:-1], [f[1] for f in F_list])
+
+    return Fe_new, Fp_new
+
+
+def get_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None):
+
+    assert ncore_p == 0, "Are you sure you don't need proton?"
+
+    if ncas_e is None:
+        ncas_e = Ce.shape[1] - ncore_e
+    if ncas_p is None:
+        ncas_p = Cp.shape[1] - ncore_p
+
+    ecore = elec.energy_nuc()
+    mo_e_core = Ce[:, :ncore_e]
+    mo_e_cas = Ce[:, ncore_e : ncore_e + ncas_e]
+    mo_p_core = Cp[:, :ncore_p]
+    mo_p_cas = Cp[:, ncore_p : ncore_p + ncas_p]
+
+    hveff_e_ao = 0
+
+    if ncore_e != 0:
+        core_e_dm = make_De(mo_e_core)
+        hveff_e_ao = 2.0 * np.einsum(
+            "ijkl,lk->ij", I_ee, core_e_dm, optimize=True
+        ) - np.einsum("ilkj,lk->ij", I_ee, core_e_dm, optimize=True)
+        ecore += np.einsum("ij,ij->", 2.0 * he + hveff_e_ao, core_e_dm, optimize=True)
+
+    h1e = np.einsum(
+        "ip, ij, jq -> pq", mo_e_cas, he + hveff_e_ao, mo_e_cas, optimize=True
+    )
+    h1p = np.einsum("ip, ij, jq -> pq", mo_p_cas, hp, mo_p_cas, optimize=True)
+
+    g2ee = ao2mo.full(I_ee, mo_e_cas)
+    g2pp = ao2mo.full(I_pp, mo_p_cas)
+    tmp = np.einsum("ijpq,qQ->ijpQ", I_ep, mo_p_cas, optimize=True)
+    tmp = np.einsum("ijpQ,pP->ijPQ", tmp, mo_p_cas, optimize=True)
+    tmp = np.einsum("ijPQ,jJ->iJPQ", tmp, mo_e_cas, optimize=True)
+    g2ep = np.einsum("iJPQ,iI->IJPQ", tmp, mo_e_cas, optimize=True)
+
+    n_elec = mol.nelectron - 2 * ncore_e
+    n_proton = Np - ncore_p
+    spin = mol.spin
+
+    return (
+        ncas_e,
+        ncas_p,
+        n_elec,
+        n_proton,
+        spin,
+        ecore,
+        h1e,
+        h1p,
+        g2ee,
+        g2pp,
+        g2ep,
+    )
+
+
+def get_spin_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None):
+    (
+        ncas_e,
+        ncas_p,
+        n_elec,
+        n_proton,
+        spin,
+        ecore,
+        h1e,
+        h1p,
+        g2ee,
+        g2pp,
+        g2ep,
+    ) = get_mo_integrals(
+        Ce, Cp, ncore_e=ncore_e, ncas_e=ncas_e, ncore_p=ncore_p, ncas_p=ncas_p
+    )
+    gh1e = np.zeros((ncas_e * 2, ncas_e * 2))
+    gg2ee = np.zeros((ncas_e * 2, ncas_e * 2, ncas_e * 2, ncas_e * 2))
+    gg2ep = np.zeros((ncas_e * 2, ncas_e * 2, ncas_p, ncas_p))
+
+    for i in range(ncas_e * 2):
+        for j in range(i % 2, ncas_e * 2, 2):
+            gh1e[i, j] = h1e[i // 2, j // 2]
+
+    for i in range(ncas_e * 2):
+        for j in range(i % 2, ncas_e * 2, 2):
+            for k in range(ncas_e * 2):
+                for l in range(k % 2, ncas_e * 2, 2):
+                    gg2ee[i, j, k, l] = g2ee[i // 2, j // 2, k // 2, l // 2]
+
+    for i in range(ncas_e * 2):
+        for j in range(i % 2, ncas_e * 2, 2):
+            for k in range(ncas_p):
+                for l in range(ncas_p):
+                    gg2ep[i, j, k, l] = g2ep[i // 2, j // 2, k, l]
+
+    assert np.linalg.norm(gh1e - gh1e.T.conj()) < 1e-10
+
+    return (
+        ncas_e * 2,
+        ncas_p,
+        n_elec,
+        n_proton,
+        spin,
+        ecore,
+        gh1e,
+        h1p,
+        gg2ee,
+        g2pp,
+        gg2ep,
+    )
+
+
+De = mf.make_rdm1() * 0.5
+
+Fp_init = make_Fp(De, np.zeros_like(hp))
+Dp = make_Dp(p_coeffs(Fp_init))
+Ce = np.zeros_like(De)
+Cp = np.zeros_like(Dp)
+E_old = mf.energy_tot()
+max_iter = 100
+
+# DIIS
+DIIS = True
+F_list = []
+DIIS_list = []
+diis_space = 12
+diis_start = 2
+
+for iter_num in range(max_iter):
+    Fe = make_Fe(De, Dp)
+    Fp = make_Fp(De, Dp)
+    E_new = energy(Fe, De, Fp, Dp)
+
+    res_e, res_p = compute_neo_diis_res((Fe, Fp), (De, Dp), (ovlp_e, ovlp_p), (Ae, Ap))
+    F_list.append((Fe, Fp))
+    DIIS_list.append((res_e, res_p))
+
+    if len(F_list) > diis_space:
+        F_list.pop(0)
+        DIIS_list.pop(0)
+
+    if DIIS and iter_num >= diis_start:
+        Fe_extrap, Fp_extrap = apply_neo_diis(F_list, DIIS_list)
+    else:
+        Fe_extrap, Fp_extrap = Fe, Fp
+    Ce = e_coeffs(Fe_extrap)
+    Cp = p_coeffs(Fp_extrap)
+    De_new = make_De(Ce)
+    Dp_new = make_Dp(Cp)
+
+    dE = np.abs(E_new - E_old)
+    dD = (np.linalg.norm(De_new - De) + np.linalg.norm(Dp_new - Dp)) / 2.0
+
+    print(
+        f"Iter {iter_num:3d}: E = {E_new:.12f}, dE = {dE:.3e}, dD = {dD:.3e}, {'CDIIS' if DIIS and iter_num >= diis_start else ''}"
+    )
+
+    if dE < 1e-8 and dD < 1e-6:
+        print("NEO-SCF converged!")
+        break
+
+    De = De_new
+    Dp = Dp_new
+    E_old = E_new
+
+
+def test_mo_integrals():
+    E = ecore
+    E += 2.0 * np.einsum("ii->", h1e[:docc, :docc], optimize=True)
+    E += np.einsum("iijj->", 2.0 * g2ee[:docc, :docc, :docc, :docc], optimize=True)
+    E -= np.einsum("ijji->", g2ee[:docc, :docc, :docc, :docc], optimize=True)
+    E += np.einsum("pp->", h1p[:Np, :Np], optimize=True)
+    E += 0.5 * np.einsum("ppqq->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 0.5 * np.einsum("pqqp->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 2.0 * np.einsum("iipp->", g2ep[:docc, :docc, :Np, :Np], optimize=True)
+    assert np.abs(E - E_new) < 1e-10, (
+        f"MO integrals test failed! E={E}, expected {E_new}"
+    )
+
+
+def test_spin_mo_integrals():
+    socc = 2 * docc
+    E = ecore
+    E += 1.0 * np.einsum("ii->", h1e[:socc, :socc], optimize=True)
+    E += 0.5 * np.einsum("iijj->", g2ee[:socc, :socc, :socc, :socc], optimize=True)
+    E -= 0.5 * np.einsum("ijji->", g2ee[:socc, :socc, :socc, :socc], optimize=True)
+    E += np.einsum("pp->", h1p[:Np, :Np], optimize=True)
+    E += 0.5 * np.einsum("ppqq->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 0.5 * np.einsum("pqqp->", g2pp[:Np, :Np, :Np, :Np], optimize=True)
+    E -= 1.0 * np.einsum("iipp->", g2ep[:socc, :socc, :Np, :Np], optimize=True)
+    assert np.abs(E - E_new) < 1e-10, (
+        f"MO integrals test failed! E={E}, expected {E_new}"
+    )
+
+
+(
+    ncas_e,
+    ncas_p,
+    n_elec,
+    n_proton,
+    spin,
+    ecore,
+    h1e,
+    h1p,
+    g2ee,
+    g2pp,
+    g2ep,
+) = get_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None)
+print(
+    "ncas_e:",
+    ncas_e,
+    "ncas_p:",
+    ncas_p,
+    "n_elec:",
+    n_elec,
+    "n_proton:",
+    n_proton,
+    "spin:",
+    spin,
+    "ecore:",
+    ecore,
+)
+
+
+with h5py.File("neo_sz.h5", "w") as f:
+    f.create_dataset("ncas_e", data=ncas_e)
+    f.create_dataset("ncas_p", data=ncas_p)
+    f.create_dataset("n_elec", data=n_elec)
+    f.create_dataset("n_proton", data=n_proton)
+    f.create_dataset("spin", data=spin)
+    f.create_dataset("ecore", data=ecore)
+    f.create_dataset("h1e", data=h1e)
+    f.create_dataset("h1p", data=h1p)
+    f.create_dataset("g2ee", data=g2ee)
+    f.create_dataset("g2pp", data=g2pp)
+    f.create_dataset("g2ep", data=g2ep)
+
+test_mo_integrals()
+
+(
+    ncas_e,
+    ncas_p,
+    n_elec,
+    n_proton,
+    spin,
+    ecore,
+    h1e,
+    h1p,
+    g2ee,
+    g2pp,
+    g2ep,
+) = get_spin_mo_integrals(Ce, Cp, ncore_e=0, ncas_e=None, ncore_p=0, ncas_p=None)
+print(
+    "ncas_e:",
+    ncas_e,
+    "ncas_p:",
+    ncas_p,
+    "n_elec:",
+    n_elec,
+    "n_proton:",
+    n_proton,
+    "spin:",
+    spin,
+    "ecore:",
+    ecore,
+)
+
+
+with h5py.File("neo_u1.h5", "w") as f:
+    f.create_dataset("ncas_e", data=ncas_e)
+    f.create_dataset("ncas_p", data=ncas_p)
+    f.create_dataset("n_elec", data=n_elec)
+    f.create_dataset("n_proton", data=n_proton)
+    f.create_dataset("spin", data=spin)
+    f.create_dataset("ecore", data=ecore)
+    f.create_dataset("h1e", data=h1e)
+    f.create_dataset("h1p", data=h1p)
+    f.create_dataset("g2ee", data=g2ee)
+    f.create_dataset("g2pp", data=g2pp)
+    f.create_dataset("g2ep", data=g2ep)
+
+
+test_spin_mo_integrals()
+#INFO: ******************** input file end ********************
+
+
+System: uname_result(system='Linux', node='mu01', release='6.8.0-52-generic', version='#53~22.04.1-Ubuntu SMP PREEMPT_DYNAMIC Wed Jan 15 19:18:46 UTC 2', machine='x86_64')  Threads 1
+Python 3.11.13 (main, Jun  5 2025, 13:12:00) [GCC 11.2.0]
+numpy 1.26.4  scipy 1.16.0  h5py 3.14.0
+Date: Fri Jun 12 14:44:00 2026
+PySCF version 2.9.0
+PySCF path  /home/Yxwxwx/.conda/envs/pyscf_311/lib/python3.11/site-packages/pyscf
+
+[CONFIG] conf_file None
+[INPUT] verbose = 4
+[INPUT] num. atoms = 4
+[INPUT] num. electrons = 14
+[INPUT] charge = 0
+[INPUT] spin (= nelec alpha-beta = 2S) = 0
+[INPUT] symmetry False subgroup None
+[INPUT] Mole.unit = bohr
+[INPUT] Cartesian GTO integrals (6d 10f)
+[INPUT] Symbol           X                Y                Z      unit          X                Y                Z       unit  Magmom
+[INPUT]  1 N      2.204000011355   0.000000000000   0.000000000000 AA    4.164956400000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  2 C      1.037799961860   0.000000000000   0.000000000000 AA    1.961157700000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  3 H      0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+[INPUT]  4 X-H    0.000000000000   0.000000000000   0.000000000000 AA    0.000000000000   0.000000000000   0.000000000000 Bohr   0.0
+
+nuclear repulsion = 23.7981092523958
+number of shells = 30
+number of NR pGTOs = 126
+number of NR cGTOs = 100
+basis = {'N': 'cc-pVDZ', 'C': 'cc-pVDZ', 'H': 'cc-pVQZ', 'X-H': [[0, (5.973, 1.0)], [0, (10.645, 1.0)], [0, (17.943, 1.0)], [0, (28.95, 1.0)], [1, (7.604, 1.0)], [1, (14.701, 1.0)], [1, (23.308, 1.0)], [2, (9.011, 1.0)], [2, (19.787, 1.0)], [3, (10.914, 1.0)]]}
+ecp = {}
+CPU time:         0.80
+
+
+******** <class 'pyscf.scf.hf.RHF'> ********
+method = RHF
+initial guess = minao
+damping factor = 0
+level_shift factor = 0
+DIIS = <class 'pyscf.scf.diis.CDIIS'>
+diis_start_cycle = 1
+diis_space = 8
+diis_damp = 0
+SCF conv_tol = 1e-09
+SCF conv_tol_grad = None
+SCF max_cycles = 50
+direct_scf = True
+direct_scf_tol = 1e-13
+chkfile to save SCF result = /tmp/tmpeg4pxyhl
+max_memory 4000 MB (current use 88 MB)
+Set gradient conv threshold to 3.16228e-05
+Initial guess from minao.
+init E= -92.9313604582531
+  HOMO = -0.390586612854759  LUMO = 0.0829778432408352
+cycle= 1 E= -92.8300002344947  delta_E= 0.101  |g|= 0.426  |ddm|= 1.65
+  HOMO = -0.489180536448408  LUMO = 0.0953875463975951
+cycle= 2 E= -92.8539654397793  delta_E= -0.024  |g|= 0.392  |ddm|= 0.565
+  HOMO = -0.496062412481732  LUMO = 0.122909850719573
+cycle= 3 E= -92.8855554969227  delta_E= -0.0316  |g|= 0.0398  |ddm|= 0.308
+  HOMO = -0.485248769749723  LUMO = 0.128301901360384
+cycle= 4 E= -92.8863347134633  delta_E= -0.000779  |g|= 0.0137  |ddm|= 0.0629
+  HOMO = -0.489234960318742  LUMO = 0.128546940170013
+cycle= 5 E= -92.8864142613068  delta_E= -7.95e-05  |g|= 0.00358  |ddm|= 0.0293
+  HOMO = -0.488413860808685  LUMO = 0.128426592797289
+cycle= 6 E= -92.8864205671277  delta_E= -6.31e-06  |g|= 0.00113  |ddm|= 0.00853
+  HOMO = -0.488528548039225  LUMO = 0.128495261643457
+cycle= 7 E= -92.886420927358  delta_E= -3.6e-07  |g|= 9.97e-05  |ddm|= 0.00185
+  HOMO = -0.488520610300665  LUMO = 0.128506417146848
+cycle= 8 E= -92.886420930261  delta_E= -2.9e-09  |g|= 8.22e-06  |ddm|= 0.000164
+  HOMO = -0.488521705636283  LUMO = 0.128506585299092
+cycle= 9 E= -92.8864209302834  delta_E= -2.24e-11  |g|= 6.66e-07  |ddm|= 1.77e-05
+  HOMO = -0.488521679272537  LUMO = 0.128506572667502
+Extra cycle  E= -92.8864209302836  delta_E= -2.13e-13  |g|= 2.06e-07  |ddm|= 1.29e-06
+converged SCF energy = -92.8864209302836
+electron docc: 7
+Iter   0: E = -92.842646206182, dE = 4.377e-02, dD = 4.708e-02, 
+Iter   1: E = -92.845008020716, dE = 2.362e-03, dD = 4.334e-03, 
+Iter   2: E = -92.845035607706, dE = 2.759e-05, dD = 2.627e-03, CDIIS
+Iter   3: E = -92.845047083917, dE = 1.148e-05, dD = 2.382e-03, CDIIS
+Iter   4: E = -92.845054584077, dE = 7.500e-06, dD = 5.688e-03, CDIIS
+Iter   5: E = -92.845071443782, dE = 1.686e-05, dD = 4.948e-02, CDIIS
+Iter   6: E = -92.845204654030, dE = 1.332e-04, dD = 1.196e-01, CDIIS
+Iter   7: E = -92.845423956422, dE = 2.193e-04, dD = 4.493e-02, CDIIS
+Iter   8: E = -92.845469356139, dE = 4.540e-05, dD = 1.255e-02, CDIIS
+Iter   9: E = -92.845477383894, dE = 8.028e-06, dD = 4.782e-02, CDIIS
+Iter  10: E = -92.845499727545, dE = 2.234e-05, dD = 1.281e-01, CDIIS
+Iter  11: E = -92.845552755551, dE = 5.303e-05, dD = 7.364e-02, CDIIS
+Iter  12: E = -92.845579812278, dE = 2.706e-05, dD = 7.676e-02, CDIIS
+Iter  13: E = -92.845612046468, dE = 3.223e-05, dD = 4.007e-02, CDIIS
+Iter  14: E = -92.845631491477, dE = 1.945e-05, dD = 4.669e-02, CDIIS
+Iter  15: E = -92.845674598932, dE = 4.311e-05, dD = 6.459e-02, CDIIS
+Iter  16: E = -92.845736986308, dE = 6.239e-05, dD = 3.594e-02, CDIIS
+Iter  17: E = -92.845750661979, dE = 1.368e-05, dD = 9.158e-02, CDIIS
+Iter  18: E = -92.845764337525, dE = 1.368e-05, dD = 7.824e-02, CDIIS
+Iter  19: E = -92.845775961441, dE = 1.162e-05, dD = 1.030e-03, CDIIS
+Iter  20: E = -92.845775923945, dE = 3.750e-08, dD = 8.232e-03, CDIIS
+Iter  21: E = -92.845779653463, dE = 3.730e-06, dD = 1.508e-02, CDIIS
+Iter  22: E = -92.845786511638, dE = 6.858e-06, dD = 1.034e-02, CDIIS
+Iter  23: E = -92.845788960586, dE = 2.449e-06, dD = 6.611e-03, CDIIS
+Iter  24: E = -92.845790734409, dE = 1.774e-06, dD = 4.247e-02, CDIIS
+Iter  25: E = -92.845794671861, dE = 3.937e-06, dD = 3.430e-02, CDIIS
+Iter  26: E = -92.845796180349, dE = 1.508e-06, dD = 3.538e-03, CDIIS
+Iter  27: E = -92.845796539960, dE = 3.596e-07, dD = 1.879e-02, CDIIS
+Iter  28: E = -92.845796993191, dE = 4.532e-07, dD = 2.850e-02, CDIIS
+Iter  29: E = -92.845797106073, dE = 1.129e-07, dD = 6.760e-03, CDIIS
+Iter  30: E = -92.845797119022, dE = 1.295e-08, dD = 3.105e-03, CDIIS
+Iter  31: E = -92.845797099852, dE = 1.917e-08, dD = 1.354e-03, CDIIS
+Iter  32: E = -92.845797109571, dE = 9.719e-09, dD = 2.934e-03, CDIIS
+Iter  33: E = -92.845797157071, dE = 4.750e-08, dD = 1.103e-03, CDIIS
+Iter  34: E = -92.845797164272, dE = 7.201e-09, dD = 1.135e-03, CDIIS
+Iter  35: E = -92.845797168722, dE = 4.450e-09, dD = 1.099e-03, CDIIS
+Iter  36: E = -92.845797171406, dE = 2.684e-09, dD = 1.146e-03, CDIIS
+Iter  37: E = -92.845797172289, dE = 8.833e-10, dD = 1.332e-03, CDIIS
+Iter  38: E = -92.845797173336, dE = 1.047e-09, dD = 1.419e-03, CDIIS
+Iter  39: E = -92.845797173776, dE = 4.400e-10, dD = 4.501e-04, CDIIS
+Iter  40: E = -92.845797173998, dE = 2.218e-10, dD = 4.188e-04, CDIIS
+Iter  41: E = -92.845797174162, dE = 1.644e-10, dD = 2.301e-04, CDIIS
+Iter  42: E = -92.845797174198, dE = 3.556e-11, dD = 1.564e-04, CDIIS
+Iter  43: E = -92.845797174262, dE = 6.432e-11, dD = 1.382e-04, CDIIS
+Iter  44: E = -92.845797174288, dE = 2.586e-11, dD = 3.199e-04, CDIIS
+Iter  45: E = -92.845797174324, dE = 3.615e-11, dD = 1.333e-04, CDIIS
+Iter  46: E = -92.845797174332, dE = 8.043e-12, dD = 5.094e-05, CDIIS
+Iter  47: E = -92.845797174334, dE = 1.478e-12, dD = 8.826e-05, CDIIS
+Iter  48: E = -92.845797174335, dE = 9.948e-13, dD = 1.627e-05, CDIIS
+Iter  49: E = -92.845797174335, dE = 6.253e-13, dD = 1.380e-05, CDIIS
+Iter  50: E = -92.845797174337, dE = 1.393e-12, dD = 8.470e-06, CDIIS
+Iter  51: E = -92.845797174337, dE = 1.137e-13, dD = 1.608e-05, CDIIS
+Iter  52: E = -92.845797174337, dE = 3.126e-13, dD = 1.765e-05, CDIIS
+Iter  53: E = -92.845797174337, dE = 2.842e-14, dD = 3.440e-06, CDIIS
+Iter  54: E = -92.845797174337, dE = 5.684e-14, dD = 4.616e-06, CDIIS
+Iter  55: E = -92.845797174337, dE = 1.421e-13, dD = 1.811e-06, CDIIS
+Iter  56: E = -92.845797174337, dE = 0.000e+00, dD = 3.094e-06, CDIIS
+Iter  57: E = -92.845797174337, dE = 8.527e-14, dD = 1.771e-06, CDIIS
+Iter  58: E = -92.845797174337, dE = 5.684e-14, dD = 7.667e-07, CDIIS
+NEO-SCF converged!
+ncas_e: 65 ncas_p: 35 n_elec: 14 n_proton: 1 spin: 0 ecore: 19.058001985390042
+ncas_e: 130 ncas_p: 35 n_elec: 14 n_proton: 1 spin: 0 ecore: 19.058001985390042
