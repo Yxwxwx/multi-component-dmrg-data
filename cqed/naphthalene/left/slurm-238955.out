@@ -1,0 +1,37 @@
+===== job starts =====
+Fri Aug 14 03:09:55 PM CST 2026
+cu12
+SLURM_JOB_ID=238955
+SLURM_NODELIST=cu12
+SLURM_CPUS_PER_TASK=16
+Loading openmpi-5.0.6/gcc-13.3.0
+  Loading requirement: gcc-13.3.0
+	Command being timed: "python -u cqed_dmrg.py"
+	User time (seconds): 800.22
+	System time (seconds): 16.95
+	Percent of CPU this job got: 1529%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3360436
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 64
+	Minor (reclaiming a frame) page faults: 2579913
+	Voluntary context switches: 16042
+	Involuntary context switches: 30021
+	Swaps: 0
+	File system inputs: 80
+	File system outputs: 2308552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+===== after python =====
+Fri Aug 14 03:10:51 PM CST 2026
+===== tmpdir size =====
+94M	/nvme/Yxwxwx/nap_left
+===== job ends =====
+Fri Aug 14 03:10:51 PM CST 2026

@@ -1,0 +1,39 @@
+===== job starts =====
+Wed Aug 12 02:37:20 PM CST 2026
+cu11
+SLURM_JOB_ID=238040
+SLURM_NODELIST=cu11
+SLURM_CPUS_PER_TASK=32
+Loading openmpi-5.0.6/gcc-13.3.0
+  Loading requirement: gcc-13.3.0
+/home/Yxwxwx/symm_data/ab/cqed/mgh+/cqed_rhf.py:208: ComplexWarning: Casting complex values to real discards the imaginary part
+  B[i, j] = np.einsum(
+	Command being timed: "python -u dmrg.py"
+	User time (seconds): 790090.68
+	System time (seconds): 8511.74
+	Percent of CPU this job got: 3159%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:01:16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 30023404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 200
+	Minor (reclaiming a frame) page faults: 1417346739
+	Voluntary context switches: 5009408
+	Involuntary context switches: 6064835
+	Swaps: 0
+	File system inputs: 4496
+	File system outputs: 1467802976
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+===== after python =====
+Wed Aug 12 09:38:40 PM CST 2026
+===== tmpdir size =====
+19G	/nvme/Yxwxwx/mghplus-scan
+===== job ends =====
+Wed Aug 12 09:38:43 PM CST 2026

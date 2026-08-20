@@ -1,0 +1,1980 @@
+
+
+===== bond length = 1.0 =====
+converged SCF energy = -199.675867645219
+Nuclear dipole moment: [0.         0.         1.88972612]
+Starting SCF calculation...
+Iter   0: E = -199.6712999778, dE = 4.568e-03, dD = 5.430e-04
+Iter   1: E = -199.6713515696, dE = -5.159e-05, dD = 1.514e-04
+Iter   2: E = -199.6713570532, dE = -5.484e-06, dD = 6.753e-05
+Iter   3: E = -199.6713578719, dE = -8.188e-07, dD = 5.600e-06
+Iter   4: E = -199.6713578749, dE = -2.987e-09, dD = 3.680e-07
+Iter   5: E = -199.6713578749, dE = -1.532e-11, dD = 1.675e-08
+1E ENERGY: -288.1540129206
+2E ENERGY: 82.1280746718
+DIPOLE ENERGY: 0.0058185220
+DIPOLE CORRECTION ENERGY: 0.0134893082
+Q ENERGY: 0.0121246289
+
+SCF Converged!
+Final SCF energy (PySCF): -199.6758676452
+Final CQED_RHF energy: -199.6713578749
+ncas: 23 n_elec: 12 spin: 0 ecore: 6.350126531040001
+reordering =  [17 16  8  7  9 14 15 13 12 11  6 10 19 21 20 18  5 22  2  1  4  3  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     52.753 | E[  8] =    -199.7127151147   -199.5801801799   -199.5305427408   -199.4671617940   -199.4459023620   -199.4395137929   -199.4371642849   -199.3974306730 | DW = 1.63812e-02
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     64.960 | E[  8] =    -199.7166480808   -199.5846866868   -199.5384872439   -199.4799453959   -199.4601093680   -199.4600748723   -199.4514185519   -199.4269562328 | DE = -2.95e-02 | DW = 1.16986e-05
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     73.550 | E[  8] =    -199.7169049142   -199.5850083184   -199.5390637735   -199.4804889874   -199.4604985544   -199.4604377713   -199.4518920359   -199.4274098508 | DE = -4.54e-04 | DW = 3.48359e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     81.662 | E[  8] =    -199.7166693395   -199.5846864558   -199.5392382072   -199.4807323554   -199.4608765363   -199.4608656860   -199.4515026048   -199.4277970616 | DE = -3.87e-04 | DW = 2.37038e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    102.787 | E[  8] =    -199.7170095999   -199.5851108596   -199.5397996236   -199.4811754151   -199.4612429882   -199.4612242988   -199.4520441632   -199.4282010615 | DE = -4.04e-04 | DW = 3.31826e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    145.228 | E[  8] =    -199.7170112487   -199.5851172956   -199.5399483521   -199.4813413504   -199.4614312879   -199.4614304768   -199.4520606927   -199.4284169839 | DE = -2.16e-04 | DW = 2.44395e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    182.422 | E[  8] =    -199.7170673072   -199.5851957501   -199.5399738771   -199.4813838724   -199.4614518204   -199.4614484230   -199.4521584512   -199.4284459620 | DE = -2.90e-05 | DW = 4.18376e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    223.518 | E[  8] =    -199.7170338138   -199.5851361761   -199.5399998258   -199.4814575326   -199.4615108734   -199.4615059493   -199.4520856476   -199.4285363005 | DE = -9.03e-05 | DW = 2.70858e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    318.435 | E[  8] =    -199.7171194669   -199.5852493172   -199.5400612581   -199.4815264843   -199.4615619767   -199.4615593545   -199.4522190140   -199.4285921609 | DE = -5.59e-05 | DW = 3.66158e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    487.926 | E[  8] =    -199.7171205506   -199.5852520071   -199.5400743553   -199.4815637001   -199.4615934310   -199.4615931287   -199.4522209508   -199.4286397112 | DE = -4.76e-05 | DW = 3.50859e-07
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    630.074 | E[  8] =    -199.7171324929   -199.5852722465   -199.5400847050   -199.4815751468   -199.4615981620   -199.4615955186   -199.4522446846   -199.4286458436 | DE = -6.13e-06 | DW = 3.71050e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    783.467 | E[  8] =    -199.7171231707   -199.5852570810   -199.5400826442   -199.4815727374   -199.4616009911   -199.4616005804   -199.4522271782   -199.4286493890 | DE = -3.55e-06 | DW = 3.83128e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    923.004 | E[  8] =    -199.7171330363   -199.5852727110   -199.5400856587   -199.4815769985   -199.4616019094   -199.4615976523   -199.4522451287   -199.4286503268 | DE = -9.38e-07 | DW = 3.64526e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1082.370 | E[  8] =    -199.7171330478   -199.5852727094   -199.5400856656   -199.4815770025   -199.4616019113   -199.4615976557   -199.4522451014   -199.4286503324 | DE = -5.60e-09 | DW = 3.79866e-07
+
+DMRG energy = -199.7171330478369100, Spin square = 0.000001, Phonon number = 0.382958
+DMRG energy = -199.5852727094416537, Spin square = 0.000000, Phonon number = 1.344454
+DMRG energy = -199.5400856655985251, Spin square = 2.000000, Phonon number = 0.147469
+DMRG energy = -199.4815770024678443, Spin square = 0.000001, Phonon number = 0.274552
+DMRG energy = -199.4616019112972083, Spin square = 2.000000, Phonon number = 0.274813
+DMRG energy = -199.4615976557423949, Spin square = 2.000000, Phonon number = 0.274810
+DMRG energy = -199.4522451014388764, Spin square = 0.000001, Phonon number = 2.240153
+DMRG energy = -199.4286503323714328, Spin square = 0.000001, Phonon number = 0.243712
+
+
+===== bond length = 1.1 =====
+converged SCF energy = -199.762827183305
+Nuclear dipole moment: [0.         0.         2.07869874]
+Starting SCF calculation...
+Iter   0: E = -199.7582269794, dE = 4.600e-03, dD = 4.985e-04
+Iter   1: E = -199.7582816530, dE = -5.467e-05, dD = 1.392e-04
+Iter   2: E = -199.7582875066, dE = -5.854e-06, dD = 6.304e-05
+Iter   3: E = -199.7582883804, dE = -8.738e-07, dD = 5.638e-06
+Iter   4: E = -199.7582883833, dE = -2.877e-09, dD = 3.888e-07
+Iter   5: E = -199.7582883833, dE = -1.486e-11, dD = 1.496e-08
+1E ENERGY: -287.3057737876
+2E ENERGY: 81.7701633759
+DIPOLE ENERGY: 0.0068372764
+DIPOLE CORRECTION ENERGY: 0.0155394233
+Q ENERGY: 0.0131818743
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7628271833
+Final CQED_RHF energy: -199.7582883833
+ncas: 23 n_elec: 12 spin: 0 ecore: 5.772842300945454
+reordering =  [17 16  9 15 14  7  8 13 19 20 21  6 10 18 12 11  5 22  2  1  3  4  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     15.227 | E[  8] =    -199.7959233074   -199.6628144963   -199.6153961208   -199.5434065364   -199.5269550753   -199.5198531837   -199.5164017198   -199.4827829469 | DW = 1.79985e-08
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     26.716 | E[  8] =    -199.8009268427   -199.6691412808   -199.6257595093   -199.5697425046   -199.5436718504   -199.5435733468   -199.5361362688   -199.5129048154 | DE = -3.01e-02 | DW = 1.30443e-05
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     34.242 | E[  8] =    -199.8011556770   -199.6694337652   -199.6261267553   -199.5700439832   -199.5439686663   -199.5439102004   -199.5365483543   -199.5132280765 | DE = -3.23e-04 | DW = 3.39469e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     41.947 | E[  8] =    -199.8010770678   -199.6692690750   -199.6261203103   -199.5700361154   -199.5439761123   -199.5439467336   -199.5362875826   -199.5132417015 | DE = -1.36e-05 | DW = 1.97657e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     61.251 | E[  8] =    -199.8012489175   -199.6695274200   -199.6263932272   -199.5703405521   -199.5442296744   -199.5442169762   -199.5366501597   -199.5135260389 | DE = -2.84e-04 | DW = 2.86034e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     96.399 | E[  8] =    -199.8012618116   -199.6695316191   -199.6264823518   -199.5704435823   -199.5443621038   -199.5443557187   -199.5366361770   -199.5136759570 | DE = -1.50e-04 | DW = 2.66537e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    128.805 | E[  8] =    -199.8013020853   -199.6696024117   -199.6265120758   -199.5704724766   -199.5443948432   -199.5443865637   -199.5367498244   -199.5137251860 | DE = -4.92e-05 | DW = 4.91251e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    161.584 | E[  8] =    -199.8012818164   -199.6695678969   -199.6265258484   -199.5704803053   -199.5444133054   -199.5443988186   -199.5366995554   -199.5137396817 | DE = -1.45e-05 | DW = 3.13853e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    257.619 | E[  8] =    -199.8013307933   -199.6696316716   -199.6265689162   -199.5705364002   -199.5444513724   -199.5444509544   -199.5367815803   -199.5137849489 | DE = -4.53e-05 | DW = 3.73234e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    415.105 | E[  8] =    -199.8013315524   -199.6696298558   -199.6265753483   -199.5705562608   -199.5444658051   -199.5444646721   -199.5367795014   -199.5138083371 | DE = -2.34e-05 | DW = 2.93810e-07
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    561.498 | E[  8] =    -199.8013396728   -199.6696449533   -199.6265814882   -199.5705631531   -199.5444704350   -199.5444698091   -199.5367951904   -199.5138138044 | DE = -5.47e-06 | DW = 4.69191e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    723.143 | E[  8] =    -199.8013396044   -199.6696462845   -199.6265817996   -199.5705633518   -199.5444706824   -199.5444701187   -199.5367966909   -199.5138141192 | DE = -3.15e-07 | DW = 3.42002e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    870.639 | E[  8] =    -199.8013397255   -199.6696464002   -199.6265818654   -199.5705634724   -199.5444709286   -199.5444703516   -199.5367967959   -199.5138145165 | DE = -3.97e-07 | DW = 4.68616e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1024.797 | E[  8] =    -199.8013397290   -199.6696463993   -199.6265818687   -199.5705634788   -199.5444709319   -199.5444703579   -199.5367967866   -199.5138145201 | DE = -3.61e-09 | DW = 3.42900e-07
+
+DMRG energy = -199.8013397289770978, Spin square = 0.000001, Phonon number = 0.442198
+DMRG energy = -199.6696463992578288, Spin square = 0.000000, Phonon number = 1.398659
+DMRG energy = -199.6265818687071487, Spin square = 2.000000, Phonon number = 0.178380
+DMRG energy = -199.5705634788482143, Spin square = 0.000001, Phonon number = 0.298937
+DMRG energy = -199.5444709319178287, Spin square = 2.000000, Phonon number = 0.312220
+DMRG energy = -199.5444703579189820, Spin square = 2.000000, Phonon number = 0.312226
+DMRG energy = -199.5367967866214087, Spin square = 0.000000, Phonon number = 2.301532
+DMRG energy = -199.5138145201379416, Spin square = 0.000001, Phonon number = 0.280135
+
+
+===== bond length = 1.2 =====
+converged SCF energy = -199.820498960944
+Nuclear dipole moment: [0.         0.         2.26767135]
+Starting SCF calculation...
+Iter   0: E = -199.8157721822, dE = 4.727e-03, dD = 4.602e-04
+Iter   1: E = -199.8158322361, dE = -6.005e-05, dD = 1.306e-04
+Iter   2: E = -199.8158386976, dE = -6.462e-06, dD = 6.093e-05
+Iter   3: E = -199.8158396622, dE = -9.646e-07, dD = 5.623e-06
+Iter   4: E = -199.8158396650, dE = -2.866e-09, dD = 4.094e-07
+Iter   5: E = -199.8158396651, dE = -1.560e-11, dD = 1.481e-08
+1E ENERGY: -286.4972410114
+2E ENERGY: 81.3850346093
+DIPOLE ENERGY: 0.0078747770
+DIPOLE CORRECTION ENERGY: 0.0176075250
+Q ENERGY: 0.0143273758
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8204989609
+Final CQED_RHF energy: -199.8158396651
+ncas: 23 n_elec: 12 spin: 0 ecore: 5.2917721092
+reordering =  [ 9 17 16 15 14 20 21 19  8  7 13 18  6 10  5 11 12 22  2  1  3  4  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     14.600 | E[  8] =    -199.7852551369   -199.6544773933   -199.6187803379   -199.5544185512   -199.5527136167   -199.5376944223   -199.5304433304   -199.5219171727 | DW = 6.12857e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     27.252 | E[  8] =    -199.8567229257   -199.7245889153   -199.6879117785   -199.6325022752   -199.6021812128   -199.6021466145   -199.5919377548   -199.5732860425 | DE = -5.14e-02 | DW = 1.78182e-05
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     35.947 | E[  8] =    -199.8569180293   -199.7247534144   -199.6881887525   -199.6327213151   -199.6024357368   -199.6023880294   -199.5922011746   -199.5735364359 | DE = -2.50e-04 | DW = 2.10228e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     43.994 | E[  8] =    -199.8569925970   -199.7256385149   -199.6882571004   -199.6328433208   -199.6025002721   -199.6023657453   -199.5931509528   -199.5735985329 | DE = -6.21e-05 | DW = 3.11156e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     66.395 | E[  8] =    -199.8570458551   -199.7257310415   -199.6883880998   -199.6329829739   -199.6026310715   -199.6026182313   -199.5932774096   -199.5737460326 | DE = -1.47e-04 | DW = 1.34315e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    101.725 | E[  8] =    -199.8570496347   -199.7257303202   -199.6884139185   -199.6330143546   -199.6026947498   -199.6026863393   -199.5932608992   -199.5738102093 | DE = -6.42e-05 | DW = 4.39391e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    134.958 | E[  8] =    -199.8570799591   -199.7257902125   -199.6884639280   -199.6330714044   -199.6027438011   -199.6027372036   -199.5933543171   -199.5738710116 | DE = -6.08e-05 | DW = 1.97845e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    167.658 | E[  8] =    -199.8570833770   -199.7257911259   -199.6884669564   -199.6330735567   -199.6027462930   -199.6027411860   -199.5933546442   -199.5738736216 | DE = -2.61e-06 | DW = 5.00309e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    266.656 | E[  8] =    -199.8571015772   -199.7258233770   -199.6884853277   -199.6331002785   -199.6027693566   -199.6027689971   -199.5933939880   -199.5738997326 | DE = -2.61e-05 | DW = 1.46151e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    412.531 | E[  8] =    -199.8571032300   -199.7258181121   -199.6884915350   -199.6331085382   -199.6027783446   -199.6027770083   -199.5933875688   -199.5739124113 | DE = -1.27e-05 | DW = 4.21474e-07
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    541.880 | E[  8] =    -199.8571105158   -199.7258301719   -199.6884974752   -199.6331155658   -199.6027828320   -199.6027824298   -199.5934008093   -199.5739181106 | DE = -5.70e-06 | DW = 2.57361e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    678.484 | E[  8] =    -199.8571104757   -199.7258309016   -199.6884974722   -199.6331156070   -199.6027827729   -199.6027823421   -199.5934016841   -199.5739180623 | DE = 4.83e-08 | DW = 4.62042e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    811.807 | E[  8] =    -199.8571104787   -199.7258309170   -199.6884975686   -199.6331156972   -199.6027828778   -199.6027824383   -199.5934017032   -199.5739181988 | DE = -1.37e-07 | DW = 2.60819e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    946.249 | E[  8] =    -199.8571104901   -199.7258308960   -199.6884975783   -199.6331157067   -199.6027828974   -199.6027824584   -199.5934017463   -199.5739182139 | DE = -1.51e-08 | DW = 4.62790e-07
+
+Sweep =   14 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1078.162 | E[  8] =    -199.8571104843   -199.7258308925   -199.6884975887   -199.6331157212   -199.6027829993   -199.6027825383   -199.5934017438   -199.5739183194 | DE = -1.05e-07 | DW = 2.59311e-07
+
+Sweep =   15 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1213.857 | E[  8] =    -199.8571104835   -199.7258308910   -199.6884975882   -199.6331157208   -199.6027829981   -199.6027825339   -199.5934017550   -199.5739183181 | DE = 1.28e-09 | DW = 4.64439e-07
+
+DMRG energy = -199.8571104835413053, Spin square = 0.000000, Phonon number = 0.501110
+DMRG energy = -199.7258308909665345, Spin square = 0.000000, Phonon number = 1.448285
+DMRG energy = -199.6884975881757498, Spin square = 2.000000, Phonon number = 0.212267
+DMRG energy = -199.6331157208418290, Spin square = 0.000001, Phonon number = 0.331556
+DMRG energy = -199.6027829981376840, Spin square = 2.000000, Phonon number = 0.350770
+DMRG energy = -199.6027825338595392, Spin square = 2.000000, Phonon number = 0.350775
+DMRG energy = -199.5934017549895430, Spin square = 0.000000, Phonon number = 2.355825
+DMRG energy = -199.5739183181106284, Spin square = 0.000001, Phonon number = 0.318153
+
+
+===== bond length = 1.3 =====
+converged SCF energy = -199.857447956813
+Nuclear dipole moment: [0.         0.         2.45664396]
+Starting SCF calculation...
+Iter   0: E = -199.8525163032, dE = 4.932e-03, dD = 4.307e-04
+Iter   1: E = -199.8525840383, dE = -6.774e-05, dD = 1.253e-04
+Iter   2: E = -199.8525913655, dE = -7.327e-06, dD = 6.090e-05
+Iter   3: E = -199.8525924629, dE = -1.097e-06, dD = 5.616e-06
+Iter   4: E = -199.8525924658, dE = -2.940e-09, dD = 4.193e-07
+Iter   5: E = -199.8525924659, dE = -1.666e-11, dD = 1.497e-08
+1E ENERGY: -285.7534181843
+2E ENERGY: 81.0113302303
+DIPOLE ENERGY: 0.0089195750
+DIPOLE CORRECTION ENERGY: 0.0196795890
+Q ENERGY: 0.0155427859
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8574479568
+Final CQED_RHF energy: -199.8525924659
+ncas: 23 n_elec: 12 spin: 0 ecore: 4.884712716184616
+reordering =  [ 9 21 20 19 14 15 18 16 17  7  8 13  5 22  6 10 11 12  2  1  3  4  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     12.682 | E[  8] =    -199.6603692394   -199.5791440292   -199.5429251472   -199.5300056155   -199.4877012280   -199.4736451600   -199.4432659767   -199.4141863028 | DW = 1.49106e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     27.651 | E[  8] =    -199.8923310822   -199.7611777030   -199.7325472092   -199.6763009614   -199.6429822443   -199.6426095781   -199.6266612762   -199.6140478699 | DE = -2.00e-01 | DW = 9.39687e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     37.199 | E[  8] =    -199.8924634099   -199.7614938333   -199.7327255932   -199.6764840606   -199.6432463575   -199.6432309990   -199.6268127546   -199.6159622470 | DE = -1.91e-03 | DW = 1.32193e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     45.857 | E[  8] =    -199.8925967418   -199.7618163703   -199.7327333200   -199.6765527964   -199.6432853628   -199.6432377140   -199.6298737460   -199.6160009789 | DE = -3.87e-05 | DW = 1.93075e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     70.040 | E[  8] =    -199.8927387384   -199.7621252711   -199.7329951286   -199.6768039687   -199.6435014228   -199.6434988616   -199.6303155732   -199.6162140285 | DE = -2.13e-04 | DW = 1.29732e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    108.002 | E[  8] =    -199.8927619355   -199.7621027619   -199.7330187156   -199.6768090885   -199.6435465326   -199.6435258886   -199.6302598022   -199.6162657816 | DE = -5.18e-05 | DW = 3.35774e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    143.389 | E[  8] =    -199.8927916186   -199.7621751971   -199.7330549032   -199.6768544555   -199.6435925641   -199.6435878073   -199.6303678578   -199.6163147146 | DE = -4.89e-05 | DW = 1.86821e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    178.437 | E[  8] =    -199.8927930868   -199.7621771901   -199.7330560928   -199.6768554656   -199.6435949727   -199.6435906469   -199.6303710506   -199.6163170011 | DE = -2.29e-06 | DW = 3.79919e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    289.106 | E[  8] =    -199.8928035314   -199.7621938907   -199.7330772204   -199.6768790419   -199.6436134887   -199.6436127156   -199.6303911870   -199.6163357943 | DE = -1.88e-05 | DW = 1.17560e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    443.318 | E[  8] =    -199.8928046457   -199.7621903335   -199.7330793317   -199.6768801933   -199.6436163585   -199.6436135447   -199.6303853886   -199.6163402576 | DE = -4.46e-06 | DW = 2.59314e-07
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    582.861 | E[  8] =    -199.8928100663   -199.7622005855   -199.7330851426   -199.6768867194   -199.6436209823   -199.6436206099   -199.6303976457   -199.6163448064 | DE = -4.55e-06 | DW = 2.20937e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    726.462 | E[  8] =    -199.8928100510   -199.7622012345   -199.7330850816   -199.6768867038   -199.6436209157   -199.6436205135   -199.6303985091   -199.6163447424 | DE = 6.40e-08 | DW = 2.94135e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    868.223 | E[  8] =    -199.8928105645   -199.7622016515   -199.7330850649   -199.6768868064   -199.6436217172   -199.6436212239   -199.6303988605   -199.6163458317 | DE = -1.09e-06 | DW = 2.27625e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1009.724 | E[  8] =    -199.8928105500   -199.7622017562   -199.7330850574   -199.6768868085   -199.6436217071   -199.6436212021   -199.6303990434   -199.6163458178 | DE = 1.38e-08 | DW = 3.01576e-07
+
+Sweep =   14 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1150.370 | E[  8] =    -199.8928106630   -199.7622018607   -199.7330850470   -199.6768867967   -199.6436217364   -199.6436213234   -199.6303991398   -199.6163458534 | DE = -3.55e-08 | DW = 2.29550e-07
+
+Sweep =   15 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1290.028 | E[  8] =    -199.8928106647   -199.7622019013   -199.7330850473   -199.6768867994   -199.6436217364   -199.6436213238   -199.6303991308   -199.6163458533 | DE = 4.53e-11 | DW = 3.04444e-07
+
+DMRG energy = -199.8928106647151139, Spin square = 0.000000, Phonon number = 0.559197
+DMRG energy = -199.7622019012825376, Spin square = 0.000000, Phonon number = 1.491553
+DMRG energy = -199.7330850472804116, Spin square = 2.000000, Phonon number = 0.249026
+DMRG energy = -199.6768867994117613, Spin square = 0.000000, Phonon number = 0.376432
+DMRG energy = -199.6436217364444872, Spin square = 2.000000, Phonon number = 0.390161
+DMRG energy = -199.6436213238202129, Spin square = 2.000000, Phonon number = 0.390173
+DMRG energy = -199.6303991307927106, Spin square = 0.000000, Phonon number = 2.397549
+DMRG energy = -199.6163458533069672, Spin square = 0.000001, Phonon number = 0.357596
+
+
+===== bond length = 1.4 =====
+converged SCF energy = -199.879946654255
+Nuclear dipole moment: [0.         0.         2.64561657]
+Starting SCF calculation...
+Iter   0: E = -199.8747368766, dE = 5.210e-03, dD = 4.134e-04
+Iter   1: E = -199.8748148344, dE = -7.796e-05, dD = 1.236e-04
+Iter   2: E = -199.8748233155, dE = -8.481e-06, dD = 6.291e-05
+Iter   3: E = -199.8748245940, dE = -1.279e-06, dD = 5.677e-06
+Iter   4: E = -199.8748245971, dE = -3.097e-09, dD = 4.128e-07
+Iter   5: E = -199.8748245971, dE = -1.725e-11, dD = 1.546e-08
+1E ENERGY: -285.0842093247
+2E ENERGY: 80.6685414726
+DIPOLE ENERGY: 0.0099693472
+DIPOLE CORRECTION ENERGY: 0.0217586858
+Q ENERGY: 0.0168279286
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8799466543
+Final CQED_RHF energy: -199.8748245971
+ncas: 23 n_elec: 12 spin: 0 ecore: 4.535804665028572
+reordering =  [20 21  9 22 19 18 15 14 17 16  5  8  7 13  6 10 11 12  2  3  4  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.162 | E[  8] =    -199.6851020373   -199.6202599727   -199.6147028527   -199.5546934668   -199.5020075004   -199.4841761004   -199.4787306627   -199.4442940015 | DW = 5.30038e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     30.643 | E[  8] =    -199.9141860747   -199.7841465835   -199.7650665868   -199.7067786100   -199.6715464632   -199.6714111499   -199.6450489834   -199.6430187534 | DE = -1.99e-01 | DW = 1.14758e-05
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     40.406 | E[  8] =    -199.9143419473   -199.7844414818   -199.7652693621   -199.7069939482   -199.6717487147   -199.6717064079   -199.6507750679   -199.6460520171 | DE = -3.03e-03 | DW = 1.24058e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     49.638 | E[  8] =    -199.9143809468   -199.7845689994   -199.7651749693   -199.7069656698   -199.6718068241   -199.6717983179   -199.6534247334   -199.6461106553 | DE = -5.86e-05 | DW = 2.08072e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     73.875 | E[  8] =    -199.9145240746   -199.7848623592   -199.7654541548   -199.7072335313   -199.6719942019   -199.6719922363   -199.6538831726   -199.6462928837 | DE = -1.82e-04 | DW = 1.18314e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    114.908 | E[  8] =    -199.9145502947   -199.7848516549   -199.7654849281   -199.7072432057   -199.6720285018   -199.6720163700   -199.6538493979   -199.6463374926 | DE = -4.46e-05 | DW = 3.11733e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    153.754 | E[  8] =    -199.9145726482   -199.7849061458   -199.7654984589   -199.7072741084   -199.6720553046   -199.6720519229   -199.6539305496   -199.6463627498 | DE = -2.53e-05 | DW = 1.66511e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    189.196 | E[  8] =    -199.9145729348   -199.7849080902   -199.7654986073   -199.7072744736   -199.6720563790   -199.6720530161   -199.6539338686   -199.6463636477 | DE = -8.98e-07 | DW = 3.46617e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    294.795 | E[  8] =    -199.9145818034   -199.7849218508   -199.7655152009   -199.7072900429   -199.6720677490   -199.6720671377   -199.6539505073   -199.6463752156 | DE = -1.16e-05 | DW = 9.57859e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    444.421 | E[  8] =    -199.9145854444   -199.7849220789   -199.7655185740   -199.7072928483   -199.6720707175   -199.6720700936   -199.6539492881   -199.6463789962 | DE = -3.78e-06 | DW = 2.33146e-07
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    585.268 | E[  8] =    -199.9145874726   -199.7849276858   -199.7655210627   -199.7072957479   -199.6720726208   -199.6720723885   -199.6539561842   -199.6463806247 | DE = -1.63e-06 | DW = 1.88565e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    723.261 | E[  8] =    -199.9145875077   -199.7849283925   -199.7655210887   -199.7072958219   -199.6720725680   -199.6720723157   -199.6539570872   -199.6463805703 | DE = 5.44e-08 | DW = 2.62348e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    858.484 | E[  8] =    -199.9145876424   -199.7849285060   -199.7655211138   -199.7072958782   -199.6720726175   -199.6720722909   -199.6539571869   -199.6463806327 | DE = -6.24e-08 | DW = 1.92033e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    997.684 | E[  8] =    -199.9145876434   -199.7849285123   -199.7655211138   -199.7072958790   -199.6720726180   -199.6720722905   -199.6539571927   -199.6463806330 | DE = -3.00e-10 | DW = 2.64077e-07
+
+DMRG energy = -199.9145876434456568, Spin square = 0.000000, Phonon number = 0.616404
+DMRG energy = -199.7849285123417644, Spin square = 0.000000, Phonon number = 1.526483
+DMRG energy = -199.7655211138427660, Spin square = 2.000000, Phonon number = 0.288825
+DMRG energy = -199.7072958789531754, Spin square = 0.000000, Phonon number = 0.435790
+DMRG energy = -199.6720726180426198, Spin square = 2.000000, Phonon number = 0.430340
+DMRG energy = -199.6720722905174625, Spin square = 2.000000, Phonon number = 0.430357
+DMRG energy = -199.6539571927489476, Spin square = 0.000000, Phonon number = 2.424138
+DMRG energy = -199.6463806329978183, Spin square = 0.000000, Phonon number = 0.398554
+
+
+===== bond length = 1.5 =====
+converged SCF energy = -199.892380810328
+Nuclear dipole moment: [0.         0.         2.83458919]
+Starting SCF calculation...
+Iter   0: E = -199.8868207046, dE = 5.560e-03, dD = 4.092e-04
+Iter   1: E = -199.8869117877, dE = -9.108e-05, dD = 1.255e-04
+Iter   2: E = -199.8869217450, dE = -9.957e-06, dD = 6.674e-05
+Iter   3: E = -199.8869232586, dE = -1.514e-06, dD = 5.851e-06
+Iter   4: E = -199.8869232620, dE = -3.371e-09, dD = 3.988e-07
+Iter   5: E = -199.8869232620, dE = -1.793e-11, dD = 1.669e-08
+1E ENERGY: -284.4871652605
+2E ENERGY: 80.3614640341
+DIPOLE ENERGY: 0.0110287203
+DIPOLE CORRECTION ENERGY: 0.0238588745
+Q ENERGY: 0.0181904313
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8923808103
+Final CQED_RHF energy: -199.8869232620
+ncas: 23 n_elec: 12 spin: 0 ecore: 4.23341768736
+reordering =  [21 20 22  9 19 18 14 15  5 17 16  8  7 13  6 10 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.015 | E[  8] =    -199.6023656019   -199.5025263352   -199.4788336878   -199.4672155332   -199.4630747793   -199.4435207646   -199.4397165877   -199.3891827146 | DW = 4.59434e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     30.799 | E[  8] =    -199.9261866499   -199.7972660659   -199.7887931622   -199.7273981772   -199.6909072074   -199.6908562886   -199.6660803902   -199.6645381245 | DE = -2.75e-01 | DW = 7.90687e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     40.221 | E[  8] =    -199.9264188474   -199.7976312425   -199.7890692983   -199.7276528445   -199.6913282330   -199.6913169409   -199.6672802428   -199.6672763882 | DE = -2.74e-03 | DW = 1.88542e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     50.320 | E[  8] =    -199.9265050282   -199.7979746699   -199.7891107946   -199.7277579034   -199.6914659663   -199.6914485585   -199.6678983947   -199.6674400596 | DE = -1.64e-04 | DW = 1.89073e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     76.268 | E[  8] =    -199.9266340236   -199.7982561528   -199.7893439424   -199.7279977002   -199.6916261264   -199.6916250669   -199.6683198929   -199.6676021389 | DE = -1.62e-04 | DW = 1.05785e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    118.226 | E[  8] =    -199.9266683921   -199.7982663149   -199.7893646698   -199.7280060849   -199.6916632611   -199.6916487100   -199.6683223331   -199.6676478273 | DE = -4.57e-05 | DW = 2.97193e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    155.285 | E[  8] =    -199.9267216729   -199.7983401525   -199.7893820478   -199.7280376046   -199.6916876533   -199.6916852690   -199.6684179869   -199.6676702672 | DE = -2.24e-05 | DW = 1.46426e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    191.272 | E[  8] =    -199.9267226331   -199.7983402701   -199.7893827669   -199.7280381655   -199.6916897694   -199.6916869376   -199.6684182560   -199.6676721952 | DE = -1.93e-06 | DW = 3.15010e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    301.858 | E[  8] =    -199.9267406679   -199.7983618571   -199.7893971026   -199.7280549145   -199.6917041200   -199.6917036498   -199.6684421741   -199.6676863712 | DE = -1.42e-05 | DW = 8.14359e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    452.586 | E[  8] =    -199.9267445065   -199.7983644485   -199.7894016611   -199.7280591260   -199.6917071653   -199.6917070671   -199.6684441382   -199.6676900517 | DE = -3.68e-06 | DW = 2.04006e-07
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    587.154 | E[  8] =    -199.9267483805   -199.7983695900   -199.7894032452   -199.7280609441   -199.6917086836   -199.6917084766   -199.6684496361   -199.6676913641 | DE = -1.31e-06 | DW = 1.67069e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    723.649 | E[  8] =    -199.9267484722   -199.7983701936   -199.7894033243   -199.7280610698   -199.6917086783   -199.6917084543   -199.6684504283   -199.6676913535 | DE = 1.06e-08 | DW = 2.37913e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    860.656 | E[  8] =    -199.9267485862   -199.7983702903   -199.7894033468   -199.7280611011   -199.6917087654   -199.6917084018   -199.6684505145   -199.6676914355 | DE = -8.20e-08 | DW = 1.70361e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    993.312 | E[  8] =    -199.9267485789   -199.7983703224   -199.7894033412   -199.7280610982   -199.6917087600   -199.6917083920   -199.6684505519   -199.6676914296 | DE = 5.89e-09 | DW = 2.40694e-07
+
+DMRG energy = -199.9267485789295051, Spin square = 0.000000, Phonon number = 0.672929
+DMRG energy = -199.7983703223922873, Spin square = 0.000000, Phonon number = 1.550754
+DMRG energy = -199.7894033412027852, Spin square = 2.000000, Phonon number = 0.332021
+DMRG energy = -199.7280610982089115, Spin square = 0.000000, Phonon number = 0.511884
+DMRG energy = -199.6917087600181731, Spin square = 2.000000, Phonon number = 0.471596
+DMRG energy = -199.6917083920113782, Spin square = 2.000000, Phonon number = 0.471612
+DMRG energy = -199.6684505518547894, Spin square = 0.000000, Phonon number = 2.434264
+DMRG energy = -199.6676914296136545, Spin square = 0.000000, Phonon number = 0.441362
+
+
+===== bond length = 1.6 =====
+converged SCF energy = -199.897744414271
+Nuclear dipole moment: [0.        0.        3.0235618]
+Starting SCF calculation...
+Iter   0: E = -199.8917619040, dE = 5.983e-03, dD = 4.170e-04
+Iter   1: E = -199.8918693865, dE = -1.075e-04, dD = 1.305e-04
+Iter   2: E = -199.8918811702, dE = -1.178e-05, dD = 7.204e-05
+Iter   3: E = -199.8918829764, dE = -1.806e-06, dD = 6.152e-06
+Iter   4: E = -199.8918829802, dE = -3.798e-09, dD = 4.082e-07
+Iter   5: E = -199.8918829803, dE = -1.998e-11, dD = 1.881e-08
+1E ENERGY: -283.9536704191
+2E ENERGY: 80.0872114180
+DIPOLE ENERGY: 0.0121034862
+DIPOLE CORRECTION ENERGY: 0.0259935729
+Q ENERGY: 0.0196370256
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8977444143
+Final CQED_RHF energy: -199.8918829803
+ncas: 23 n_elec: 12 spin: 0 ecore: 3.9688290819
+reordering =  [20 21 22  9 19 18 15 14  5 17 16  7  8 13  6 10 12 11  4  3  2  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.894 | E[  8] =    -199.7196165916   -199.6637141733   -199.6599206487   -199.5916978499   -199.5464403471   -199.5279427104   -199.5239857283   -199.4615974320 | DW = 2.66373e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     29.773 | E[  8] =    -199.9317199508   -199.8065925709   -199.8048473936   -199.7411131807   -199.7042682823   -199.7039829872   -199.6804363257   -199.6797152219 | DE = -2.18e-01 | DW = 9.83549e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     39.092 | E[  8] =    -199.9319234450   -199.8067968538   -199.8051893989   -199.7413222279   -199.7046276248   -199.7046262133   -199.6823733103   -199.6823629173 | DE = -2.65e-03 | DW = 2.02890e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     48.870 | E[  8] =    -199.9320443236   -199.8069907725   -199.8052150153   -199.7414533832   -199.7048292880   -199.7048200922   -199.6825918098   -199.6825840157 | DE = -2.21e-04 | DW = 9.05228e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     73.269 | E[  8] =    -199.9321352925   -199.8071090798   -199.8054246730   -199.7415951572   -199.7049311317   -199.7049298361   -199.6826921093   -199.6826909195 | DE = -1.07e-04 | DW = 1.45812e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    118.677 | E[  8] =    -199.9321725937   -199.8071452593   -199.8054398087   -199.7416219494   -199.7049787635   -199.7049781432   -199.6827428192   -199.6827423257 | DE = -5.14e-05 | DW = 1.30332e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    155.564 | E[  8] =    -199.9322194996   -199.8071556059   -199.8054965171   -199.7416421436   -199.7049909686   -199.7049895862   -199.6827535849   -199.6827521423 | DE = -9.82e-06 | DW = 2.10543e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    197.765 | E[  8] =    -199.9322195516   -199.8071561992   -199.8054964367   -199.7416423015   -199.7049915092   -199.7049903200   -199.6827538938   -199.6827526869 | DE = -5.45e-07 | DW = 1.36804e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    313.360 | E[  8] =    -199.9322366878   -199.8071663883   -199.8055256350   -199.7416581019   -199.7050009503   -199.7050009247   -199.6827643896   -199.6827643667 | DE = -1.17e-05 | DW = 1.41187e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    496.886 | E[  8] =    -199.9322397498   -199.8071702000   -199.8055267316   -199.7416614087   -199.7050039934   -199.7050039762   -199.6827677952   -199.6827677676 | DE = -3.40e-06 | DW = 9.81075e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    636.489 | E[  8] =    -199.9322412226   -199.8071714085   -199.8055298537   -199.7416631115   -199.7050044937   -199.7050044803   -199.6827681894   -199.6827681865 | DE = -4.19e-07 | DW = 2.02337e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    799.017 | E[  8] =    -199.9322412474   -199.8071713866   -199.8055304309   -199.7416631649   -199.7050044725   -199.7050044603   -199.6827681745   -199.6827681708 | DE = 1.57e-08 | DW = 1.09620e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    941.195 | E[  8] =    -199.9322413376   -199.8071713801   -199.8055305073   -199.7416631698   -199.7050045400   -199.7050045247   -199.6827682278   -199.6827682251 | DE = -5.44e-08 | DW = 2.05376e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1106.093 | E[  8] =    -199.9322413376   -199.8071713802   -199.8055305081   -199.7416631700   -199.7050045397   -199.7050045242   -199.6827682275   -199.6827682247 | DE = 4.62e-10 | DW = 1.10036e-07
+
+DMRG energy = -199.9322413376432621, Spin square = 0.000000, Phonon number = 0.728884
+DMRG energy = -199.8071713801948306, Spin square = 2.000000, Phonon number = 0.378997
+DMRG energy = -199.8055305080761173, Spin square = 0.000000, Phonon number = 1.562126
+DMRG energy = -199.7416631699531990, Spin square = 0.000000, Phonon number = 0.606956
+DMRG energy = -199.7050045396527764, Spin square = 2.000000, Phonon number = 0.514336
+DMRG energy = -199.7050045241977898, Spin square = 2.000000, Phonon number = 0.514334
+DMRG energy = -199.6827682275386167, Spin square = 0.000000, Phonon number = 0.486402
+DMRG energy = -199.6827682246665745, Spin square = 0.000000, Phonon number = 0.486405
+
+
+===== bond length = 1.7 =====
+converged SCF energy = -199.898096934909
+Nuclear dipole moment: [0.         0.         3.21253441]
+Starting SCF calculation...
+Iter   0: E = -199.8916196709, dE = 6.477e-03, dD = 4.349e-04
+Iter   1: E = -199.8917471573, dE = -1.275e-04, dD = 1.380e-04
+Iter   2: E = -199.8917611341, dE = -1.398e-05, dD = 7.846e-05
+Iter   3: E = -199.8917632912, dE = -2.157e-06, dD = 6.567e-06
+Iter   4: E = -199.8917632956, dE = -4.392e-09, dD = 4.710e-07
+Iter   5: E = -199.8917632957, dE = -2.620e-11, dD = 2.181e-08
+1E ENERGY: -283.4740198757
+2E ENERGY: 79.8406898530
+DIPOLE ENERGY: 0.0131967927
+DIPOLE CORRECTION ENERGY: 0.0281688728
+Q ENERGY: 0.0211702595
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8980969349
+Final CQED_RHF energy: -199.8917632957
+ncas: 23 n_elec: 12 spin: 0 ecore: 3.7353685476705887
+reordering =  [20 21 22 19  9 18  5 15 14 17 16  8  7  6 13 10 12 11  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     11.510 | E[  8] =    -199.5726507435   -199.5034883255   -199.5017184295   -199.4740117758   -199.4724422616   -199.4636508371   -199.4379301206   -199.4277470011 | DW = 2.73460e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     29.244 | E[  8] =    -199.9327066284   -199.8200852954   -199.8072192728   -199.7490932470   -199.7132986136   -199.7126223124   -199.6929204548   -199.6911142354 | DE = -2.63e-01 | DW = 5.48883e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     38.598 | E[  8] =    -199.9328258721   -199.8202159086   -199.8075622033   -199.7492499632   -199.7134217171   -199.7134183669   -199.6930375337   -199.6930357254 | DE = -1.92e-03 | DW = 2.02463e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     49.175 | E[  8] =    -199.9329693284   -199.8203426491   -199.8082197631   -199.7496001295   -199.7135576900   -199.7135566095   -199.6931801935   -199.6931779510 | DE = -1.42e-04 | DW = 7.95817e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     74.861 | E[  8] =    -199.9330238347   -199.8204240749   -199.8083941971   -199.7497116650   -199.7136320303   -199.7136294644   -199.6932529712   -199.6932505772 | DE = -7.26e-05 | DW = 1.04501e-06
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    120.510 | E[  8] =    -199.9330456979   -199.8204571160   -199.8084156785   -199.7497404533   -199.7136637837   -199.7136614863   -199.6932847611   -199.6932825481 | DE = -3.20e-05 | DW = 1.11779e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    158.193 | E[  8] =    -199.9330832380   -199.8204671590   -199.8084475318   -199.7497521114   -199.7136714824   -199.7136707819   -199.6932913994   -199.6932906404 | DE = -8.09e-06 | DW = 1.65519e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    200.745 | E[  8] =    -199.9330829341   -199.8204665520   -199.8084483690   -199.7497522394   -199.7136742821   -199.7136737791   -199.6932937324   -199.6932932072 | DE = -2.57e-06 | DW = 1.25152e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    316.855 | E[  8] =    -199.9330998061   -199.8204757612   -199.8084788768   -199.7497707584   -199.7136821060   -199.7136820332   -199.6933025574   -199.6933023868 | DE = -9.18e-06 | DW = 1.08466e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    493.121 | E[  8] =    -199.9331036697   -199.8204799827   -199.8084820496   -199.7497748543   -199.7136862043   -199.7136860006   -199.6933069828   -199.6933067458 | DE = -4.36e-06 | DW = 7.52202e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    634.745 | E[  8] =    -199.9331042014   -199.8204802309   -199.8084824316   -199.7497751145   -199.7136863499   -199.7136862765   -199.6933070772   -199.6933069943 | DE = -2.49e-07 | DW = 1.35246e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    798.343 | E[  8] =    -199.9331043553   -199.8204803396   -199.8084828545   -199.7497752910   -199.7136863731   -199.7136863173   -199.6933070973   -199.6933070286 | DE = -3.43e-08 | DW = 8.16797e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    942.941 | E[  8] =    -199.9331043622   -199.8204803406   -199.8084828596   -199.7497752918   -199.7136863722   -199.7136863216   -199.6933070961   -199.6933070299 | DE = -1.25e-09 | DW = 1.37224e-07
+
+DMRG energy = -199.9331043622310915, Spin square = 0.000000, Phonon number = 0.784135
+DMRG energy = -199.8204803406225949, Spin square = 2.000000, Phonon number = 0.430057
+DMRG energy = -199.8084828596336990, Spin square = 0.000000, Phonon number = 1.559699
+DMRG energy = -199.7497752918094136, Spin square = 0.000000, Phonon number = 0.721837
+DMRG energy = -199.7136863722214457, Spin square = 2.000000, Phonon number = 0.558958
+DMRG energy = -199.7136863216121299, Spin square = 2.000000, Phonon number = 0.558958
+DMRG energy = -199.6933070961383692, Spin square = 0.000001, Phonon number = 0.533998
+DMRG energy = -199.6933070298597954, Spin square = 0.000000, Phonon number = 0.533998
+
+
+===== bond length = 1.8 =====
+converged SCF energy = -199.894892711245
+Nuclear dipole moment: [0.         0.         3.40150702]
+Starting SCF calculation...
+Iter   0: E = -199.8878476554, dE = 7.045e-03, dD = 4.614e-04
+Iter   1: E = -199.8879990197, dE = -1.514e-04, dD = 1.476e-04
+Iter   2: E = -199.8880155601, dE = -1.654e-05, dD = 8.578e-05
+Iter   3: E = -199.8880181239, dE = -2.564e-06, dD = 7.090e-06
+Iter   4: E = -199.8880181290, dE = -5.145e-09, dD = 5.929e-07
+Iter   5: E = -199.8880181291, dE = -3.877e-11, dD = 2.561e-08
+1E ENERGY: -283.0398989966
+2E ENERGY: 79.6173186400
+DIPOLE ENERGY: 0.0143081460
+DIPOLE CORRECTION ENERGY: 0.0303826768
+Q ENERGY: 0.0227886856
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8948927112
+Final CQED_RHF energy: -199.8880181291
+ncas: 23 n_elec: 12 spin: 0 ecore: 3.5278480728
+reordering =  [20 21 22 19  9  5 18 16 17 14 15  7  8  6 13 10 12 11  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     11.968 | E[  8] =    -199.7460212415   -199.6853269264   -199.6834761066   -199.6145190585   -199.5499921866   -199.5479610432   -199.5275534946   -199.4824366515 | DW = 2.26767e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     28.348 | E[  8] =    -199.9302213866   -199.8298606847   -199.8077692412   -199.7529412980   -199.7183347713   -199.7182077468   -199.7007452122   -199.6996322693 | DE = -2.17e-01 | DW = 4.40286e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     38.138 | E[  8] =    -199.9304363277   -199.8301501477   -199.8082767094   -199.7532109704   -199.7186199090   -199.7185756267   -199.7011624132   -199.7001124124 | DE = -4.80e-04 | DW = 1.18761e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     47.879 | E[  8] =    -199.9306534694   -199.8303618907   -199.8084875190   -199.7534693983   -199.7188565064   -199.7188037864   -199.7013849622   -199.7003660752 | DE = -2.54e-04 | DW = 2.00619e-05
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     72.948 | E[  8] =    -199.9307038035   -199.8304381154   -199.8085779772   -199.7535467806   -199.7189387224   -199.7189377352   -199.7015045099   -199.7004469084 | DE = -8.08e-05 | DW = 7.85930e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    113.718 | E[  8] =    -199.9307219602   -199.8304563670   -199.8085953453   -199.7535701699   -199.7189644173   -199.7189602802   -199.7015301460   -199.7004726480 | DE = -2.57e-05 | DW = 2.16771e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    149.405 | E[  8] =    -199.9307681437   -199.8304664908   -199.8086305107   -199.7535801820   -199.7189747344   -199.7189696098   -199.7015395992   -199.7004814623 | DE = -8.81e-06 | DW = 1.18727e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    187.898 | E[  8] =    -199.9307699013   -199.8304693167   -199.8086355291   -199.7535863753   -199.7189760787   -199.7189720698   -199.7015459179   -199.7004831601 | DE = -1.70e-06 | DW = 2.30367e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    293.298 | E[  8] =    -199.9307897059   -199.8304798317   -199.8086592597   -199.7536023061   -199.7189883495   -199.7189878643   -199.7015653844   -199.7004951305 | DE = -1.20e-05 | DW = 5.57517e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    455.959 | E[  8] =    -199.9307944175   -199.8304843241   -199.8086634112   -199.7536068344   -199.7189925350   -199.7189920676   -199.7015692456   -199.7005001302 | DE = -5.00e-06 | DW = 1.25790e-07
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    587.758 | E[  8] =    -199.9307963246   -199.8304847937   -199.8086657699   -199.7536079337   -199.7189926544   -199.7189923342   -199.7015708575   -199.7005002650 | DE = -1.35e-07 | DW = 1.02511e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    728.688 | E[  8] =    -199.9307964781   -199.8304849199   -199.8086661455   -199.7536081805   -199.7189926773   -199.7189923884   -199.7015712501   -199.7005002879 | DE = -2.28e-08 | DW = 1.35542e-07
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    858.073 | E[  8] =    -199.9307965109   -199.8304849242   -199.8086661706   -199.7536081867   -199.7189926774   -199.7189923848   -199.7015712545   -199.7005002858 | DE = 2.04e-09 | DW = 1.05085e-07
+
+DMRG energy = -199.9307965108992562, Spin square = 0.000000, Phonon number = 0.838327
+DMRG energy = -199.8304849242267665, Spin square = 2.000000, Phonon number = 0.485342
+DMRG energy = -199.8086661705989400, Spin square = 0.000000, Phonon number = 1.546487
+DMRG energy = -199.7536081866614950, Spin square = 0.000000, Phonon number = 0.853085
+DMRG energy = -199.7189926773779973, Spin square = 2.000000, Phonon number = 0.605818
+DMRG energy = -199.7189923848206377, Spin square = 2.000000, Phonon number = 0.605818
+DMRG energy = -199.7015712544713608, Spin square = 2.000000, Phonon number = 1.434523
+DMRG energy = -199.7005002858185776, Spin square = 0.000001, Phonon number = 0.584412
+
+
+===== bond length = 1.9 =====
+converged SCF energy = -199.889187453129
+Nuclear dipole moment: [0.         0.         3.59047964]
+Starting SCF calculation...
+Iter   0: E = -199.8815006930, dE = 7.687e-03, dD = 4.948e-04
+Iter   1: E = -199.8816799943, dE = -1.793e-04, dD = 1.588e-04
+Iter   2: E = -199.8816994603, dE = -1.947e-05, dD = 9.376e-05
+Iter   3: E = -199.8817024806, dE = -3.020e-06, dD = 7.721e-06
+Iter   4: E = -199.8817024867, dE = -6.049e-09, dD = 7.643e-07
+Iter   5: E = -199.8817024868, dE = -5.954e-11, dD = 3.026e-08
+1E ENERGY: -282.6449480915
+2E ENERGY: 79.4137783619
+DIPOLE ENERGY: 0.0154339690
+DIPOLE CORRECTION ENERGY: 0.0326266716
+Q ENERGY: 0.0244880870
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8891874531
+Final CQED_RHF energy: -199.8817024868
+ncas: 23 n_elec: 12 spin: 0 ecore: 3.3421718584421054
+reordering =  [20 21 22 19  9  5 18 17 16 14 15  6  7  8 13 10 11 12  4  3  2  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     12.992 | E[  8] =    -199.5240273004   -199.4910974556   -199.4891105916   -199.4827054877   -199.4822462364   -199.4492436047   -199.4062242385   -199.4035470341 | DW = 2.41542e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     32.340 | E[  8] =    -199.9261102424   -199.8378215920   -199.8057678195   -199.7533545038   -199.7215985603   -199.7214948461   -199.7079787717   -199.7048981431 | DE = -3.01e-01 | DW = 3.70061e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     42.390 | E[  8] =    -199.9261925535   -199.8378937941   -199.8058588193   -199.7534366719   -199.7216819128   -199.7216154461   -199.7087538998   -199.7050457373 | DE = -1.48e-04 | DW = 1.09114e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     51.349 | E[  8] =    -199.9262736888   -199.8379157192   -199.8068927995   -199.7540061755   -199.7217250296   -199.7217067481   -199.7096402905   -199.7050962798 | DE = -5.05e-05 | DW = 6.79734e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     75.675 | E[  8] =    -199.9263140436   -199.8379790535   -199.8069634284   -199.7540831280   -199.7217948953   -199.7217943874   -199.7097378978   -199.7051751593 | DE = -7.89e-05 | DW = 6.72553e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    117.732 | E[  8] =    -199.9263273717   -199.8379922494   -199.8069735165   -199.7540948727   -199.7218188816   -199.7218104069   -199.7097525181   -199.7051994159 | DE = -2.43e-05 | DW = 1.56613e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    153.409 | E[  8] =    -199.9263695355   -199.8380057926   -199.8070113499   -199.7541199088   -199.7218264925   -199.7218226814   -199.7097710646   -199.7052066716 | DE = -7.26e-06 | DW = 9.49114e-07
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    190.395 | E[  8] =    -199.9263694615   -199.8380059571   -199.8070115815   -199.7541200222   -199.7218265001   -199.7218219001   -199.7097718266   -199.7052066837 | DE = -1.21e-08 | DW = 1.81222e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    295.735 | E[  8] =    -199.9263893060   -199.8380153669   -199.8070336482   -199.7541342870   -199.7218378276   -199.7218370173   -199.7097924536   -199.7052168337 | DE = -1.02e-05 | DW = 5.31812e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    462.303 | E[  8] =    -199.9263940234   -199.8380198615   -199.8070377451   -199.7541386507   -199.7218417361   -199.7218413056   -199.7097962310   -199.7052218620 | DE = -5.03e-06 | DW = 8.08741e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    596.040 | E[  8] =    -199.9263989001   -199.8380208327   -199.8070424668   -199.7541408685   -199.7218420222   -199.7218417687   -199.7097987767   -199.7052220554 | DE = -1.93e-07 | DW = 9.21234e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    735.425 | E[  8] =    -199.9263991515   -199.8380210467   -199.8070428333   -199.7541412383   -199.7218420750   -199.7218420149   -199.7097991781   -199.7052221134 | DE = -5.80e-08 | DW = 9.87838e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    865.860 | E[  8] =    -199.9263992032   -199.8380210847   -199.8070428747   -199.7541412698   -199.7218420730   -199.7218420071   -199.7097992093   -199.7052221204 | DE = -7.00e-09 | DW = 9.48467e-08
+
+DMRG energy = -199.9263992032334443, Spin square = 0.000000, Phonon number = 0.891033
+DMRG energy = -199.8380210847216745, Spin square = 2.000000, Phonon number = 0.544813
+DMRG energy = -199.8070428746652851, Spin square = 0.000000, Phonon number = 1.530092
+DMRG energy = -199.7541412698221279, Spin square = 0.000000, Phonon number = 0.992546
+DMRG energy = -199.7218420730142441, Spin square = 2.000000, Phonon number = 0.655200
+DMRG energy = -199.7218420071047262, Spin square = 2.000000, Phonon number = 0.655200
+DMRG energy = -199.7097992092868708, Spin square = 2.000000, Phonon number = 1.485121
+DMRG energy = -199.7052221203611850, Spin square = 0.000001, Phonon number = 0.637761
+
+
+===== bond length = 2.0 =====
+converged SCF energy = -199.881763198348
+Nuclear dipole moment: [0.         0.         3.77945225]
+Starting SCF calculation...
+Iter   0: E = -199.8733601400, dE = 8.403e-03, dD = 5.341e-04
+Iter   1: E = -199.8735715078, dE = -2.114e-04, dD = 1.714e-04
+Iter   2: E = -199.8735942423, dE = -2.273e-05, dD = 1.022e-04
+Iter   3: E = -199.8735977617, dE = -3.519e-06, dD = 8.462e-06
+Iter   4: E = -199.8735977688, dE = -7.110e-09, dD = 9.763e-07
+Iter   5: E = -199.8735977689, dE = -8.842e-11, dD = 3.631e-08
+1E ENERGY: -282.2844615168
+2E ENERGY: 79.2278580570
+DIPOLE ENERGY: 0.0165686143
+DIPOLE CORRECTION ENERGY: 0.0348887843
+Q ENERGY: 0.0262625955
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8817631983
+Final CQED_RHF energy: -199.8735977689
+ncas: 23 n_elec: 12 spin: 0 ecore: 3.1750632655200004
+reordering =  [21 20 22 19  9  5 18 16 17 14 15  6  8  7 13 10 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     12.456 | E[  8] =    -199.6515194201   -199.5270949702   -199.5174317994   -199.5094307889   -199.4869010764   -199.4867281972   -199.4857930268   -199.4461826854 | DW = 2.01640e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     32.481 | E[  8] =    -199.9204821058   -199.8435102085   -199.8035012780   -199.7517307931   -199.7226084005   -199.7225419923   -199.7150011007   -199.7078023820 | DE = -2.62e-01 | DW = 3.82053e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     41.854 | E[  8] =    -199.9205665423   -199.8435997278   -199.8036049062   -199.7518404106   -199.7227415136   -199.7226654723   -199.7154340621   -199.7079416759 | DE = -1.39e-04 | DW = 1.40856e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     50.840 | E[  8] =    -199.9206053816   -199.8436143940   -199.8040775237   -199.7521033193   -199.7228214160   -199.7227948971   -199.7160491704   -199.7080224975 | DE = -8.08e-05 | DW = 7.22839e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     75.523 | E[  8] =    -199.9206409331   -199.8436624128   -199.8041425584   -199.7521763532   -199.7228833988   -199.7228812204   -199.7161410909   -199.7080834140 | DE = -6.09e-05 | DW = 7.54570e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    119.863 | E[  8] =    -199.9206553127   -199.8436771829   -199.8041559950   -199.7521936983   -199.7229065756   -199.7229056773   -199.7161586985   -199.7081087452 | DE = -2.53e-05 | DW = 1.45376e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    158.369 | E[  8] =    -199.9206964713   -199.8436947168   -199.8041870214   -199.7522114840   -199.7229152923   -199.7229105444   -199.7161725180   -199.7081167389 | DE = -7.99e-06 | DW = 1.07057e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    197.204 | E[  8] =    -199.9206966440   -199.8436949160   -199.8041893788   -199.7522126457   -199.7229175295   -199.7229126657   -199.7161745681   -199.7081188323 | DE = -2.09e-06 | DW = 1.80286e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    305.989 | E[  8] =    -199.9207204146   -199.8437056653   -199.8042158964   -199.7522357973   -199.7229266981   -199.7229263618   -199.7161998700   -199.7081283287 | DE = -9.50e-06 | DW = 7.08147e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    468.249 | E[  8] =    -199.9207236006   -199.8437086517   -199.8042199256   -199.7522394121   -199.7229298060   -199.7229290343   -199.7162039076   -199.7081316952 | DE = -3.37e-06 | DW = 8.36460e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    601.688 | E[  8] =    -199.9207310097   -199.8437103957   -199.8042253451   -199.7522426548   -199.7229301333   -199.7229299902   -199.7162063018   -199.7081318289 | DE = -1.34e-07 | DW = 9.48471e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    748.524 | E[  8] =    -199.9207311593   -199.8437105242   -199.8042257241   -199.7522429428   -199.7229302694   -199.7229299865   -199.7162067379   -199.7081319674 | DE = -1.39e-07 | DW = 9.87294e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    880.915 | E[  8] =    -199.9207311880   -199.8437105488   -199.8042257457   -199.7522429537   -199.7229302721   -199.7229299698   -199.7162067627   -199.7081319705 | DE = -3.01e-09 | DW = 9.80600e-08
+
+DMRG energy = -199.9207311879999622, Spin square = 0.000000, Phonon number = 0.941903
+DMRG energy = -199.8437105488190184, Spin square = 2.000000, Phonon number = 0.608288
+DMRG energy = -199.8042257457416611, Spin square = 0.000000, Phonon number = 1.520543
+DMRG energy = -199.7522429536836341, Spin square = 0.000000, Phonon number = 1.129472
+DMRG energy = -199.7229302720533894, Spin square = 2.000000, Phonon number = 0.707305
+DMRG energy = -199.7229299698048521, Spin square = 2.000000, Phonon number = 0.707306
+DMRG energy = -199.7162067626960322, Spin square = 2.000000, Phonon number = 1.538174
+DMRG energy = -199.7081319704556392, Spin square = 0.000000, Phonon number = 0.694073
+
+
+===== bond length = 2.1 =====
+converged SCF energy = -199.87320629582
+Nuclear dipole moment: [0.         0.         3.96842486]
+Starting SCF calculation...
+Iter   0: E = -199.8640121542, dE = 9.194e-03, dD = 5.782e-04
+Iter   1: E = -199.8642596446, dE = -2.475e-04, dD = 1.848e-04
+Iter   2: E = -199.8642859645, dE = -2.632e-05, dD = 1.110e-04
+Iter   3: E = -199.8642900167, dE = -4.052e-06, dD = 9.312e-06
+Iter   4: E = -199.8642900251, dE = -8.352e-09, dD = 1.223e-06
+Iter   5: E = -199.8642900252, dE = -1.278e-10, dD = 4.523e-08
+1E ENERGY: -281.9548883777
+2E ENERGY: 79.0580729487
+DIPOLE ENERGY: 0.0177052825
+DIPOLE CORRECTION ENERGY: 0.0371550923
+Q ENERGY: 0.0281054370
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8732062958
+Final CQED_RHF energy: -199.8642900252
+ncas: 23 n_elec: 12 spin: 0 ecore: 3.0238697766857143
+reordering =  [20 21 22 19  5  9 18 17 16 15 14  6  7  8 13 10 11 12  4  3  2  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.899 | E[  8] =    -199.8067701483   -199.7019086399   -199.6988231493   -199.6731950444   -199.5663749270   -199.5630617504   -199.5398377003   -199.5362475345 | DW = 3.34632e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     32.018 | E[  8] =    -199.9140147879   -199.8476411044   -199.7999427850   -199.7481255084   -199.7223736246   -199.7222342382   -199.7203959657   -199.7092728907 | DE = -1.73e-01 | DW = 4.20879e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     41.546 | E[  8] =    -199.9141539554   -199.8477738585   -199.8002695822   -199.7483758485   -199.7225108902   -199.7224790068   -199.7208913549   -199.7094516718 | DE = -1.79e-04 | DW = 1.07212e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     51.223 | E[  8] =    -199.9143059948   -199.8479178772   -199.8004366117   -199.7485472104   -199.7226816463   -199.7226659301   -199.7210548741   -199.7096160052 | DE = -1.64e-04 | DW = 7.42600e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     77.005 | E[  8] =    -199.9143566886   -199.8479763731   -199.8005213765   -199.7486341878   -199.7227447377   -199.7227416541   -199.7211726171   -199.7096850414 | DE = -6.90e-05 | DW = 7.64037e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    121.223 | E[  8] =    -199.9143763858   -199.8479964297   -199.8005440103   -199.7486590204   -199.7227709822   -199.7227693720   -199.7211984342   -199.7097139808 | DE = -2.89e-05 | DW = 1.58990e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    157.700 | E[  8] =    -199.9143953706   -199.8480064899   -199.8005571499   -199.7486660845   -199.7227748253   -199.7227714546   -199.7212048581   -199.7097188071 | DE = -4.83e-06 | DW = 1.05766e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    196.706 | E[  8] =    -199.9143953169   -199.8480062898   -199.8005569616   -199.7486659305   -199.7227767071   -199.7227720636   -199.7212050334   -199.7097207895 | DE = -1.98e-06 | DW = 1.78440e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    305.342 | E[  8] =    -199.9144080526   -199.8480158436   -199.8005749576   -199.7486855081   -199.7227864648   -199.7227863024   -199.7212264618   -199.7097311148 | DE = -1.03e-05 | DW = 6.03437e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    466.527 | E[  8] =    -199.9144117088   -199.8480194135   -199.8005794523   -199.7486895855   -199.7227902551   -199.7227894071   -199.7212311347   -199.7097351127 | DE = -4.00e-06 | DW = 8.11561e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    598.135 | E[  8] =    -199.9144142159   -199.8480206378   -199.8005813733   -199.7486911206   -199.7227904116   -199.7227901846   -199.7212326216   -199.7097352066 | DE = -9.39e-08 | DW = 9.55834e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    739.186 | E[  8] =    -199.9144144209   -199.8480208444   -199.8005817072   -199.7486914361   -199.7227905380   -199.7227902458   -199.7212329970   -199.7097353403 | DE = -1.34e-07 | DW = 9.60789e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    869.139 | E[  8] =    -199.9144144512   -199.8480208602   -199.8005817298   -199.7486914497   -199.7227905358   -199.7227902270   -199.7212330106   -199.7097353366 | DE = 3.70e-09 | DW = 9.86518e-08
+
+DMRG energy = -199.9144144511885770, Spin square = 0.000000, Phonon number = 0.990809
+DMRG energy = -199.8480208601717436, Spin square = 2.000000, Phonon number = 0.675421
+DMRG energy = -199.8005817298177078, Spin square = 0.000000, Phonon number = 1.526007
+DMRG energy = -199.7486914496818997, Spin square = 0.000000, Phonon number = 1.254931
+DMRG energy = -199.7227905357717930, Spin square = 2.000000, Phonon number = 0.762247
+DMRG energy = -199.7227902269847277, Spin square = 2.000000, Phonon number = 0.762248
+DMRG energy = -199.7212330106421518, Spin square = 2.000000, Phonon number = 1.593472
+DMRG energy = -199.7097353365747381, Spin square = 0.000001, Phonon number = 0.753278
+
+
+===== bond length = 2.2 =====
+converged SCF energy = -199.863958622001
+Nuclear dipole moment: [0.         0.         4.15739747]
+Starting SCF calculation...
+Iter   0: E = -199.8538990352, dE = 1.006e-02, dD = 6.261e-04
+Iter   1: E = -199.8541864692, dE = -2.874e-04, dD = 1.990e-04
+Iter   2: E = -199.8542166636, dE = -3.019e-05, dD = 1.199e-04
+Iter   3: E = -199.8542212742, dE = -4.611e-06, dD = 1.027e-05
+Iter   4: E = -199.8542212840, dE = -9.821e-09, dD = 1.499e-06
+Iter   5: E = -199.8542212842, dE = -1.775e-10, dD = 5.935e-08
+1E ENERGY: -281.6534144299
+2E ENERGY: 78.9033369603
+DIPOLE ENERGY: 0.0188366699
+DIPOLE CORRECTION ENERGY: 0.0394109902
+Q ENERGY: 0.0300093553
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8639586220
+Final CQED_RHF energy: -199.8542212842
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.886421150472727
+reordering =  [21 20 19 22  5  9 18 17 16 15 14  6  8  7 13 10 12 11  4  3  2  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     14.112 | E[  8] =    -199.7540143709   -199.6988401043   -199.6958740473   -199.6227337001   -199.5637296387   -199.5604986491   -199.5378830308   -199.4913334340 | DW = 3.22008e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     32.401 | E[  8] =    -199.9074389246   -199.8508251878   -199.7957337153   -199.7435510882   -199.7245495933   -199.7213715230   -199.7212614354   -199.7099006709 | DE = -2.19e-01 | DW = 4.00894e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     41.798 | E[  8] =    -199.9076010792   -199.8510294097   -199.7959806886   -199.7438031914   -199.7248490846   -199.7214891216   -199.7214661750   -199.7100683619 | DE = -1.68e-04 | DW = 1.34152e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     51.702 | E[  8] =    -199.9077970749   -199.8512045134   -199.7961940462   -199.7439976524   -199.7250477265   -199.7217301885   -199.7217067174   -199.7103105039 | DE = -2.42e-04 | DW = 7.12708e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     76.747 | E[  8] =    -199.9078358780   -199.8512542330   -199.7962632176   -199.7440810761   -199.7251366661   -199.7217863526   -199.7217830267   -199.7103706545 | DE = -6.02e-05 | DW = 7.25478e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    118.161 | E[  8] =    -199.9078569341   -199.8512820613   -199.7962876620   -199.7441051759   -199.7251608814   -199.7218134823   -199.7218088443   -199.7104020549 | DE = -3.14e-05 | DW = 1.55041e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    154.145 | E[  8] =    -199.9078876784   -199.8512899709   -199.7963103083   -199.7441212780   -199.7251724174   -199.7218201972   -199.7218153310   -199.7104084926 | DE = -6.44e-06 | DW = 1.01405e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    193.858 | E[  8] =    -199.9078876598   -199.8512900101   -199.7963109022   -199.7441217778   -199.7251728308   -199.7218211974   -199.7218167319   -199.7104095232 | DE = -1.03e-06 | DW = 1.76697e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    302.485 | E[  8] =    -199.9079058287   -199.8512981059   -199.7963313927   -199.7441429968   -199.7251940600   -199.7218290030   -199.7218288372   -199.7104177502 | DE = -8.23e-06 | DW = 6.40321e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    464.338 | E[  8] =    -199.9079093772   -199.8513016405   -199.7963356765   -199.7441469645   -199.7251984886   -199.7218327231   -199.7218319156   -199.7104216039 | DE = -3.85e-06 | DW = 7.72402e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    594.813 | E[  8] =    -199.9079155058   -199.8513030569   -199.7963398564   -199.7441500902   -199.7252003932   -199.7218328875   -199.7218326895   -199.7104217008 | DE = -9.69e-08 | DW = 9.68866e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    734.469 | E[  8] =    -199.9079157023   -199.8513032224   -199.7963403046   -199.7441504700   -199.7252009517   -199.7218330090   -199.7218327220   -199.7104218272 | DE = -1.26e-07 | DW = 9.23407e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    859.743 | E[  8] =    -199.9079157346   -199.8513032368   -199.7963403326   -199.7441504884   -199.7252009636   -199.7218330061   -199.7218327046   -199.7104218229 | DE = 4.35e-09 | DW = 9.81176e-08
+
+DMRG energy = -199.9079157346271813, Spin square = 0.000000, Phonon number = 1.037947
+DMRG energy = -199.8513032367712015, Spin square = 2.000000, Phonon number = 0.745724
+DMRG energy = -199.7963403326106118, Spin square = 0.000000, Phonon number = 1.550168
+DMRG energy = -199.7441504883649941, Spin square = 0.000000, Phonon number = 1.364497
+DMRG energy = -199.7252009636067953, Spin square = 2.000000, Phonon number = 1.650850
+DMRG energy = -199.7218330060732967, Spin square = 2.000000, Phonon number = 0.820048
+DMRG energy = -199.7218327046046795, Spin square = 2.000000, Phonon number = 0.820048
+DMRG energy = -199.7104218228586205, Spin square = 0.000001, Phonon number = 0.815206
+
+
+===== bond length = 2.3 =====
+converged SCF energy = -199.854352908314
+Nuclear dipole moment: [0.         0.         4.34637009]
+Starting SCF calculation...
+Iter   0: E = -199.8433545401, dE = 1.100e-02, dD = 6.770e-04
+Iter   1: E = -199.8436853434, dE = -3.308e-04, dD = 2.137e-04
+Iter   2: E = -199.8437196766, dE = -3.433e-05, dD = 1.289e-04
+Iter   3: E = -199.8437248642, dE = -5.188e-06, dD = 1.135e-05
+Iter   4: E = -199.8437248758, dE = -1.158e-08, dD = 1.793e-06
+Iter   5: E = -199.8437248760, dE = -2.376e-10, dD = 8.105e-08
+1E ENERGY: -281.3776871864
+2E ENERGY: 78.7627573344
+DIPOLE ENERGY: 0.0199553556
+DIPOLE CORRECTION ENERGY: 0.0416417835
+Q ENERGY: 0.0319668251
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8543529083
+Final CQED_RHF energy: -199.8437248760
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.7609245787130443
+reordering =  [21 20 19 22  5  9 18 16 17 14 15  6  8  7 13 10 12 11  4  3  2  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.083 | E[  8] =    -199.7444952977   -199.7019599614   -199.6987226254   -199.6141800806   -199.5664088106   -199.5633220246   -199.5227407436   -199.4854525290 | DW = 2.45123e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     32.267 | E[  8] =    -199.9011997706   -199.8534637374   -199.7910261317   -199.7384421188   -199.7275566981   -199.7199844457   -199.7198693149   -199.7100957454 | DE = -2.25e-01 | DW = 3.87001e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     41.747 | E[  8] =    -199.9013167688   -199.8535868797   -199.7913585532   -199.7388472985   -199.7280141841   -199.7200861241   -199.7200510056   -199.7102103586 | DE = -1.15e-04 | DW = 1.50288e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     51.521 | E[  8] =    -199.9014829662   -199.8537323625   -199.7915415604   -199.7389993494   -199.7282020474   -199.7202738763   -199.7202487858   -199.7103896268 | DE = -1.79e-04 | DW = 6.81341e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     76.943 | E[  8] =    -199.9015157591   -199.8537709241   -199.7916013240   -199.7390756453   -199.7282776997   -199.7203238942   -199.7203151365   -199.7104413813 | DE = -5.18e-05 | DW = 7.45003e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    120.981 | E[  8] =    -199.9015366473   -199.8537918992   -199.7916311776   -199.7391051419   -199.7283100231   -199.7203527505   -199.7203506060   -199.7104714285 | DE = -3.00e-05 | DW = 1.40210e-06
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    156.681 | E[  8] =    -199.9015582755   -199.8538068302   -199.7916483844   -199.7391184619   -199.7283209562   -199.7203581259   -199.7203521657   -199.7104763598 | DE = -4.93e-06 | DW = 1.03543e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    196.311 | E[  8] =    -199.9015583794   -199.8538069659   -199.7916484638   -199.7391184666   -199.7283210985   -199.7203590592   -199.7203539335   -199.7104773542 | DE = -9.94e-07 | DW = 1.62802e-06
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    301.554 | E[  8] =    -199.9015697826   -199.8538159073   -199.7916646303   -199.7391372628   -199.7283420700   -199.7203680516   -199.7203676721   -199.7104867198 | DE = -9.37e-06 | DW = 6.94456e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    470.427 | E[  8] =    -199.9015725857   -199.8538186259   -199.7916683617   -199.7391406737   -199.7283459424   -199.7203710923   -199.7203702733   -199.7104899318 | DE = -3.21e-06 | DW = 7.37330e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    604.074 | E[  8] =    -199.9015748106   -199.8538197050   -199.7916701084   -199.7391422015   -199.7283472941   -199.7203712037   -199.7203709863   -199.7104900111 | DE = -7.92e-08 | DW = 9.58460e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    747.939 | E[  8] =    -199.9015750438   -199.8538199251   -199.7916705478   -199.7391426074   -199.7283478096   -199.7203713374   -199.7203710323   -199.7104901471 | DE = -1.36e-07 | DW = 8.81388e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    883.535 | E[  8] =    -199.9015750901   -199.8538199525   -199.7916705782   -199.7391426257   -199.7283478323   -199.7203713279   -199.7203710261   -199.7104901320 | DE = 1.51e-08 | DW = 9.82776e-08
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1025.750 | E[  8] =    -199.9015750906   -199.8538199532   -199.7916705790   -199.7391426263   -199.7283478317   -199.7203713303   -199.7203710271   -199.7104901346 | DE = -2.63e-09 | DW = 8.79728e-08
+
+DMRG energy = -199.9015750905739708, Spin square = 0.000000, Phonon number = 1.083842
+DMRG energy = -199.8538199531512021, Spin square = 2.000000, Phonon number = 0.818597
+DMRG energy = -199.7916705789692742, Spin square = 0.000000, Phonon number = 1.592473
+DMRG energy = -199.7391426263170899, Spin square = 0.000000, Phonon number = 1.457995
+DMRG energy = -199.7283478316836636, Spin square = 2.000000, Phonon number = 1.710148
+DMRG energy = -199.7203713303252925, Spin square = 2.000000, Phonon number = 0.880624
+DMRG energy = -199.7203710271297155, Spin square = 2.000000, Phonon number = 0.880624
+DMRG energy = -199.7104901346209829, Spin square = 0.000000, Phonon number = 0.879597
+
+
+===== bond length = 2.4 =====
+converged SCF energy = -199.844638281384
+Nuclear dipole moment: [0.        0.        4.5353427]
+Starting SCF calculation...
+Iter   0: E = -199.8326293596, dE = 1.201e-02, dD = 7.299e-04
+Iter   1: E = -199.8330064222, dE = -3.771e-04, dD = 2.286e-04
+Iter   2: E = -199.8330451420, dE = -3.872e-05, dD = 1.378e-04
+Iter   3: E = -199.8330509203, dE = -5.778e-06, dD = 1.255e-05
+Iter   4: E = -199.8330509340, dE = -1.371e-08, dD = 2.093e-06
+Iter   5: E = -199.8330509343, dE = -3.079e-10, dD = 1.117e-07
+Iter   6: E = -199.8330509343, dE = -1.393e-12, dD = 4.305e-09
+1E ENERGY: -281.1256558470
+2E ENERGY: 78.6355276818
+DIPOLE ENERGY: 0.0210540544
+DIPOLE CORRECTION ENERGY: 0.0438330545
+Q ENERGY: 0.0339701764
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8446382814
+Final CQED_RHF energy: -199.8330509343
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.6458860546
+reordering =  [21 20 19 22  5  9 18 17 16  6 15 14  8  7 10 13 12 11  4  3  2  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.580 | E[  8] =    -199.7051387969   -199.6389568091   -199.6144784284   -199.5751350303   -199.5064716815   -199.4903537984   -199.4842893700   -199.4727883360 | DW = 5.15147e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     32.569 | E[  8] =    -199.8952670061   -199.8554119113   -199.7860100207   -199.7332210854   -199.7301625287   -199.7183184567   -199.7182906892   -199.7098119835 | DE = -2.37e-01 | DW = 1.79679e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     41.834 | E[  8] =    -199.8953927243   -199.8555434739   -199.7863876850   -199.7337267311   -199.7305264107   -199.7183906311   -199.7183661519   -199.7099013206 | DE = -8.93e-05 | DW = 1.46197e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     52.309 | E[  8] =    -199.8954919434   -199.8556452889   -199.7865557318   -199.7338671875   -199.7306741281   -199.7185491449   -199.7185173135   -199.7100624733 | DE = -1.61e-04 | DW = 4.71838e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     78.701 | E[  8] =    -199.8955493382   -199.8557081598   -199.7866324409   -199.7339595186   -199.7307619299   -199.7185941206   -199.7185811386   -199.7101167295 | DE = -5.43e-05 | DW = 6.18455e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    124.716 | E[  8] =    -199.8955845988   -199.8557477764   -199.7866797692   -199.7340024730   -199.7308147391   -199.7186231098   -199.7186128865   -199.7101456908 | DE = -2.90e-05 | DW = 6.29003e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    161.632 | E[  8] =    -199.8956137436   -199.8557541258   -199.7867032742   -199.7340202681   -199.7308270055   -199.7186295390   -199.7186265224   -199.7101531635 | DE = -7.47e-06 | DW = 9.76424e-07
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    201.778 | E[  8] =    -199.8956137065   -199.8557540206   -199.7867048471   -199.7340213639   -199.7308286987   -199.7186300360   -199.7186271411   -199.7101536967 | DE = -5.33e-07 | DW = 7.67005e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    315.435 | E[  8] =    -199.8956229012   -199.8557607556   -199.7867179901   -199.7340376827   -199.7308442357   -199.7186386334   -199.7186376754   -199.7101626947 | DE = -9.00e-06 | DW = 7.45765e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    478.512 | E[  8] =    -199.8956255723   -199.8557631074   -199.7867214619   -199.7340406923   -199.7308478513   -199.7186413266   -199.7186412142   -199.7101654592 | DE = -2.76e-06 | DW = 4.84693e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    611.987 | E[  8] =    -199.8956261793   -199.8557637895   -199.7867223044   -199.7340415381   -199.7308486049   -199.7186413967   -199.7186412869   -199.7101655275 | DE = -6.83e-08 | DW = 8.56936e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    764.157 | E[  8] =    -199.8956270335   -199.8557648879   -199.7867233329   -199.7340424237   -199.7308495688   -199.7186420314   -199.7186418900   -199.7101661882 | DE = -6.61e-07 | DW = 6.46877e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    896.111 | E[  8] =    -199.8956270375   -199.8557648885   -199.7867233354   -199.7340424262   -199.7308495692   -199.7186420315   -199.7186418899   -199.7101661881 | DE = 1.03e-10 | DW = 8.87232e-08
+
+DMRG energy = -199.8956270375012991, Spin square = 0.000000, Phonon number = 1.129274
+DMRG energy = -199.8557648885458207, Spin square = 2.000000, Phonon number = 0.893372
+DMRG energy = -199.7867233353693166, Spin square = 0.000000, Phonon number = 1.650033
+DMRG energy = -199.7340424262495162, Spin square = 0.000000, Phonon number = 1.537750
+DMRG energy = -199.7308495692031158, Spin square = 2.000000, Phonon number = 1.771272
+DMRG energy = -199.7186420315355804, Spin square = 2.000000, Phonon number = 0.943775
+DMRG energy = -199.7186418899336218, Spin square = 2.000000, Phonon number = 0.943775
+DMRG energy = -199.7101661881344796, Spin square = 0.000000, Phonon number = 0.946091
+
+
+===== bond length = 2.5 =====
+converged SCF energy = -199.834999499376
+Nuclear dipole moment: [0.         0.         4.72431531]
+Starting SCF calculation...
+Iter   0: E = -199.8219102959, dE = 1.309e-02, dD = 7.840e-04
+Iter   1: E = -199.8223358724, dE = -4.256e-04, dD = 2.438e-04
+Iter   2: E = -199.8223792202, dE = -4.335e-05, dD = 1.466e-04
+Iter   3: E = -199.8223855997, dE = -6.380e-06, dD = 1.387e-05
+Iter   4: E = -199.8223856160, dE = -1.631e-08, dD = 2.387e-06
+Iter   5: E = -199.8223856164, dE = -3.861e-10, dD = 1.514e-07
+Iter   6: E = -199.8223856164, dE = -2.075e-12, dD = 5.438e-09
+1E ENERGY: -280.8955032267
+2E ENERGY: 78.5209004162
+DIPOLE ENERGY: 0.0221256153
+DIPOLE CORRECTION ENERGY: 0.0459705926
+Q ENERGY: 0.0360115590
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8349994994
+Final CQED_RHF energy: -199.8223856164
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.5400506124160005
+reordering =  [20 21 19 22  5  9 18 16 17  6 14 15  8  7 10 13 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     12.319 | E[  8] =    -199.6997969989   -199.5947836260   -199.5641136701   -199.5432972977   -199.4858050612   -199.4853617440   -199.4775290020   -199.4720622170 | DW = 1.15041e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     32.164 | E[  8] =    -199.8897309252   -199.8567618873   -199.7804083502   -199.7315697104   -199.7274175456   -199.7165024846   -199.7164786909   -199.7092818158 | DE = -2.37e-01 | DW = 3.31618e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     41.493 | E[  8] =    -199.8899818077   -199.8570471583   -199.7812390012   -199.7324313290   -199.7287099856   -199.7166212861   -199.7165897524   -199.7094188364 | DE = -1.37e-04 | DW = 1.32151e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     51.018 | E[  8] =    -199.8900577592   -199.8571230237   -199.7814358635   -199.7326285902   -199.7288654281   -199.7167262133   -199.7166990032   -199.7095158447 | DE = -9.70e-05 | DW = 4.32955e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     75.621 | E[  8] =    -199.8901277042   -199.8572052038   -199.7815455540   -199.7327524842   -199.7289926136   -199.7167726967   -199.7167712884   -199.7095695525 | DE = -5.37e-05 | DW = 6.58727e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    121.517 | E[  8] =    -199.8901827731   -199.8572675266   -199.7816107111   -199.7328149971   -199.7290566221   -199.7168028729   -199.7167944452   -199.7096001076 | DE = -3.06e-05 | DW = 6.29164e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    156.535 | E[  8] =    -199.8902071791   -199.8572704500   -199.7816293106   -199.7328213097   -199.7290700290   -199.7168076376   -199.7168052419   -199.7096053201 | DE = -5.21e-06 | DW = 9.82487e-07
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    196.517 | E[  8] =    -199.8902071888   -199.8572704328   -199.7816309935   -199.7328226723   -199.7290712212   -199.7168084684   -199.7168051121   -199.7096062286 | DE = -9.09e-07 | DW = 6.70077e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    303.215 | E[  8] =    -199.8902170664   -199.8572783075   -199.7816458633   -199.7328393506   -199.7290886895   -199.7168171387   -199.7168170359   -199.7096151863 | DE = -8.96e-06 | DW = 7.78484e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    459.046 | E[  8] =    -199.8902195939   -199.8572805963   -199.7816486356   -199.7328422820   -199.7290910466   -199.7168195030   -199.7168193740   -199.7096176675 | DE = -2.48e-06 | DW = 4.56804e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    588.209 | E[  8] =    -199.8902197595   -199.8572808299   -199.7816489425   -199.7328425891   -199.7290913721   -199.7168195305   -199.7168194029   -199.7096176921 | DE = -2.47e-08 | DW = 8.75553e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    729.840 | E[  8] =    -199.8902206117   -199.8572818634   -199.7816499772   -199.7328435607   -199.7290923219   -199.7168201652   -199.7168200361   -199.7096183623 | DE = -6.70e-07 | DW = 6.13322e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    854.993 | E[  8] =    -199.8902206169   -199.8572818666   -199.7816499805   -199.7328435634   -199.7290923246   -199.7168201647   -199.7168200347   -199.7096183609 | DE = 1.39e-09 | DW = 8.62758e-08
+
+DMRG energy = -199.8902206168960731, Spin square = 0.000000, Phonon number = 1.175108
+DMRG energy = -199.8572818665593331, Spin square = 2.000000, Phonon number = 0.969367
+DMRG energy = -199.7816499805046533, Spin square = 0.000000, Phonon number = 1.718752
+DMRG energy = -199.7328435633516506, Spin square = 2.000000, Phonon number = 1.833971
+DMRG energy = -199.7290923245502654, Spin square = 0.000000, Phonon number = 1.606918
+DMRG energy = -199.7168201647153865, Spin square = 2.000000, Phonon number = 1.009197
+DMRG energy = -199.7168200347250320, Spin square = 2.000000, Phonon number = 1.009196
+DMRG energy = -199.7096183609174602, Spin square = 0.000000, Phonon number = 1.014270
+
+
+===== bond length = 2.6 =====
+converged SCF energy = -199.825571769822
+Nuclear dipole moment: [0.         0.         4.91328792]
+Starting SCF calculation...
+Iter   0: E = -199.8113350400, dE = 1.424e-02, dD = 8.384e-04
+Iter   1: E = -199.8118107062, dE = -4.757e-04, dD = 2.591e-04
+Iter   2: E = -199.8118589261, dE = -4.822e-05, dD = 1.553e-04
+Iter   3: E = -199.8118659166, dE = -6.990e-06, dD = 1.530e-05
+Iter   4: E = -199.8118659360, dE = -1.947e-08, dD = 2.665e-06
+Iter   5: E = -199.8118659365, dE = -4.715e-10, dD = 1.990e-07
+Iter   6: E = -199.8118659365, dE = -3.212e-12, dD = 6.756e-09
+1E ENERGY: -280.6855851997
+2E ENERGY: 78.4181574593
+DIPOLE ENERGY: 0.0231633604
+DIPOLE CORRECTION ENERGY: 0.0480410549
+Q ENERGY: 0.0380831402
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8255717698
+Final CQED_RHF energy: -199.8118659365
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.442356358092308
+reordering =  [20 21 19 22  5  9 18  6 16 17 14 15  8  7 10 13 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     14.263 | E[  8] =    -199.7012586235   -199.6866970040   -199.6675268380   -199.5684730371   -199.5520231087   -199.5338647904   -199.4929883886   -199.4784536589 | DW = 4.00923e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     34.766 | E[  8] =    -199.8850514882   -199.8581314044   -199.7758469148   -199.7338072972   -199.7235000541   -199.7146368327   -199.7145857506   -199.7085071211 | DE = -2.30e-01 | DW = 1.47500e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     44.255 | E[  8] =    -199.8851872720   -199.8582352078   -199.7762817281   -199.7340996944   -199.7241190895   -199.7147720301   -199.7147363752   -199.7087150976 | DE = -2.08e-04 | DW = 1.41392e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     54.120 | E[  8] =    -199.8853184398   -199.8583670531   -199.7764428978   -199.7342766872   -199.7242553412   -199.7149392890   -199.7149114070   -199.7088713890 | DE = -1.56e-04 | DW = 4.18427e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     79.033 | E[  8] =    -199.8853824802   -199.8584258437   -199.7765298272   -199.7343627282   -199.7243555899   -199.7149866574   -199.7149798825   -199.7089220333 | DE = -5.06e-05 | DW = 6.30242e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    122.324 | E[  8] =    -199.8854217446   -199.8584649864   -199.7765774826   -199.7344111453   -199.7243992660   -199.7150162764   -199.7150054214   -199.7089531321 | DE = -3.11e-05 | DW = 6.31806e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    155.806 | E[  8] =    -199.8854238259   -199.8584665948   -199.7765814622   -199.7344148994   -199.7244034062   -199.7150186235   -199.7150155188   -199.7089559941 | DE = -2.86e-06 | DW = 1.01094e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    193.158 | E[  8] =    -199.8854239434   -199.8584665525   -199.7765826823   -199.7344160875   -199.7244043348   -199.7150193908   -199.7150161877   -199.7089568303 | DE = -8.36e-07 | DW = 6.68184e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    297.215 | E[  8] =    -199.8854294747   -199.8584718312   -199.7765938182   -199.7344296536   -199.7244181703   -199.7150266055   -199.7150265538   -199.7089641615 | DE = -7.33e-06 | DW = 7.91528e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    467.633 | E[  8] =    -199.8854319909   -199.8584742076   -199.7765965510   -199.7344325404   -199.7244205137   -199.7150290348   -199.7150288747   -199.7089666673 | DE = -2.51e-06 | DW = 4.41379e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    597.042 | E[  8] =    -199.8854325234   -199.8584748072   -199.7765973804   -199.7344332116   -199.7244213421   -199.7150290716   -199.7150289199   -199.7089667023 | DE = -3.50e-08 | DW = 8.85769e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    751.094 | E[  8] =    -199.8854333324   -199.8584757372   -199.7765983530   -199.7344341876   -199.7244222973   -199.7150296639   -199.7150295399   -199.7089673330 | DE = -6.31e-07 | DW = 5.74815e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    877.978 | E[  8] =    -199.8854333369   -199.8584757421   -199.7765983562   -199.7344341915   -199.7244223003   -199.7150296632   -199.7150295394   -199.7089673319 | DE = 1.08e-09 | DW = 8.69954e-08
+
+DMRG energy = -199.8854333368858534, Spin square = 0.000000, Phonon number = 1.222141
+DMRG energy = -199.8584757421448330, Spin square = 2.000000, Phonon number = 1.045924
+DMRG energy = -199.7765983561809264, Spin square = 0.000000, Phonon number = 1.794705
+DMRG energy = -199.7344341914727863, Spin square = 2.000000, Phonon number = 1.897994
+DMRG energy = -199.7244223002549290, Spin square = 0.000000, Phonon number = 1.668414
+DMRG energy = -199.7150296632080995, Spin square = 2.000000, Phonon number = 1.076479
+DMRG energy = -199.7150295393535089, Spin square = 2.000000, Phonon number = 1.076479
+DMRG energy = -199.7089673319269139, Spin square = 0.000000, Phonon number = 1.083659
+
+
+===== bond length = 2.7 =====
+converged SCF energy = -199.816452153145
+Nuclear dipole moment: [0.         0.         5.10226054]
+Starting SCF calculation...
+Iter   0: E = -199.8010035278, dE = 1.545e-02, dD = 8.925e-04
+Iter   1: E = -199.8015302054, dE = -5.267e-04, dD = 2.746e-04
+Iter   2: E = -199.8015835499, dE = -5.334e-05, dD = 1.639e-04
+Iter   3: E = -199.8015911621, dE = -7.612e-06, dD = 1.683e-05
+Iter   4: E = -199.8015911854, dE = -2.333e-08, dD = 2.923e-06
+Iter   5: E = -199.8015911860, dE = -5.635e-10, dD = 2.527e-07
+Iter   6: E = -199.8015911860, dE = -4.718e-12, dD = 8.253e-09
+1E ENERGY: -280.4944150001
+2E ENERGY: 78.3266189090
+DIPOLE ENERGY: 0.0241611607
+DIPOLE CORRECTION ENERGY: 0.0500321425
+Q ENERGY: 0.0401771718
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8164521531
+Final CQED_RHF energy: -199.8015911860
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.3518987152
+reordering =  [21 20 19 22  5 18  9  6 17 16 15 14  8  7 10 13 12 11  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.017 | E[  8] =    -199.5358043925   -199.4913642949   -199.4861517499   -199.4829963146   -199.4822902245   -199.4761311876   -199.4604400461   -199.4465653401 | DW = 4.00859e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     36.119 | E[  8] =    -199.8809779865   -199.8591281567   -199.7706095359   -199.7344499193   -199.7189179705   -199.7130619004   -199.7130149703   -199.7080044377 | DE = -2.61e-01 | DW = 2.56891e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     46.274 | E[  8] =    -199.8810918098   -199.8592294846   -199.7711587716   -199.7351325960   -199.7196371367   -199.7131809424   -199.7131461248   -199.7081298907 | DE = -1.25e-04 | DW = 1.40334e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     55.908 | E[  8] =    -199.8811845399   -199.8593260500   -199.7715603196   -199.7355593079   -199.7199273224   -199.7132682281   -199.7132391780   -199.7082077524 | DE = -7.79e-05 | DW = 3.99474e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     80.813 | E[  8] =    -199.8812488330   -199.8593859744   -199.7716564920   -199.7356552574   -199.7200297056   -199.7133128864   -199.7133091890   -199.7082545862 | DE = -4.68e-05 | DW = 6.94831e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    124.773 | E[  8] =    -199.8812770568   -199.8594127240   -199.7716892460   -199.7356833734   -199.7200610782   -199.7133367388   -199.7133310607   -199.7082788384 | DE = -2.43e-05 | DW = 6.14582e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    158.500 | E[  8] =    -199.8812796426   -199.8594149506   -199.7716932254   -199.7356871975   -199.7200654243   -199.7133406573   -199.7133394424   -199.7082832587 | DE = -4.42e-06 | DW = 9.96064e-07
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    197.289 | E[  8] =    -199.8812797559   -199.8594150498   -199.7716943612   -199.7356883892   -199.7200661402   -199.7133413031   -199.7133394244   -199.7082839296 | DE = -6.71e-07 | DW = 6.49987e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    303.001 | E[  8] =    -199.8812852197   -199.8594203884   -199.7717057738   -199.7357014189   -199.7200799249   -199.7133506336   -199.7133504540   -199.7082933183 | DE = -9.39e-06 | DW = 7.94188e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    481.332 | E[  8] =    -199.8812881055   -199.8594232772   -199.7717088216   -199.7357045890   -199.7200826296   -199.7133531615   -199.7133528850   -199.7082960669 | DE = -2.75e-06 | DW = 4.31179e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    613.391 | E[  8] =    -199.8812882122   -199.8594233821   -199.7717090838   -199.7357047326   -199.7200828992   -199.7133531809   -199.7133529105   -199.7082960868 | DE = -1.98e-08 | DW = 8.78393e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    768.735 | E[  8] =    -199.8812885320   -199.8594237351   -199.7717098105   -199.7357056491   -199.7200835350   -199.7133533590   -199.7133532281   -199.7082962699 | DE = -1.83e-07 | DW = 5.43380e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    896.940 | E[  8] =    -199.8812885379   -199.8594237411   -199.7717098144   -199.7357056540   -199.7200835382   -199.7133533573   -199.7133532265   -199.7082962674 | DE = 2.48e-09 | DW = 8.68993e-08
+
+DMRG energy = -199.8812885378966655, Spin square = 0.000000, Phonon number = 1.270952
+DMRG energy = -199.8594237411260508, Spin square = 2.000000, Phonon number = 1.122453
+DMRG energy = -199.7717098143853605, Spin square = 0.000000, Phonon number = 1.874441
+DMRG energy = -199.7357056540037945, Spin square = 2.000000, Phonon number = 1.962997
+DMRG energy = -199.7200835381696038, Spin square = 0.000000, Phonon number = 1.724415
+DMRG energy = -199.7133533572747695, Spin square = 2.000000, Phonon number = 1.145147
+DMRG energy = -199.7133532265427220, Spin square = 2.000000, Phonon number = 1.145147
+DMRG energy = -199.7082962674072633, Spin square = 0.000000, Phonon number = 1.153775
+
+
+===== bond length = 2.8 =====
+converged SCF energy = -199.807708209253
+Nuclear dipole moment: [0.         0.         5.29123315]
+Starting SCF calculation...
+Iter   0: E = -199.7909865010, dE = 1.672e-02, dD = 9.455e-04
+Iter   1: E = -199.7915645536, dE = -5.781e-04, dD = 2.905e-04
+Iter   2: E = -199.7916232815, dE = -5.873e-05, dD = 1.725e-04
+Iter   3: E = -199.7916315295, dE = -8.248e-06, dD = 1.845e-05
+Iter   4: E = -199.7916315576, dE = -2.803e-08, dD = 3.159e-06
+Iter   5: E = -199.7916315582, dE = -6.636e-10, dD = 3.100e-07
+Iter   6: E = -199.7916315582, dE = -6.821e-12, dD = 9.931e-09
+1E ENERGY: -280.3206376619
+2E ENERGY: 78.2456369948
+DIPOLE ENERGY: 0.0251137089
+DIPOLE CORRECTION ENERGY: 0.0519331770
+Q ENERGY: 0.0422862445
+
+SCF Converged!
+Final SCF energy (PySCF): -199.8077082093
+Final CQED_RHF energy: -199.7916315582
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.267902332514286
+reordering =  [21 20 22 19  5 18  9  6 16 17 14 15  8  7 10 13 11 12  4  3  2  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     15.931 | E[  8] =    -199.5445336844   -199.4781996183   -199.4535152332   -199.4189942378   -199.4131588433   -199.4022434613   -199.3814816270   -199.3447408762 | DW = 2.91331e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     38.086 | E[  8] =    -199.8773975195   -199.8598237192   -199.7661002949   -199.7356593252   -199.7149935387   -199.7115188241   -199.7114447250   -199.7073179167 | DE = -3.63e-01 | DW = 1.82233e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     48.059 | E[  8] =    -199.8775459977   -199.8599677992   -199.7665070497   -199.7360948320   -199.7156076173   -199.7116353470   -199.7116264677   -199.7074504959 | DE = -1.33e-04 | DW = 1.00241e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     57.616 | E[  8] =    -199.8776572933   -199.8600773205   -199.7669445477   -199.7365642771   -199.7159106318   -199.7117533387   -199.7117286195   -199.7075679777 | DE = -1.17e-04 | DW = 3.71859e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     82.806 | E[  8] =    -199.8777236246   -199.8601379632   -199.7670503115   -199.7366696964   -199.7160198333   -199.7117955093   -199.7117937983   -199.7076123990 | DE = -4.44e-05 | DW = 6.06800e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    126.482 | E[  8] =    -199.8777579135   -199.8601715500   -199.7670881071   -199.7367032315   -199.7160563586   -199.7118279296   -199.7118176468   -199.7076451557 | DE = -3.28e-05 | DW = 6.11845e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    159.388 | E[  8] =    -199.8777604924   -199.8601738513   -199.7670922915   -199.7367075624   -199.7160607434   -199.7118300802   -199.7118279143   -199.7076474784 | DE = -2.32e-06 | DW = 9.27009e-07
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    196.186 | E[  8] =    -199.8777604498   -199.8601738364   -199.7670934892   -199.7367088463   -199.7160616320   -199.7118308156   -199.7118283535   -199.7076482379 | DE = -7.60e-07 | DW = 6.60593e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    295.914 | E[  8] =    -199.8777657540   -199.8601789116   -199.7671044386   -199.7367208974   -199.7160744800   -199.7118377837   -199.7118376531   -199.7076552639 | DE = -7.03e-06 | DW = 6.03336e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    465.559 | E[  8] =    -199.8777685490   -199.8601817225   -199.7671074463   -199.7367239970   -199.7160771840   -199.7118404610   -199.7118402548   -199.7076581171 | DE = -2.85e-06 | DW = 3.93111e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    594.694 | E[  8] =    -199.8777687339   -199.8601819374   -199.7671077825   -199.7367242564   -199.7160775478   -199.7118404762   -199.7118402721   -199.7076581329 | DE = -1.58e-08 | DW = 7.05992e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    745.899 | E[  8] =    -199.8777693518   -199.8601825857   -199.7671087787   -199.7367253968   -199.7160784392   -199.7118408389   -199.7118407112   -199.7076585052 | DE = -3.72e-07 | DW = 5.05489e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    870.806 | E[  8] =    -199.8777693560   -199.8601825889   -199.7671087812   -199.7367253993   -199.7160784403   -199.7118408381   -199.7118407095   -199.7076585040 | DE = 1.23e-09 | DW = 7.70667e-08
+
+DMRG energy = -199.8777693559669615, Spin square = 0.000000, Phonon number = 1.321843
+DMRG energy = -199.8601825888622443, Spin square = 2.000000, Phonon number = 1.198465
+DMRG energy = -199.7671087812264261, Spin square = 0.000000, Phonon number = 1.955238
+DMRG energy = -199.7367253993290888, Spin square = 2.000000, Phonon number = 2.028589
+DMRG energy = -199.7160784403166076, Spin square = 0.000000, Phonon number = 1.776297
+DMRG energy = -199.7118408381219581, Spin square = 2.000000, Phonon number = 1.214700
+DMRG energy = -199.7118407095142061, Spin square = 2.000000, Phonon number = 1.214699
+DMRG energy = -199.7076585040142334, Spin square = 0.000000, Phonon number = 1.224156
+
+
+===== bond length = 2.9 =====
+converged SCF energy = -199.799384482534
+Nuclear dipole moment: [0.         0.         5.48020576]
+Starting SCF calculation...
+Iter   0: E = -199.7813318651, dE = 1.805e-02, dD = 9.968e-04
+Iter   1: E = -199.7819612479, dE = -6.294e-04, dD = 3.068e-04
+Iter   2: E = -199.7820256126, dE = -6.436e-05, dD = 1.813e-04
+Iter   3: E = -199.7820345155, dE = -8.903e-06, dD = 2.013e-05
+Iter   4: E = -199.7820345493, dE = -3.377e-08, dD = 3.375e-06
+Iter   5: E = -199.7820345501, dE = -7.744e-10, dD = 3.684e-07
+Iter   6: E = -199.7820345501, dE = -8.953e-12, dD = 1.180e-08
+1E ENERGY: -280.1630067697
+2E ENERGY: 78.1745886813
+DIPOLE ENERGY: 0.0260167758
+DIPOLE CORRECTION ENERGY: 0.0537356366
+Q ENERGY: 0.0444035953
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7993844825
+Final CQED_RHF energy: -199.7820345501
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.1896988038068965
+reordering =  [21 20 22 19  5 18  9  6 17 16 15 14  8  7 10 13 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     12.817 | E[  8] =    -199.6590186546   -199.6138934428   -199.5350052040   -199.5250261509   -199.4902910625   -199.4816666630   -199.4805357097   -199.4773211292 | DW = 2.78789e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     34.230 | E[  8] =    -199.8744956704   -199.8604808161   -199.7620593626   -199.7368270020   -199.7115469327   -199.7101603519   -199.7100911591   -199.7067201696 | DE = -2.29e-01 | DW = 1.26191e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     44.051 | E[  8] =    -199.8746194401   -199.8605914958   -199.7625511635   -199.7372239020   -199.7120790145   -199.7102947207   -199.7102852110   -199.7068608066 | DE = -1.41e-04 | DW = 1.19036e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     53.910 | E[  8] =    -199.8747219302   -199.8606923801   -199.7627295893   -199.7373874018   -199.7122229897   -199.7104286898   -199.7104009718   -199.7069947204 | DE = -1.34e-04 | DW = 3.46324e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     78.521 | E[  8] =    -199.8747852976   -199.8607492824   -199.7628346632   -199.7374917528   -199.7123280233   -199.7104732331   -199.7104721899   -199.7070402878 | DE = -4.56e-05 | DW = 6.72645e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    122.733 | E[  8] =    -199.8748206201   -199.8607832269   -199.7628735756   -199.7375261548   -199.7123663091   -199.7105010436   -199.7104956133   -199.7070695371 | DE = -2.92e-05 | DW = 6.07622e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    155.706 | E[  8] =    -199.8748246732   -199.8607870238   -199.7628807896   -199.7375341886   -199.7123745690   -199.7105055057   -199.7105041109   -199.7070739636 | DE = -4.43e-06 | DW = 9.66188e-07
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    195.256 | E[  8] =    -199.8748229713   -199.8607853150   -199.7628779413   -199.7375305825   -199.7123711267   -199.7105062148   -199.7105029981   -199.7070747216 | DE = -7.58e-07 | DW = 6.69527e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    300.147 | E[  8] =    -199.8748281743   -199.8607903379   -199.7628891603   -199.7375421376   -199.7123834175   -199.7105126483   -199.7105125197   -199.7070813124 | DE = -6.59e-06 | DW = 6.18672e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    470.026 | E[  8] =    -199.8748306252   -199.8607928428   -199.7628925181   -199.7375458193   -199.7123863513   -199.7105153280   -199.7105146393   -199.7070840406 | DE = -2.73e-06 | DW = 3.67091e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    598.530 | E[  8] =    -199.8748311809   -199.8607933202   -199.7628930500   -199.7375462560   -199.7123868511   -199.7105153977   -199.7105152247   -199.7070840967 | DE = -5.61e-08 | DW = 7.12734e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    752.550 | E[  8] =    -199.8748318994   -199.8607940973   -199.7628938858   -199.7375471624   -199.7123876573   -199.7105158998   -199.7105156386   -199.7070846130 | DE = -5.16e-07 | DW = 4.82530e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    877.458 | E[  8] =    -199.8748319658   -199.8607941548   -199.7628939560   -199.7375472137   -199.7123877129   -199.7105158973   -199.7105156756   -199.7070846074 | DE = 5.60e-09 | DW = 7.80293e-08
+
+DMRG energy = -199.8748319658465675, Spin square = 0.000000, Phonon number = 1.374854
+DMRG energy = -199.8607941547780058, Spin square = 2.000000, Phonon number = 1.273580
+DMRG energy = -199.7628939560157733, Spin square = 0.000000, Phonon number = 2.035161
+DMRG energy = -199.7375472137093482, Spin square = 2.000000, Phonon number = 2.094390
+DMRG energy = -199.7123877129112941, Spin square = 0.000000, Phonon number = 1.824822
+DMRG energy = -199.7105158973265588, Spin square = 2.000000, Phonon number = 1.284654
+DMRG energy = -199.7105156756073541, Spin square = 2.000000, Phonon number = 1.284654
+DMRG energy = -199.7070846074130088, Spin square = 0.000000, Phonon number = 1.294405
+
+
+===== bond length = 3.0 =====
+converged SCF energy = -199.791507414443
+Nuclear dipole moment: [0.         0.         5.66917837]
+Starting SCF calculation...
+Iter   0: E = -199.7720693919, dE = 1.944e-02, dD = 1.046e-03
+Iter   1: E = -199.7727498747, dE = -6.805e-04, dD = 3.235e-04
+Iter   2: E = -199.7728201090, dE = -7.023e-05, dD = 1.903e-04
+Iter   3: E = -199.7728296931, dE = -9.584e-06, dD = 2.184e-05
+Iter   4: E = -199.7728297339, dE = -4.081e-08, dD = 3.579e-06
+Iter   5: E = -199.7728297348, dE = -8.992e-10, dD = 4.257e-07
+Iter   6: E = -199.7728297348, dE = -1.182e-11, dD = 1.385e-08
+1E ENERGY: -280.0203617705
+2E ENERGY: 78.1128659354
+DIPOLE ENERGY: 0.0268674100
+DIPOLE CORRECTION ENERGY: 0.0554335701
+Q ENERGY: 0.0465234167
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7915074144
+Final CQED_RHF energy: -199.7728297348
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.11670884368
+reordering =  [21 20 22 19  5 18  9  6 16 17 15 14  7  8 10 13 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     12.871 | E[  8] =    -199.5347071736   -199.4938424659   -199.4830184883   -199.4793346391   -199.4776266336   -199.4766278555   -199.4708185404   -199.4657746199 | DW = 2.66840e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     34.082 | E[  8] =    -199.8720291485   -199.8609172362   -199.7580432163   -199.7370825551   -199.7089927387   -199.7089802918   -199.7078946321   -199.7061870413 | DE = -2.40e-01 | DW = 9.32184e-07
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     44.175 | E[  8] =    -199.8721721015   -199.8610567747   -199.7584392120   -199.7374940674   -199.7091755123   -199.7091610093   -199.7084969958   -199.7063761434 | DE = -1.89e-04 | DW = 1.54284e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     54.986 | E[  8] =    -199.8723137582   -199.8611950309   -199.7589698180   -199.7380577207   -199.7092969473   -199.7092707869   -199.7088310546   -199.7064995121 | DE = -1.23e-04 | DW = 3.38524e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     81.037 | E[  8] =    -199.8723736646   -199.8612479464   -199.7590609105   -199.7381423342   -199.7093418967   -199.7093357707   -199.7089255253   -199.7065459376 | DE = -4.64e-05 | DW = 7.09606e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    124.605 | E[  8] =    -199.8724053419   -199.8612787543   -199.7591101801   -199.7381919201   -199.7093713885   -199.7093678187   -199.7089685420   -199.7065765319 | DE = -3.06e-05 | DW = 6.35897e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    156.708 | E[  8] =    -199.8724072680   -199.8612803877   -199.7591133068   -199.7381948828   -199.7093731138   -199.7093716214   -199.7089720324   -199.7065783594 | DE = -1.83e-06 | DW = 1.02510e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    194.486 | E[  8] =    -199.8724073890   -199.8612804953   -199.7591140223   -199.7381956683   -199.7093740760   -199.7093717718   -199.7089726868   -199.7065793622 | DE = -1.00e-06 | DW = 6.87977e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    292.273 | E[  8] =    -199.8724124396   -199.8612854380   -199.7591251376   -199.7382068946   -199.7093795700   -199.7093792435   -199.7089841547   -199.7065848884 | DE = -5.53e-06 | DW = 7.93138e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    454.358 | E[  8] =    -199.8724150873   -199.8612881486   -199.7591281903   -199.7382102242   -199.7093820096   -199.7093818434   -199.7089869165   -199.7065874092 | DE = -2.52e-06 | DW = 3.65039e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    578.639 | E[  8] =    -199.8724153128   -199.8612883624   -199.7591289810   -199.7382109801   -199.7093820959   -199.7093819267   -199.7089876320   -199.7065874727 | DE = -6.35e-08 | DW = 8.93056e-08
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    725.060 | E[  8] =    -199.8724156507   -199.8612887352   -199.7591296133   -199.7382117536   -199.7093823735   -199.7093821742   -199.7089881517   -199.7065877372 | DE = -2.64e-07 | DW = 4.50133e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    849.586 | E[  8] =    -199.8724156940   -199.8612887750   -199.7591296623   -199.7382117906   -199.7093823697   -199.7093821901   -199.7089881843   -199.7065877364 | DE = 7.07e-10 | DW = 8.85927e-08
+
+DMRG energy = -199.8724156940330374, Spin square = 0.000000, Phonon number = 1.429828
+DMRG energy = -199.8612887750483367, Spin square = 2.000000, Phonon number = 1.347542
+DMRG energy = -199.7591296622876769, Spin square = 0.000000, Phonon number = 2.113010
+DMRG energy = -199.7382117905598591, Spin square = 2.000000, Phonon number = 2.160037
+DMRG energy = -199.7093823697038601, Spin square = 2.000000, Phonon number = 1.354594
+DMRG energy = -199.7093821901301851, Spin square = 2.000000, Phonon number = 1.354594
+DMRG energy = -199.7089881842795762, Spin square = 0.000000, Phonon number = 1.870422
+DMRG energy = -199.7065877364492508, Spin square = 0.000000, Phonon number = 1.364208
+
+
+===== bond length = 3.1 =====
+converged SCF energy = -199.784089201412
+Nuclear dipole moment: [0.         0.         5.85815099]
+Starting SCF calculation...
+Iter   0: E = -199.7632144485, dE = 2.087e-02, dD = 1.093e-03
+Iter   1: E = -199.7639458140, dE = -7.314e-04, dD = 3.408e-04
+Iter   2: E = -199.7640221051, dE = -7.629e-05, dD = 1.998e-04
+Iter   3: E = -199.7640324037, dE = -1.030e-05, dD = 2.355e-05
+Iter   4: E = -199.7640324532, dE = -4.952e-08, dD = 3.780e-06
+Iter   5: E = -199.7640324542, dE = -1.043e-09, dD = 4.801e-07
+Iter   6: E = -199.7640324543, dE = -1.498e-11, dD = 1.608e-08
+1E ENERGY: -279.8916086395
+2E ENERGY: 78.0598669336
+DIPOLE ENERGY: 0.0276640189
+DIPOLE CORRECTION ENERGY: 0.0570237622
+Q ENERGY: 0.0486410816
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7840892014
+Final CQED_RHF energy: -199.7640324543
+ncas: 23 n_elec: 12 spin: 0 ecore: 2.0484279132387098
+reordering =  [21 20 22 19  5 18  9  6 16 17 14 15  7  8 10 13 12 11  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     19.598 | E[  8] =    -199.5564757029   -199.5037294291   -199.4908227328   -199.4324616055   -199.4279512961   -199.4208068801   -199.4041482359   -199.3936576397 | DW = 7.71186e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     40.659 | E[  8] =    -199.8701164420   -199.8613645452   -199.7548789217   -199.7377609817   -199.7080962798   -199.7080751245   -199.7058284997   -199.7058088022 | DE = -3.12e-01 | DW = 9.61230e-07
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     49.897 | E[  8] =    -199.8702284470   -199.8614809677   -199.7552038826   -199.7381256128   -199.7082421083   -199.7082396559   -199.7059814275   -199.7059799417 | DE = -1.71e-04 | DW = 1.74959e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     60.430 | E[  8] =    -199.8703432346   -199.8615868150   -199.7556808916   -199.7385941551   -199.7083449986   -199.7083419602   -199.7060818851   -199.7060789143 | DE = -9.90e-05 | DW = 3.02311e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     86.161 | E[  8] =    -199.8703982971   -199.8616367742   -199.7557808140   -199.7386876117   -199.7083829714   -199.7083821323   -199.7061217243   -199.7061208456 | DE = -4.19e-05 | DW = 7.96454e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    133.259 | E[  8] =    -199.8704382544   -199.8616751284   -199.7558224576   -199.7387282430   -199.7084162793   -199.7084160589   -199.7061549592   -199.7061547059 | DE = -3.39e-05 | DW = 4.06057e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    166.457 | E[  8] =    -199.8704433526   -199.8616800779   -199.7558268076   -199.7387317492   -199.7084215599   -199.7084213391   -199.7061602634   -199.7061600467 | DE = -5.34e-06 | DW = 1.11618e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    204.660 | E[  8] =    -199.8704444332   -199.8616811866   -199.7558293362   -199.7387347595   -199.7084219483   -199.7084218940   -199.7061607035   -199.7061606396 | DE = -5.93e-07 | DW = 4.39165e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    304.608 | E[  8] =    -199.8704498144   -199.8616861664   -199.7558410917   -199.7387463689   -199.7084290341   -199.7084285929   -199.7061678340   -199.7061673938 | DE = -6.75e-06 | DW = 1.08172e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    478.654 | E[  8] =    -199.8704525994   -199.8616888231   -199.7558448781   -199.7387498375   -199.7084311634   -199.7084311057   -199.7061699777   -199.7061699208 | DE = -2.53e-06 | DW = 2.77781e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    607.017 | E[  8] =    -199.8704528244   -199.8616890496   -199.7558455470   -199.7387505155   -199.7084312569   -199.7084312138   -199.7061700673   -199.7061700199 | DE = -9.92e-08 | DW = 1.14886e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    767.037 | E[  8] =    -199.8704530526   -199.8616892818   -199.7558459961   -199.7387510583   -199.7084313928   -199.7084312956   -199.7061702040   -199.7061701042 | DE = -8.43e-08 | DW = 3.28185e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    893.975 | E[  8] =    -199.8704530663   -199.8616892991   -199.7558460126   -199.7387510710   -199.7084313883   -199.7084313036   -199.7061701987   -199.7061701153 | DE = -1.11e-08 | DW = 1.14044e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1050.497 | E[  8] =    -199.8704530669   -199.8616892997   -199.7558460100   -199.7387510699   -199.7084313894   -199.7084313056   -199.7061701999   -199.7061701174 | DE = -2.05e-09 | DW = 3.27639e-08
+
+DMRG energy = -199.8704530668805432, Spin square = 0.000000, Phonon number = 1.486499
+DMRG energy = -199.8616892997107186, Spin square = 2.000000, Phonon number = 1.420206
+DMRG energy = -199.7558460099550928, Spin square = 0.000000, Phonon number = 2.188152
+DMRG energy = -199.7387510699338691, Spin square = 2.000000, Phonon number = 2.225187
+DMRG energy = -199.7084313894042964, Spin square = 2.000000, Phonon number = 1.424182
+DMRG energy = -199.7084313055694622, Spin square = 2.000000, Phonon number = 1.424178
+DMRG energy = -199.7061701998907495, Spin square = 0.000000, Phonon number = 1.433348
+DMRG energy = -199.7061701173603865, Spin square = 0.000000, Phonon number = 1.433352
+
+
+===== bond length = 3.2 =====
+converged SCF energy = -199.777130970907
+Nuclear dipole moment: [0.        0.        6.0471236]
+Starting SCF calculation...
+Iter   0: E = -199.7547709972, dE = 2.236e-02, dD = 1.136e-03
+Iter   1: E = -199.7555532574, dE = -7.823e-04, dD = 3.584e-04
+Iter   2: E = -199.7556357277, dE = -8.247e-05, dD = 2.097e-04
+Iter   3: E = -199.7556467798, dE = -1.105e-05, dD = 2.520e-05
+Iter   4: E = -199.7556468402, dE = -6.041e-08, dD = 3.988e-06
+Iter   5: E = -199.7556468414, dE = -1.213e-09, dD = 5.307e-07
+Iter   6: E = -199.7556468414, dE = -1.845e-11, dD = 1.848e-08
+1E ENERGY: -279.7757063974
+2E ENERGY: 78.0149910883
+DIPOLE ENERGY: 0.0284063006
+DIPOLE CORRECTION ENERGY: 0.0585055928
+Q ENERGY: 0.0507532189
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7771309709
+Final CQED_RHF energy: -199.7556468414
+ncas: 23 n_elec: 12 spin: 0 ecore: 1.98441454095
+reordering =  [21 20 22 19  5  6 18  9 16 17 15 14  7  8 10 13 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     20.745 | E[  8] =    -199.5311411300   -199.4987671121   -199.4801113013   -199.4423468784   -199.4339149376   -199.4192406145   -199.4024664387   -199.3966598715 | DW = 5.91391e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     42.537 | E[  8] =    -199.8685627778   -199.8617023084   -199.7520231001   -199.7381088541   -199.7073184740   -199.7072799895   -199.7054967311   -199.7054537106 | DE = -3.09e-01 | DW = 1.94129e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     51.851 | E[  8] =    -199.8686714685   -199.8618207587   -199.7523834620   -199.7385297421   -199.7074662749   -199.7074650112   -199.7056555328   -199.7056488822 | DE = -1.95e-04 | DW = 1.68817e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     62.080 | E[  8] =    -199.8687753369   -199.8619181478   -199.7528848040   -199.7390393399   -199.7075631293   -199.7075621169   -199.7057420249   -199.7057410070 | DE = -9.21e-05 | DW = 2.73257e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     87.458 | E[  8] =    -199.8688374441   -199.8619766723   -199.7529918816   -199.7391416218   -199.7076021490   -199.7076013071   -199.7057834394   -199.7057828175 | DE = -4.18e-05 | DW = 7.83786e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    131.347 | E[  8] =    -199.8688673504   -199.8620048459   -199.7530232554   -199.7391718919   -199.7076347561   -199.7076337272   -199.7058156531   -199.7058146048 | DE = -3.18e-05 | DW = 4.14566e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    163.177 | E[  8] =    -199.8688689696   -199.8620063555   -199.7530266365   -199.7391751063   -199.7076368996   -199.7076368210   -199.7058177738   -199.7058176896 | DE = -3.08e-06 | DW = 1.10974e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    203.058 | E[  8] =    -199.8688687846   -199.8620061468   -199.7530271420   -199.7391757284   -199.7076376531   -199.7076376024   -199.7058185794   -199.7058185110 | DE = -8.21e-07 | DW = 4.39893e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    308.846 | E[  8] =    -199.8688727271   -199.8620099591   -199.7530356407   -199.7391842717   -199.7076432272   -199.7076428166   -199.7058241937   -199.7058237819 | DE = -5.27e-06 | DW = 1.05783e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    481.136 | E[  8] =    -199.8688754658   -199.8620125466   -199.7530394010   -199.7391877338   -199.7076453382   -199.7076452830   -199.7058263040   -199.7058262490 | DE = -2.47e-06 | DW = 2.70682e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    610.007 | E[  8] =    -199.8688755369   -199.8620126186   -199.7530398104   -199.7391881977   -199.7076454315   -199.7076453784   -199.7058263993   -199.7058263447 | DE = -9.57e-08 | DW = 1.13080e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    769.365 | E[  8] =    -199.8688757597   -199.8620128447   -199.7530402566   -199.7391887238   -199.7076455740   -199.7076454735   -199.7058265406   -199.7058264390 | DE = -9.43e-08 | DW = 3.18492e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    896.324 | E[  8] =    -199.8688757765   -199.8620128631   -199.7530402724   -199.7391887358   -199.7076455656   -199.7076454870   -199.7058265329   -199.7058264570 | DE = -1.80e-08 | DW = 1.12664e-07
+
+Sweep =   13 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =   1053.218 | E[  8] =    -199.8688757764   -199.8620128632   -199.7530402715   -199.7391887349   -199.7076455672   -199.7076454879   -199.7058265347   -199.7058264581 | DE = -1.09e-09 | DW = 3.18545e-08
+
+DMRG energy = -199.8688757764028594, Spin square = 0.000000, Phonon number = 1.544552
+DMRG energy = -199.8620128631659725, Spin square = 2.000000, Phonon number = 1.491527
+DMRG energy = -199.7530402714670572, Spin square = 0.000000, Phonon number = 2.260548
+DMRG energy = -199.7391887349102717, Spin square = 2.000000, Phonon number = 2.289712
+DMRG energy = -199.7076455671673330, Spin square = 2.000000, Phonon number = 1.493196
+DMRG energy = -199.7076454878528295, Spin square = 2.000000, Phonon number = 1.493193
+DMRG energy = -199.7058265346920223, Spin square = 0.000000, Phonon number = 1.501694
+DMRG energy = -199.7058264580513764, Spin square = 0.000000, Phonon number = 1.501697
+
+
+===== bond length = 3.3 =====
+converged SCF energy = -199.770625483471
+Nuclear dipole moment: [0.         0.         6.23609621]
+Starting SCF calculation...
+Iter   0: E = -199.7467342196, dE = 2.389e-02, dD = 1.178e-03
+Iter   1: E = -199.7475677946, dE = -8.336e-04, dD = 3.763e-04
+Iter   2: E = -199.7476564915, dE = -8.870e-05, dD = 2.202e-04
+Iter   3: E = -199.7476683376, dE = -1.185e-05, dD = 2.670e-05
+Iter   4: E = -199.7476684119, dE = -7.424e-08, dD = 4.215e-06
+Iter   5: E = -199.7476684133, dE = -1.411e-09, dD = 5.765e-07
+Iter   6: E = -199.7476684133, dE = -2.225e-11, dD = 2.101e-08
+1E ENERGY: -279.6716603962
+2E ENERGY: 77.9776391777
+DIPOLE ENERGY: 0.0290950367
+DIPOLE CORRECTION ENERGY: 0.0598806182
+Q ENERGY: 0.0528576198
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7706254835
+Final CQED_RHF energy: -199.7476684133
+ncas: 23 n_elec: 12 spin: 0 ecore: 1.9242807669818185
+reordering =  [20 21 22 19  5  6 18  9 17 16 15 14  8  7 10 13 11 12  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.868 | E[  8] =    -199.5720413768   -199.5044190592   -199.4860893266   -199.4763517065   -199.4651947708   -199.4518467356   -199.4357730639   -199.4342101556 | DW = 4.94198e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     37.251 | E[  8] =    -199.8671989581   -199.8618676772   -199.7495813924   -199.7384297225   -199.7065532583   -199.7065456711   -199.7050934434   -199.7050712630 | DE = -2.71e-01 | DW = 9.97505e-07
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     46.234 | E[  8] =    -199.8673222020   -199.8619838196   -199.7502667744   -199.7391586185   -199.7067075864   -199.7067062662   -199.7052520716   -199.7052512538 | DE = -1.80e-04 | DW = 1.69131e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     56.324 | E[  8] =    -199.8675184462   -199.8621773287   -199.7504968675   -199.7393553826   -199.7069209532   -199.7069198013   -199.7054635085   -199.7054621982 | DE = -2.11e-04 | DW = 2.17382e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     81.110 | E[  8] =    -199.8675781206   -199.8622332527   -199.7506333261   -199.7394929183   -199.7069638097   -199.7069626279   -199.7055080205   -199.7055074649 | DE = -4.53e-05 | DW = 7.26958e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    125.462 | E[  8] =    -199.8676099847   -199.8622640638   -199.7506661887   -199.7395250752   -199.7069934845   -199.7069932097   -199.7055375399   -199.7055372728 | DE = -2.98e-05 | DW = 4.16842e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    156.641 | E[  8] =    -199.8676121050   -199.8622660537   -199.7506697421   -199.7395283381   -199.7069951774   -199.7069949619   -199.7055391776   -199.7055389441 | DE = -1.67e-06 | DW = 1.08210e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    196.330 | E[  8] =    -199.8676120436   -199.8622659623   -199.7506706009   -199.7395292751   -199.7069952750   -199.7069951614   -199.7055392886   -199.7055391546 | DE = -2.11e-07 | DW = 4.38568e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    304.239 | E[  8] =    -199.8676158493   -199.8622696086   -199.7506789693   -199.7395375696   -199.7070013166   -199.7070008909   -199.7055453922   -199.7055449493 | DE = -5.79e-06 | DW = 1.03815e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    488.339 | E[  8] =    -199.8676185661   -199.8622722195   -199.7506826418   -199.7395409895   -199.7070034356   -199.7070033788   -199.7055474800   -199.7055474228 | DE = -2.47e-06 | DW = 2.69947e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    621.349 | E[  8] =    -199.8676187478   -199.8622724032   -199.7506832078   -199.7395415809   -199.7070035588   -199.7070034931   -199.7055476080   -199.7055475424 | DE = -1.20e-07 | DW = 1.10410e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    788.688 | E[  8] =    -199.8676189150   -199.8622725713   -199.7506836512   -199.7395421087   -199.7070036418   -199.7070035583   -199.7055476918   -199.7055476088 | DE = -6.64e-08 | DW = 3.09762e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    916.393 | E[  8] =    -199.8676189302   -199.8622725837   -199.7506836767   -199.7395421179   -199.7070036370   -199.7070035605   -199.7055476892   -199.7055476139 | DE = -5.07e-09 | DW = 1.09760e-07
+
+DMRG energy = -199.8676189301749844, Spin square = 0.000000, Phonon number = 1.603684
+DMRG energy = -199.8622725836531231, Spin square = 2.000000, Phonon number = 1.561533
+DMRG energy = -199.7506836767288405, Spin square = 0.000000, Phonon number = 2.330373
+DMRG energy = -199.7395421178690640, Spin square = 2.000000, Phonon number = 2.353461
+DMRG energy = -199.7070036369732406, Spin square = 2.000000, Phonon number = 1.561502
+DMRG energy = -199.7070035605391922, Spin square = 2.000000, Phonon number = 1.561502
+DMRG energy = -199.7055476892124375, Spin square = 0.000000, Phonon number = 1.569199
+DMRG energy = -199.7055476139199754, Spin square = 0.000000, Phonon number = 1.569198
+
+
+===== bond length = 3.4 =====
+converged SCF energy = -199.764559440441
+Nuclear dipole moment: [0.         0.         6.42506882]
+Starting SCF calculation...
+Iter   0: E = -199.7390928041, dE = 2.547e-02, dD = 1.216e-03
+Iter   1: E = -199.7399786548, dE = -8.859e-04, dD = 3.943e-04
+Iter   2: E = -199.7400735560, dE = -9.490e-05, dD = 2.314e-04
+Iter   3: E = -199.7400862323, dE = -1.268e-05, dD = 2.793e-05
+Iter   4: E = -199.7400863243, dE = -9.208e-08, dD = 4.475e-06
+Iter   5: E = -199.7400863260, dE = -1.642e-09, dD = 6.169e-07
+Iter   6: E = -199.7400863260, dE = -2.609e-11, dD = 2.361e-08
+1E ENERGY: -279.5785215253
+2E ENERGY: 77.9472180944
+DIPOLE ENERGY: 0.0297317957
+DIPOLE CORRECTION ENERGY: 0.0611519710
+Q ENERGY: 0.0549530063
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7645594404
+Final CQED_RHF energy: -199.7400863260
+ncas: 23 n_elec: 12 spin: 0 ecore: 1.8676842738352943
+reordering =  [20 21 22 19  5  6 18  9 16 17 14 15  8  7 10 13 12 11  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     13.608 | E[  8] =    -199.5541282077   -199.4990358777   -199.4832609600   -199.4570198605   -199.4502489047   -199.4315590939   -199.4255259597   -199.4174400546 | DW = 7.19518e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     33.134 | E[  8] =    -199.8663228675   -199.8621803525   -199.7478548296   -199.7389023363   -199.7061818667   -199.7061381397   -199.7050192578   -199.7049753213 | DE = -2.88e-01 | DW = 8.40196e-07
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     42.310 | E[  8] =    -199.8664426711   -199.8623062628   -199.7483900069   -199.7395305541   -199.7063066907   -199.7063025758   -199.7051452527   -199.7051415120 | DE = -1.66e-04 | DW = 1.65554e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     51.951 | E[  8] =    -199.8665415817   -199.8624001604   -199.7486007253   -199.7396999013   -199.7064013538   -199.7064005717   -199.7052395687   -199.7052387358 | DE = -9.72e-05 | DW = 2.67178e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     74.873 | E[  8] =    -199.8665882038   -199.8624445701   -199.7486850187   -199.7397803264   -199.7064445306   -199.7064437824   -199.7052844080   -199.7052841350 | DE = -4.54e-05 | DW = 7.78202e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    116.811 | E[  8] =    -199.8666160191   -199.8624710517   -199.7487142694   -199.7398081786   -199.7064744249   -199.7064742997   -199.7053143319   -199.7053141202 | DE = -3.00e-05 | DW = 4.38394e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    146.434 | E[  8] =    -199.8666173364   -199.8624723213   -199.7487168719   -199.7398105218   -199.7064763150   -199.7064762139   -199.7053161016   -199.7053159894 | DE = -1.87e-06 | DW = 1.08128e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    181.939 | E[  8] =    -199.8666187397   -199.8624737116   -199.7487211864   -199.7398146179   -199.7064768092   -199.7064766256   -199.7053164781   -199.7053164305 | DE = -4.41e-07 | DW = 4.62320e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    279.609 | E[  8] =    -199.8666211740   -199.8624760729   -199.7487260588   -199.7398195847   -199.7064811642   -199.7064807107   -199.7053209106   -199.7053204794 | DE = -4.05e-06 | DW = 1.00707e-07
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    449.006 | E[  8] =    -199.8666238532   -199.8624786996   -199.7487297242   -199.7398230684   -199.7064831779   -199.7064831744   -199.7053229561   -199.7053229526 | DE = -2.47e-06 | DW = 2.65572e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    577.615 | E[  8] =    -199.8666239932   -199.8624788340   -199.7487301815   -199.7398235607   -199.7064833543   -199.7064832778   -199.7053231289   -199.7053230513 | DE = -9.87e-08 | DW = 1.08153e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    726.102 | E[  8] =    -199.8666240574   -199.8624788997   -199.7487305818   -199.7398240312   -199.7064833941   -199.7064833230   -199.7053231694   -199.7053230973 | DE = -4.60e-08 | DW = 2.96549e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    847.180 | E[  8] =    -199.8666240648   -199.8624789069   -199.7487305958   -199.7398240360   -199.7064833910   -199.7064833170   -199.7053231667   -199.7053230938 | DE = 3.51e-09 | DW = 1.07568e-07
+
+DMRG energy = -199.8666240647799270, Spin square = 0.000000, Phonon number = 1.663634
+DMRG energy = -199.8624789069247925, Spin square = 2.000000, Phonon number = 1.630303
+DMRG energy = -199.7487305957826607, Spin square = 0.000000, Phonon number = 2.397764
+DMRG energy = -199.7398240360295745, Spin square = 2.000000, Phonon number = 2.416235
+DMRG energy = -199.7064833909623474, Spin square = 2.000000, Phonon number = 1.629028
+DMRG energy = -199.7064833169813198, Spin square = 2.000000, Phonon number = 1.629028
+DMRG energy = -199.7053231666569104, Spin square = 0.000000, Phonon number = 1.635882
+DMRG energy = -199.7053230937616775, Spin square = 0.000000, Phonon number = 1.635881
+
+
+===== bond length = 3.5 =====
+converged SCF energy = -199.758915410662
+Nuclear dipole moment: [0.         0.         6.61404144]
+Starting SCF calculation...
+Iter   0: E = -199.7318309026, dE = 2.708e-02, dD = 1.253e-03
+Iter   1: E = -199.7327706133, dE = -9.397e-04, dD = 4.122e-04
+Iter   2: E = -199.7328716537, dE = -1.010e-04, dD = 2.433e-04
+Iter   3: E = -199.7328851851, dE = -1.353e-05, dD = 2.863e-05
+Iter   4: E = -199.7328853004, dE = -1.154e-07, dD = 4.779e-06
+Iter   5: E = -199.7328853023, dE = -1.902e-09, dD = 6.499e-07
+Iter   6: E = -199.7328853024, dE = -2.956e-11, dD = 2.621e-08
+1E ENERGY: -279.4953893419
+2E ENERGY: 77.9231485502
+DIPOLE ENERGY: 0.0303186049
+DIPOLE CORRECTION ENERGY: 0.0623237007
+Q ENERGY: 0.0570387191
+
+SCF Converged!
+Final SCF energy (PySCF): -199.7589154107
+Final CQED_RHF energy: -199.7328853024
+ncas: 23 n_elec: 12 spin: 0 ecore: 1.8143218660114289
+reordering =  [20 21 22 19  5  6  9 18 16 17 14 15  8  7 10 13 12 11  4  2  3  1  0]
+
+Sweep =    0 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     14.779 | E[  8] =    -199.5473144758   -199.5277856871   -199.4833503731   -199.4505247274   -199.4216988974   -199.4064783688   -199.4039541212   -199.3898006314 | DW = 8.58339e-09
+
+Sweep =    1 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     38.680 | E[  8] =    -199.8653299068   -199.8621407501   -199.7458552565   -199.7387362685   -199.7056496775   -199.7056007479   -199.7047261748   -199.7046753232 | DE = -3.15e-01 | DW = 1.65575e-06
+
+Sweep =    2 | Direction =  forward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     47.955 | E[  8] =    -199.8656107925   -199.8624187411   -199.7465151345   -199.7394455157   -199.7058581334   -199.7058522414   -199.7049335902   -199.7049294666 | DE = -2.54e-04 | DW = 1.71532e-05
+
+Sweep =    3 | Direction = backward | Bond dimension =  250 | Noise =  1.00e-04 | Dav threshold =  1.00e-07
+Time elapsed =     58.047 | E[  8] =    -199.8657470073   -199.8625515769   -199.7469732599   -199.7398948414   -199.7059832179   -199.7059815892   -199.7050606685   -199.7050593065 | DE = -1.30e-04 | DW = 2.44334e-06
+
+Sweep =    4 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =     81.256 | E[  8] =    -199.8658097763   -199.8626109593   -199.7470861586   -199.7400046902   -199.7060253111   -199.7060247822   -199.7051042057   -199.7051037490 | DE = -4.44e-05 | DW = 7.39894e-07
+
+Sweep =    5 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    123.158 | E[  8] =    -199.8658329312   -199.8626332454   -199.7471112719   -199.7400287640   -199.7060544851   -199.7060528562   -199.7051333856   -199.7051318657 | DE = -2.81e-05 | DW = 4.26998e-07
+
+Sweep =    6 | Direction =  forward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    153.010 | E[  8] =    -199.8658356015   -199.8626357768   -199.7471177320   -199.7400346283   -199.7060566575   -199.7060564769   -199.7051355139   -199.7051354235 | DE = -3.56e-06 | DW = 1.06546e-06
+
+Sweep =    7 | Direction = backward | Bond dimension =  500 | Noise =  1.00e-05 | Dav threshold =  1.00e-08
+Time elapsed =    187.343 | E[  8] =    -199.8658343378   -199.8626345025   -199.7471144874   -199.7400318098   -199.7060567800   -199.7060567060   -199.7051357160   -199.7051356361 | DE = -2.13e-07 | DW = 4.38325e-07
+
+Sweep =    8 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    282.735 | E[  8] =    -199.8658377232   -199.8626378886   -199.7471229957   -199.7400400776   -199.7060614833   -199.7060613384   -199.7051404011   -199.7051402604 | DE = -4.62e-06 | DW = 9.81282e-08
+
+Sweep =    9 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    444.344 | E[  8] =    -199.8658400583   -199.8626401552   -199.7471265795   -199.7400435239   -199.7060634796   -199.7060634260   -199.7051424196   -199.7051423657 | DE = -2.11e-06 | DW = 2.57252e-08
+
+Sweep =   10 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    570.773 | E[  8] =    -199.8658401583   -199.8626402377   -199.7471269004   -199.7400438760   -199.7060636018   -199.7060635934   -199.7051425388   -199.7051425308 | DE = -1.65e-07 | DW = 1.05061e-07
+
+Sweep =   11 | Direction = backward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    722.685 | E[  8] =    -199.8658403281   -199.8626404072   -199.7471271779   -199.7400441756   -199.7060637004   -199.7060636452   -199.7051426380   -199.7051425830 | DE = -5.22e-08 | DW = 2.80496e-08
+
+Sweep =   12 | Direction =  forward | Bond dimension = 1000 | Noise =  0.00e+00 | Dav threshold =  1.00e-09
+Time elapsed =    843.933 | E[  8] =    -199.8658403403   -199.8626404229   -199.7471271850   -199.7400441877   -199.7060636998   -199.7060636446   -199.7051426373   -199.7051425810 | DE = 2.00e-09 | DW = 1.04738e-07
+
+DMRG energy = -199.8658403403058799, Spin square = 0.000000, Phonon number = 1.724177
+DMRG energy = -199.8626404229291040, Spin square = 2.000000, Phonon number = 1.697944
+DMRG energy = -199.7471271850398864, Spin square = 0.000000, Phonon number = 2.463083
+DMRG energy = -199.7400441877086337, Spin square = 2.000000, Phonon number = 2.478031
+DMRG energy = -199.7060636998085954, Spin square = 2.000000, Phonon number = 1.695777
+DMRG energy = -199.7060636446106230, Spin square = 2.000000, Phonon number = 1.695778
+DMRG energy = -199.7051426372885032, Spin square = 0.000000, Phonon number = 1.701788
+DMRG energy = -199.7051425809739555, Spin square = 0.000000, Phonon number = 1.701787
+
+data saved to mghplus_dmrg_data.json
+bond length = 1.0
+DMRG energies = 
+ [-199.7171330478369, -199.58527270944165, -199.54008566559853, -199.48157700246784, -199.4616019112972, -199.4615976557424, -199.45224510143888, -199.42865033237143]
+bond length = 1.1
+DMRG energies = 
+ [-199.8013397289771, -199.66964639925783, -199.62658186870715, -199.57056347884821, -199.54447093191783, -199.54447035791898, -199.5367967866214, -199.51381452013794]
+bond length = 1.2
+DMRG energies = 
+ [-199.8571104835413, -199.72583089096653, -199.68849758817575, -199.63311572084183, -199.60278299813768, -199.60278253385954, -199.59340175498954, -199.57391831811063]
+bond length = 1.3
+DMRG energies = 
+ [-199.8928106647151, -199.76220190128254, -199.7330850472804, -199.67688679941176, -199.6436217364445, -199.6436213238202, -199.6303991307927, -199.61634585330697]
+bond length = 1.4
+DMRG energies = 
+ [-199.91458764344566, -199.78492851234176, -199.76552111384277, -199.70729587895318, -199.67207261804262, -199.67207229051746, -199.65395719274895, -199.64638063299782]
+bond length = 1.5
+DMRG energies = 
+ [-199.9267485789295, -199.7983703223923, -199.78940334120279, -199.7280610982089, -199.69170876001817, -199.69170839201138, -199.6684505518548, -199.66769142961365]
+bond length = 1.6
+DMRG energies = 
+ [-199.93224133764326, -199.80717138019483, -199.80553050807612, -199.7416631699532, -199.70500453965278, -199.7050045241978, -199.68276822753862, -199.68276822466657]
+bond length = 1.7
+DMRG energies = 
+ [-199.9331043622311, -199.8204803406226, -199.8084828596337, -199.7497752918094, -199.71368637222145, -199.71368632161213, -199.69330709613837, -199.6933070298598]
+bond length = 1.8
+DMRG energies = 
+ [-199.93079651089926, -199.83048492422677, -199.80866617059894, -199.7536081866615, -199.718992677378, -199.71899238482064, -199.70157125447136, -199.70050028581858]
+bond length = 1.9
+DMRG energies = 
+ [-199.92639920323344, -199.83802108472167, -199.80704287466529, -199.75414126982213, -199.72184207301424, -199.72184200710473, -199.70979920928687, -199.70522212036119]
+bond length = 2.0
+DMRG energies = 
+ [-199.92073118799996, -199.84371054881902, -199.80422574574166, -199.75224295368363, -199.7229302720534, -199.72292996980485, -199.71620676269603, -199.70813197045564]
+bond length = 2.1
+DMRG energies = 
+ [-199.91441445118858, -199.84802086017174, -199.8005817298177, -199.7486914496819, -199.7227905357718, -199.72279022698473, -199.72123301064215, -199.70973533657474]
+bond length = 2.2
+DMRG energies = 
+ [-199.90791573462718, -199.8513032367712, -199.7963403326106, -199.744150488365, -199.7252009636068, -199.7218330060733, -199.72183270460468, -199.71042182285862]
+bond length = 2.3
+DMRG energies = 
+ [-199.90157509057397, -199.8538199531512, -199.79167057896927, -199.7391426263171, -199.72834783168366, -199.7203713303253, -199.72037102712972, -199.71049013462098]
+bond length = 2.4
+DMRG energies = 
+ [-199.8956270375013, -199.85576488854582, -199.78672333536932, -199.73404242624952, -199.73084956920312, -199.71864203153558, -199.71864188993362, -199.71016618813448]
+bond length = 2.5
+DMRG energies = 
+ [-199.89022061689607, -199.85728186655933, -199.78164998050465, -199.73284356335165, -199.72909232455027, -199.7168201647154, -199.71682003472503, -199.70961836091746]
+bond length = 2.6
+DMRG energies = 
+ [-199.88543333688585, -199.85847574214483, -199.77659835618093, -199.7344341914728, -199.72442230025493, -199.7150296632081, -199.7150295393535, -199.7089673319269]
+bond length = 2.7
+DMRG energies = 
+ [-199.88128853789667, -199.85942374112605, -199.77170981438536, -199.7357056540038, -199.7200835381696, -199.71335335727477, -199.71335322654272, -199.70829626740726]
+bond length = 2.8
+DMRG energies = 
+ [-199.87776935596696, -199.86018258886224, -199.76710878122643, -199.7367253993291, -199.7160784403166, -199.71184083812196, -199.7118407095142, -199.70765850401423]
+bond length = 2.9
+DMRG energies = 
+ [-199.87483196584657, -199.860794154778, -199.76289395601577, -199.73754721370935, -199.7123877129113, -199.71051589732656, -199.71051567560735, -199.707084607413]
+bond length = 3.0
+DMRG energies = 
+ [-199.87241569403304, -199.86128877504834, -199.75912966228768, -199.73821179055986, -199.70938236970386, -199.70938219013019, -199.70898818427958, -199.70658773644925]
+bond length = 3.1
+DMRG energies = 
+ [-199.87045306688054, -199.86168929971072, -199.7558460099551, -199.73875106993387, -199.7084313894043, -199.70843130556946, -199.70617019989075, -199.7061701173604]
+bond length = 3.2
+DMRG energies = 
+ [-199.86887577640286, -199.86201286316597, -199.75304027146706, -199.73918873491027, -199.70764556716733, -199.70764548785283, -199.70582653469202, -199.70582645805138]
+bond length = 3.3
+DMRG energies = 
+ [-199.86761893017498, -199.86227258365312, -199.75068367672884, -199.73954211786906, -199.70700363697324, -199.7070035605392, -199.70554768921244, -199.70554761391998]
+bond length = 3.4
+DMRG energies = 
+ [-199.86662406477993, -199.8624789069248, -199.74873059578266, -199.73982403602957, -199.70648339096235, -199.70648331698132, -199.7053231666569, -199.70532309376168]
+bond length = 3.5
+DMRG energies = 
+ [-199.86584034030588, -199.8626404229291, -199.7471271850399, -199.74004418770863, -199.7060636998086, -199.70606364461062, -199.7051426372885, -199.70514258097396]
